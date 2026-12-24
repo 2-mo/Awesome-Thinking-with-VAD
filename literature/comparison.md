@@ -53,6 +53,13 @@
 | [D²MIL](<catalog.md#paper-d2mil>) | [帧或片段异常分数与时间定位](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Learning_from_Noisy_Supervision_A_Denoising-Debiasing_Framework_for_Weakly_Supervised_CVPR_2026_paper.pdf>) | [视频级标签弱监督；动态去噪与冻结 VLM 复核](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Learning_from_Noisy_Supervision_A_Denoising-Debiasing_Framework_for_Weakly_Supervised_CVPR_2026_paper.pdf>) | 待核验 | 待核验 | 待核验 |
 | [STPrompt](<catalog.md#paper-stprompt>) | [帧级异常分数；异常空间区域热图](<https://arxiv.org/pdf/2408.05905>) | [视频级标签弱监督；学习时空提示及适配器](<https://arxiv.org/pdf/2408.05905>) | 待核验 | 待核验 | 待核验 |
 | [Fine-VAD](<catalog.md#paper-fine-vad>) | [细粒度异常类别；类别对应的异常时间区间](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Fine-VAD_Towards_Fine-Grained_Video_Anomaly_Detection_via_Progressive_Cross-Granularity_Learning_CVPR_2026_paper.pdf>) | [视频级二值与类别标签；冻结 CLIP 并训练时序及渐进对齐模块](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Fine-VAD_Towards_Fine-Grained_Video_Anomaly_Detection_via_Progressive_Cross-Granularity_Learning_CVPR_2026_paper.pdf>) | 待核验 | 待核验 | 待核验 |
+| [CORE-VAD](<catalog.md#paper-core-vad>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [SD-MIL](<catalog.md#paper-free-the-normal>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [SAFE-VAD](<catalog.md#paper-safe-vad>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [Scene-Conditioned VAD](<catalog.md#paper-scsm-cda>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [Temporal Allocation](<catalog.md#paper-temporal-anomaly-allocation>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [RBA](<catalog.md#paper-rba-vad>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [DisCo](<catalog.md#paper-disco-vad>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 
 ## 异常构造与监督
 
@@ -93,6 +100,8 @@
 | [Future Frame Prediction](<catalog.md#paper-future-frame-vad>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [DoTA](<catalog.md#paper-dota-paper>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [Where and What](<catalog.md#paper-where-what>) | [视频异常检测结果](<https://scholar.korea.ac.kr/item/26547082-0865-4289-9181-69f54af7cece>) | [弱监督训练；片段选择焦点间隔损失](<https://scholar.korea.ac.kr/item/26547082-0865-4289-9181-69f54af7cece>) | 待核验 | 待核验 | 待核验 |
+| [SAVOR](<catalog.md#paper-savor>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [PULSE](<catalog.md#paper-pulse>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 
 ## 主动观察与工具决策
 
@@ -109,6 +118,9 @@
 | [VIBES](<catalog.md#paper-vibes>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [SEEK-VAU](<catalog.md#paper-seek-vau>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [ADSeeker](<catalog.md#paper-adseeker>) | [异常判断与定位；领域知识支撑的异常问答](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.pdf>) | 待核验 | 待核验 | 待核验 | [MMAD 异常问答；工业及医学数据的零样本异常检测](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.pdf>) |
+| [CamVLM](<catalog.md#paper-camvlm>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [ARIA](<catalog.md#paper-aria>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [Seeing Twice](<catalog.md#paper-seeing-twice>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 
 ## 评测与任务拓展
 
@@ -126,6 +138,8 @@
 | [MMAD](<catalog.md#paper-mmad>) | [七项图像问答任务（评测）](<https://proceedings.iclr.cc/paper_files/paper/2025/file/d91ffbe9c126765755ff52d36b715683-Paper-Conference.pdf>) | 待核验 | 待核验 | 待核验 | [各任务与平均准确率；正常样本／领域知识上下文对照](<https://proceedings.iclr.cc/paper_files/paper/2025/file/d91ffbe9c126765755ff52d36b715683-Paper-Conference.pdf>) |
 | [Single-Scene VAD Survey](<catalog.md#paper-single-scene-vad-survey>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [Black Swan](<catalog.md#paper-black-swan>) | [意外事件候选与解释（评测）；新证据下的假设修正（评测）](<https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf>) | 待核验 | 待核验 | 待核验 | [选择题与是非题准确率；生成式解释评测](<https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf>) |
+| [HomeACE](<catalog.md#paper-homeace>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [OpenVA-Bench](<catalog.md#paper-openva-bench>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 
 ## 结构化推理与验证
 
@@ -152,6 +166,7 @@
 | [CMCIR](<catalog.md#paper-cmcir>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [AdVersa-SD](<catalog.md#paper-adversa-sd>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [IAD-R1](<catalog.md#paper-iad-r1>) | [异常判断；缺陷类型、位置与解释](<https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550>) | [Expert-AD 感知激活 SFT；结构化控制 SC-GRPO](<https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550>) | 待核验 | 待核验 | [多种 VLM 与工业数据的异常判断准确率](<https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550>) |
+| [DiMo-VAD](<catalog.md#paper-dimo-vad>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 
 ## 异常判据与提示优化
 

@@ -2,7 +2,7 @@
 
 [论文年表](../llm4vad.md) · [更新记录](../CHANGELOG.md) · [查看完整 BibTeX](references.bib) · [下载 references.bib](https://raw.githubusercontent.com/2-mo/Awesome-Thinking-with-VAD/main/literature/references.bib)
 
-127 篇论文，124 条完整引用；其中 100 条引用正式发表版本，11 条为会议已录用记录，13 条引用预印本。另有 3 篇已录用论文待补书目，暂不导出 BibTeX。核验日期：2026-10-04。
+142 篇论文，134 条完整引用；其中 100 条引用正式发表版本，22 条为会议已录用记录，12 条引用预印本。另有 8 篇已录用论文待补书目，暂不导出 BibTeX。核验日期：2026-12-24。
 
 复制下方单篇 BibTeX，或下载整库加入文献管理器。优先引用正式版本；尚未取得完整正式书目信息时，区分已录用记录与预印本。DOI 未核验时不填写；arXiv DOI 仅用于预印本，不代替会议／期刊 DOI。引用的是原始论文，不是本仓库。
 
@@ -42,7 +42,7 @@
 | [A2Seek](#cite-a2seek) | 2025 · Advances in Neural Information Processing Systems | [10.52202/085713-5057](<https://doi.org/10.52202/085713-5057>) |
 | [AgenticVAU](#cite-agenticvau) | 2026 · arXiv 预印本 | [10.48550/arXiv.2608.03779](<https://doi.org/10.48550/arXiv.2608.03779>) |
 | [TAU-Bench](#cite-tau-bench) | 2026 · arXiv 预印本 | [10.48550/arXiv.2608.05699](<https://doi.org/10.48550/arXiv.2608.05699>) |
-| [AnomalyCraft-700K](#cite-anomalycraft) | 2026 · arXiv 预印本 | [10.48550/arXiv.2609.06978](<https://doi.org/10.48550/arXiv.2609.06978>) |
+| [AnomalyCraft-700K](#cite-anomalycraft) | 2027 · AAAI 2027 · 已录用 | 未核验 |
 | [Vad-R1-Plus](#cite-vad-r1-plus) | 2026 · arXiv 预印本 | [10.48550/arXiv.2601.10165](<https://doi.org/10.48550/arXiv.2601.10165>) |
 | [VAGU & GtS](#cite-vagu-gts) | 2026 · Proceedings of the AAAI Conference on Artificial Intelligence | [10.1609/aaai.v40i6.42412](<https://doi.org/10.1609/aaai.v40i6.42412>) |
 | [VAU-R1](#cite-vau-r1) | 2025 · arXiv 预印本 | [10.48550/arXiv.2505.23504](<https://doi.org/10.48550/arXiv.2505.23504>) |
@@ -135,6 +135,21 @@
 | [D²MIL](#cite-d2mil) | 2026 · Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition | 未核验 |
 | [STPrompt](#cite-stprompt) | 2024 · Proceedings of the 32nd ACM International Conference on Multimedia | [10.1145/3664647.3681442](<https://doi.org/10.1145/3664647.3681442>) |
 | [Fine-VAD](#cite-fine-vad) | 2026 · Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition | 未核验 |
+| [CORE-VAD](#cite-core-vad) | 2027 · AAAI 2027 · 已录用 | 未核验 |
+| [SD-MIL](#cite-free-the-normal) | 2027 · AAAI 2027 · 已录用 | 未核验 |
+| [SAFE-VAD](#cite-safe-vad) | 2027 · AAAI 2027 · 已录用 | 未核验 |
+| [Scene-Conditioned VAD](#cite-scsm-cda) | 2027 · AAAI 2027 · 已录用 | 未核验 |
+| [DiMo-VAD](#cite-dimo-vad) | 2027 · AAAI 2027 · 已录用 | 未核验 |
+| [Temporal Allocation](#cite-temporal-anomaly-allocation) | 2027 · AAAI 2027 · 已录用 | 未核验 |
+| [RBA](#cite-rba-vad) | 2027 · ICLR 2027 · 已录用 | 未核验 |
+| [HomeACE](#cite-homeace) | 2027 · ICLR · 已录用，书目待补 | 未核验 |
+| [OpenVA-Bench](#cite-openva-bench) | 2027 · ICLR · 已录用，书目待补 | 未核验 |
+| [CamVLM](#cite-camvlm) | 2027 · ICLR 2027 · 已录用 | 未核验 |
+| [DisCo](#cite-disco-vad) | 2027 · ICLR · 已录用，书目待补 | 未核验 |
+| [ARIA](#cite-aria) | 2027 · ICLR · 已录用，书目待补 | 未核验 |
+| [Seeing Twice](#cite-seeing-twice) | 2027 · ICLR 2027 · 已录用 | 未核验 |
+| [SAVOR](#cite-savor) | 2027 · ICLR 2027 · 已录用 | 未核验 |
+| [PULSE](#cite-pulse) | 2027 · ICLR · 已录用，书目待补 | 未核验 |
 
 <a id="cite-vadclip"></a>
 
@@ -967,18 +982,16 @@
 
 作者（原顺序）：Long, Yuzhou；Zhang, Haodong；Yang, Yunpeng；Wu, Peng；Pang, Guansong
 
-引用版本：2026 · arXiv 预印本。
+引用版本：2027 · AAAI 2027 · 已录用。
 
-来源：[核验依据](<https://arxiv.org/abs/2609.06978>) — 一手页面引用元数据：核对该版本的题名、作者顺序、年份与出版信息。
+来源：[核验依据](<https://arxiv.org/abs/2609.06978>) — 作者原始预印本（2026-09-07）核验题名、作者、机制；已有原图及时间线沿用首次公开日期。；[核验依据](<https://www.guansongpang.com/publications>) — 作者发表列表 2027 年 AAAI 条目确认录用；与原预印本为同一项工作。
 
 ```bibtex
-@misc{anomalycraft2026,
+@misc{anomalycraft2027,
   author = {Long, Yuzhou and Zhang, Haodong and Yang, Yunpeng and Wu, Peng and Pang, Guansong},
   title = {{AnomalyCraft-700K: Component-Level Controllable and Verifiable Synthetic Anomalies for Fine-Grained Video Anomaly Understanding}},
-  year = {2026},
-  eprint = {2609.06978},
-  archivePrefix = {arXiv},
-  doi = {10.48550/arXiv.2609.06978},
+  year = {2027},
+  note = {Accepted to AAAI 2027},
   url = {https://arxiv.org/abs/2609.06978}
 }
 ```
@@ -3148,3 +3161,273 @@
   url = {https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Fine-VAD_Towards_Fine-Grained_Video_Anomaly_Detection_via_Progressive_Cross-Granularity_Learning_CVPR_2026_paper.html}
 }
 ```
+
+<a id="cite-core-vad"></a>
+
+## CORE-VAD
+
+**CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift**
+
+作者（原顺序）：Juhyun Park；Giyeol Kim；Chanho Eom
+
+引用版本：2027 · AAAI 2027 · 已录用。
+
+来源：[核验依据](<https://arxiv.org/abs/2612.26062>) — 作者 arXiv 注明 Accepted to AAAI 2027；摘要及有序作者。；[核验依据](<https://arxiv.org/html/2612.26062v1>) — 正文 §3 与 Fig.3 核验细节。；[核验依据](<https://github.com/PerceptualAI-Lab/CORE-VAD>) — 公开训练、测试源码及 CueBench 标签漂移协议。
+
+```bibtex
+@misc{corevad2027,
+  author = {Juhyun Park and Giyeol Kim and Chanho Eom},
+  title = {{CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift}},
+  year = {2027},
+  note = {Accepted to AAAI 2027},
+  url = {https://arxiv.org/abs/2612.26062}
+}
+```
+
+<a id="cite-free-the-normal"></a>
+
+## SD-MIL
+
+**Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection**
+
+作者（原顺序）：Zhanjie Wu；Mingpi Tan；Haowei Liu；Mengjingcheng Mo；Changjiang Kuang；Shuang Li；Jiaxu Leng；Xinbo Gao
+
+引用版本：2027 · AAAI 2027 · 已录用。
+
+来源：[核验依据](<https://arxiv.org/abs/2612.19737>) — 作者 arXiv 注明 Accepted by AAAI 2027。；[核验依据](<https://arxiv.org/html/2612.19737v1>) — 正文与 Figure 2 核验训练机制及评测。
+
+```bibtex
+@misc{freethenormal2027,
+  author = {Zhanjie Wu and Mingpi Tan and Haowei Liu and Mengjingcheng Mo and Changjiang Kuang and Shuang Li and Jiaxu Leng and Xinbo Gao},
+  title = {{Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection}},
+  year = {2027},
+  note = {Accepted to AAAI 2027},
+  url = {https://arxiv.org/abs/2612.19737}
+}
+```
+
+<a id="cite-safe-vad"></a>
+
+## SAFE-VAD
+
+**SAFE-VAD: Sparse Autoencoder Features of Frozen MLLMs for Tuning-Free Video Anomaly Detection**
+
+作者（原顺序）：Minwoo Hong；Youngwan Jo；Hyunwook Jeong；Sanghyun Park
+
+引用版本：2027 · AAAI 2027 · 已录用。
+
+来源：[核验依据](<https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/>) — 作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。
+
+```bibtex
+@misc{safevad2027,
+  author = {Minwoo Hong and Youngwan Jo and Hyunwook Jeong and Sanghyun Park},
+  title = {{SAFE-VAD: Sparse Autoencoder Features of Frozen MLLMs for Tuning-Free Video Anomaly Detection}},
+  year = {2027},
+  note = {Accepted to AAAI 2027},
+  url = {https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/}
+}
+```
+
+<a id="cite-scsm-cda"></a>
+
+## Scene-Conditioned VAD
+
+**Scene-Conditioned Semantic Modeling and Consensus-Diversity Aggregation for Federated Weakly Supervised Video Anomaly Detection**
+
+作者（原顺序）：Jiaxu Leng；Zihao Tan；Mingpi Tan；Zhanjie Wu；Shuang Li；Ji Gan
+
+引用版本：2027 · AAAI 2027 · 已录用。
+
+来源：[核验依据](<https://visuang.github.io/>) — 作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。
+
+```bibtex
+@misc{scsmcda2027,
+  author = {Jiaxu Leng and Zihao Tan and Mingpi Tan and Zhanjie Wu and Shuang Li and Ji Gan},
+  title = {{Scene-Conditioned Semantic Modeling and Consensus-Diversity Aggregation for Federated Weakly Supervised Video Anomaly Detection}},
+  year = {2027},
+  note = {Accepted to AAAI 2027},
+  url = {https://visuang.github.io/}
+}
+```
+
+<a id="cite-dimo-vad"></a>
+
+## DiMo-VAD
+
+**DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection**
+
+作者（原顺序）：Hangcheng Cao；Pengwei Wang；Guowen Xu；Ziyang He；Xinyuan Qian；Chaoshun Zuo；Haonan An；Shinan Liu；Hongwei Li
+
+引用版本：2027 · AAAI 2027 · 已录用。
+
+来源：[核验依据](<https://guowen-xu.github.io/publications/>) — 作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。
+
+```bibtex
+@misc{dimovad2027,
+  author = {Hangcheng Cao and Pengwei Wang and Guowen Xu and Ziyang He and Xinyuan Qian and Chaoshun Zuo and Haonan An and Shinan Liu and Hongwei Li},
+  title = {{DiMo-VAD: Disagreement-Triggered Cooperation--Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection}},
+  year = {2027},
+  note = {Accepted to AAAI 2027},
+  url = {https://guowen-xu.github.io/publications/}
+}
+```
+
+<a id="cite-temporal-anomaly-allocation"></a>
+
+## Temporal Allocation
+
+**Temporal Anomaly-Aware Representation Allocation for Weakly Supervised Video Anomaly Detection**
+
+作者（原顺序）：Hui Lv；Zihao Chen；Beier Zhu；Rui Xu；Jianjun Qian
+
+引用版本：2027 · AAAI 2027 · 已录用。
+
+来源：[核验依据](<https://beierzhu.github.io/publications/>) — 作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。
+
+```bibtex
+@misc{temporalanomalyallocation2027,
+  author = {Hui Lv and Zihao Chen and Beier Zhu and Rui Xu and Jianjun Qian},
+  title = {{Temporal Anomaly-Aware Representation Allocation for Weakly Supervised Video Anomaly Detection}},
+  year = {2027},
+  note = {Accepted to AAAI 2027},
+  url = {https://beierzhu.github.io/publications/}
+}
+```
+
+<a id="cite-rba-vad"></a>
+
+## RBA
+
+**Representation--Behavior Alignment for Explainable Weakly-Supervised Video Anomaly Detection**
+
+作者（原顺序）：Chao Huang；Pengfei Wei；Kaige Li；Chengliang Liu；Wei Wang；Wenqi Ren；Xiaochun Cao
+
+引用版本：2027 · ICLR 2027 · 已录用。
+
+来源：[核验依据](<https://arxiv.org/abs/2610.05129>) — 作者公开预印本核验题名、摘要及作者。；[核验依据](<https://acceptodds.com/papers/iclr2027-1081>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #1081 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=QLMHtA7hoi>) — 原始 OpenReview 论文入口。
+
+```bibtex
+@misc{rbavad2027,
+  author = {Chao Huang and Pengfei Wei and Kaige Li and Chengliang Liu and Wei Wang and Wenqi Ren and Xiaochun Cao},
+  title = {{Representation--Behavior Alignment for Explainable Weakly-Supervised Video Anomaly Detection}},
+  year = {2027},
+  note = {Accepted to ICLR 2027},
+  url = {https://arxiv.org/abs/2610.05129}
+}
+```
+
+<a id="cite-homeace"></a>
+
+## HomeACE
+
+**HomeACE: A Comprehensive Evaluation Benchmark for Home Anomaly Video Understanding**
+
+状态：2027 · ICLR · 已录用，书目待补。公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。
+
+来源：[核验依据](<https://acceptodds.com/papers/iclr2027-1685>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #1685 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=GCPTdL1JNC>) — 原始 OpenReview 论文入口。
+
+<a id="cite-openva-bench"></a>
+
+## OpenVA-Bench
+
+**OpenVA-Bench: Evaluating Open-World Video Anomaly Understanding**
+
+状态：2027 · ICLR · 已录用，书目待补。公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。
+
+来源：[核验依据](<https://acceptodds.com/papers/iclr2027-10857>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #10857 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=rpXERv433g>) — 原始 OpenReview 论文入口。
+
+<a id="cite-camvlm"></a>
+
+## CamVLM
+
+**Thinking with Cameras: Active Visual Reasoning via Dynamic Viewpoint Control for Surveillance Video Understanding**
+
+作者（原顺序）：Xiao Zhang；Wang Zeng；Sheng Jin；Wentao Liu；Chen Qian；Shichao Kan
+
+引用版本：2027 · ICLR 2027 · 已录用。
+
+来源：[核验依据](<https://arxiv.org/abs/2609.06475>) — 作者公开预印本核验题名、摘要及作者。；[核验依据](<https://acceptodds.com/papers/iclr2027-21122>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #21122 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=AmLGDCifnT>) — 原始 OpenReview 论文入口。；[核验依据](<https://huggingface.co/xiaozhang79/CamVLM-8B>) — 作者公开页面核验论文或录用信息；有作者名单时采用其顺序。
+
+```bibtex
+@misc{camvlm2027,
+  author = {Xiao Zhang and Wang Zeng and Sheng Jin and Wentao Liu and Chen Qian and Shichao Kan},
+  title = {{Thinking with Cameras: Active Visual Reasoning via Dynamic Viewpoint Control for Surveillance Video Understanding}},
+  year = {2027},
+  note = {Accepted to ICLR 2027},
+  url = {https://arxiv.org/abs/2609.06475}
+}
+```
+
+<a id="cite-disco-vad"></a>
+
+## DisCo
+
+**DisCo: Distillation via Conflict for Weakly Supervised Video Anomaly Detection**
+
+状态：2027 · ICLR · 已录用，书目待补。公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。
+
+来源：[核验依据](<https://acceptodds.com/papers/iclr2027-22553>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #22553 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=8nDPn8kPUe>) — 原始 OpenReview 论文入口。
+
+<a id="cite-aria"></a>
+
+## ARIA
+
+**ARIA: Adaptive Reasoning for Video Anomaly Detection with Vision-Language Model**
+
+状态：2027 · ICLR · 已录用，书目待补。公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。
+
+来源：[核验依据](<https://acceptodds.com/papers/iclr2027-34648>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #34648 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=Z5iWtuFRLd>) — 原始 OpenReview 论文入口。；[核验依据](<https://panhe.org/>) — 作者公开页面核验论文或录用信息；有作者名单时采用其顺序。
+
+<a id="cite-seeing-twice"></a>
+
+## Seeing Twice
+
+**Seeing Twice: Hierarchical Re-Observation for Training-Free Video Anomaly Detection**
+
+作者（原顺序）：Jianhao Li；Lin Zhao；Ying Li；Di Wang；Chen Gong；Le Zhang
+
+引用版本：2027 · ICLR 2027 · 已录用。
+
+来源：[核验依据](<https://acceptodds.com/papers/iclr2027-38444>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #38444 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=xNUPi0q71L>) — 原始 OpenReview 论文入口。；[核验依据](<https://zhangleuestc.cn/index.php/publications/>) — 作者公开页面核验论文或录用信息；有作者名单时采用其顺序。
+
+```bibtex
+@misc{seeingtwice2027,
+  author = {Jianhao Li and Lin Zhao and Ying Li and Di Wang and Chen Gong and Le Zhang},
+  title = {{Seeing Twice: Hierarchical Re-Observation for Training-Free Video Anomaly Detection}},
+  year = {2027},
+  note = {Accepted to ICLR 2027},
+  url = {https://openreview.net/forum?id=xNUPi0q71L}
+}
+```
+
+<a id="cite-savor"></a>
+
+## SAVOR
+
+**When Anomalies Are Too Small to See: Organizing evidence for Video Anomaly Detection**
+
+作者（原顺序）：Jiaqi Wu；Lin Zhao；Ying Li；Di Wang；Chen Gong；Le Zhang
+
+引用版本：2027 · ICLR 2027 · 已录用。
+
+来源：[核验依据](<https://acceptodds.com/papers/iclr2027-38475>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #38475 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=SM3s5iEIOw>) — 原始 OpenReview 论文入口。；[核验依据](<https://zhangleuestc.cn/index.php/publications/>) — 作者公开页面核验论文或录用信息；有作者名单时采用其顺序。
+
+```bibtex
+@misc{savor2027,
+  author = {Jiaqi Wu and Lin Zhao and Ying Li and Di Wang and Chen Gong and Le Zhang},
+  title = {{When Anomalies Are Too Small to See: Organizing evidence for Video Anomaly Detection}},
+  year = {2027},
+  note = {Accepted to ICLR 2027},
+  url = {https://openreview.net/forum?id=SM3s5iEIOw}
+}
+```
+
+<a id="cite-pulse"></a>
+
+## PULSE
+
+**PULSE: Prototype-Based Latent Surprise Detects Physics Anomalies**
+
+状态：2027 · ICLR · 已录用，书目待补。公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。
+
+来源：[核验依据](<https://acceptodds.com/papers/iclr2027-33265>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #33265 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=l4Z3IUQtuU>) — 原始 OpenReview 论文入口。

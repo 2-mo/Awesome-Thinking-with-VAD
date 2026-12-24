@@ -88,7 +88,7 @@ test('industrial video reasoning stays on the trunk after removing the image-onl
   const line = layout.lines.find(line => line.id === 'reasoning');
   assert.equal(line.tracks.length, 2, 'only the R1 reliability return remains');
   const trunk = line.paperRoutes[0];
-  assert.deepEqual(trunk.slice(trunk.indexOf('cg-coe')), ['cg-coe', 'o-vad', 'clue-vad', 'avar']);
+  assert.deepEqual(trunk.slice(trunk.indexOf('cg-coe')), ['cg-coe', 'o-vad', 'clue-vad', 'avar', 'dimo-vad']);
   for (const id of ['las-vad', 'stch', 'cg-coe', 'o-vad', 'clue-vad', 'avar'])
     assert.equal(layout.stations.get(id).y, layout.stations.get('vad-r1-plus').y);
   for (const id of ['iad-r1', 'judo']) assert.ok(!layout.stations.has(id));
@@ -684,8 +684,8 @@ test('dense late-year labels stay beside their stations instead of stacking far 
 });
 
 test('the focused map keeps understanding and bridge papers while retaining excluded bibliography', () => {
-  assert.equal(catalogPapers.length, 127);
-  assert.equal(layout.stations.size, 87);
+  assert.equal(catalogPapers.length, 142);
+  assert.equal(layout.stations.size, 97);
   assert.equal(layout.lines.length, 7, 'five trunks and two branch directions');
   assert.equal(layout.lines.find(l => l.id === 'synthesis').color, layout.lines.find(l => l.id === 'alignment').color);
   assert.equal(new Set(layout.lines.map(l => l.color)).size, 6);
@@ -851,9 +851,9 @@ test('the fixed overview width preserves readable text, rails and the reference 
   assert.ok(layout.stations.get('anomalycraft').y < layout.stations.get('lavida').y);
 });
 
-test('all 57 lower understanding papers remain while blue comparison work uses vertical branches', () => {
+test('all original 57 lower understanding papers and the new work remain while blue comparison work uses vertical branches', () => {
   const retained = ["a2seek","adversa","adversa-sd","agenticvau","anom-pi","anomalyruler","avar","black-swan","ca-judge","cg-coe","clue-vad","crcl","cuebench","cuva","ecva-anomshield","eval","eventvad","finevau","holmes-vau","holotrace","lagovad","las-vad","lavad","lrpo","memovad","monitor","o-vad","panda","peer-vad","phys-ad","pistachio","prime-vad","probe-vad","promptvad","reactvau","road","s2mgraph-vad","seek-vau","slowfastvad","srvau-r1","stch","tar-bench","targetvau","tau-bench","uca-paper","urf-zs-hvaa","vad-dpo","vad-r1","vad-r1-plus","vadtree","vagu-gts","valu","vau-r1","vera","vibes","vto","where-what"];
-  assert.deepEqual(papers.filter(p => !['alignment', 'synthesis'].includes(p.cluster)).map(p => p.id).sort(), retained);
+  assert.deepEqual(papers.filter(p => !['alignment', 'synthesis'].includes(p.cluster)).map(p => p.id).sort(), [...retained, 'dimo-vad', 'homeace', 'openva-bench', 'camvlm', 'aria', 'seeing-twice', 'savor'].sort());
   for (const id of retained) assert.ok(layout.stations.has(id), id);
   for (const id of ['dsrl', 'anomize', 'lec-vad'])
     assert.ok(layout.stations.get(id).y < layout.stations.get('hawk').y);

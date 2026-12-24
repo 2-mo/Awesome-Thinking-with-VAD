@@ -2,13 +2,305 @@
 
 [按创新思路阅读](literature/catalog.md) · [方法比较](literature/comparison.md) · [数据集与评测](literature/benchmarks.md) · [阅读路线](literature/reading-guide.md) · [按会议查找](literature/venues.md) · [研究地图](https://2-mo.github.io/Awesome-Thinking-with-VAD/)
 
-更新：2026-10-04 · 127 篇论文 · 7 个方法方向。
+更新：2026-12-24 · 142 篇论文 · 7 个方法方向。
 
 聚焦异常解释、推理、证据定位与理解评估，以及直接支撑这些目标的语义表征方法。会议与年份采用已核验的正式发表信息；未确认录用的论文保留 arXiv。
 
-已配原论文图片 103 / 127 篇；点击图片查看大图。[图片来源与待补记录](assets/papers/README.md)。完整阅读关注见 [研究目录](literature/catalog.md)，作者、DOI 与 BibTeX 见 [引用导出](literature/citations.md)。
+已配原论文图片 107 / 142 篇；点击图片查看大图。[图片来源与待补记录](assets/papers/README.md)。完整阅读关注见 [研究目录](literature/catalog.md)，作者、DOI 与 BibTeX 见 [引用导出](literature/citations.md)。
 
-[2026](#year-2026) · [2025](#year-2025) · [2024](#year-2024) · [2023](#year-2023) · [2022](#year-2022) · [2021](#year-2021) · [2019](#year-2019) · [2014](#year-2014) · [2009](#year-2009) · [2008](#year-2008)
+[2027](#year-2027) · [2026](#year-2026) · [2025](#year-2025) · [2024](#year-2024) · [2023](#year-2023) · [2022](#year-2022) · [2021](#year-2021) · [2019](#year-2019) · [2014](#year-2014) · [2009](#year-2009) · [2008](#year-2008)
+
+<a id="year-2027"></a>
+
+## 2027
+
+<a id="year-2027-aaai"></a>
+
+### AAAI
+
+<a id="paper-anomalycraft"></a>
+
+#### AnomalyCraft-700K: Component-Level Controllable and Verifiable Synthetic Anomalies for Fine-Grained Video Anomaly Understanding
+
+[![AAAI](https://img.shields.io/badge/AAAI-2027-000080)](<https://arxiv.org/abs/2609.06978>)
+[![Project](https://img.shields.io/badge/Project-Website-537A7A)](<https://github.com/Eagen-l/AnomalyCraft>)
+
+[论文](<https://arxiv.org/abs/2609.06978>) · [阅读笔记](<literature/catalog.md#paper-anomalycraft>) · [引用 / BibTeX](<literature/citations.md#cite-anomalycraft>)
+
+> **AnomalyCraft-700K · 语义组件控制生成与逐项验证**
+>
+> 以细粒度语义组件控制异常视频生成，逐组件校正文图不一致，并构造类别相关的困难正常样本，支持多任务异常理解。
+
+[![AnomalyCraft-700K：图 2：AnomalyCraft 视频异常数据生成流程。](assets/papers/anomalycraft.png)](assets/papers/anomalycraft.png)
+
+*图 2：AnomalyCraft 视频异常数据生成流程。 Long, Yuzhou et al. / AnomalyCraft-700K · [来源](<assets/papers/README.md#figure-anomalycraft>)*
+
+---
+
+<a id="paper-core-vad"></a>
+
+#### CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift
+
+[![AAAI](https://img.shields.io/badge/AAAI-2027-000080)](<https://arxiv.org/abs/2612.26062>)
+[![Code](https://img.shields.io/github/stars/PerceptualAI-Lab/CORE-VAD?style=social&label=Code&logo=github)](<https://github.com/PerceptualAI-Lab/CORE-VAD>)
+[![Project](https://img.shields.io/badge/Project-Website-537A7A)](<https://perceptualai-lab.github.io/CORE-VAD/>)
+
+[论文](<https://arxiv.org/abs/2612.26062>) · [阅读笔记](<literature/catalog.md#paper-core-vad>) · [引用 / BibTeX](<literature/citations.md#cite-core-vad>)
+
+> **CORE-VAD · 上下文标签漂移与累积偏离**
+>
+> 同一事件在不同上下文可能对应不同异常标签；冻结 MLLM 作为判别编码器，结合无参数视觉词元剪枝、累积偏离与上下文感知 MIL。
+
+[![CORE-VAD 原论文方法图](assets/papers/core-vad.png)](assets/papers/core-vad.png)
+
+*Figure 3：CORE-VAD 方法框架。 Juhyun Park et al. / CORE-VAD · [来源](<assets/papers/README.md#figure-core-vad>)*
+
+---
+
+<a id="paper-dimo-vad"></a>
+
+#### DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection
+
+[![AAAI](https://img.shields.io/badge/AAAI-2027-000080)](<https://guowen-xu.github.io/publications/>)
+
+[论文](<https://guowen-xu.github.io/publications/>) · [阅读笔记](<literature/catalog.md#paper-dimo-vad>) · [引用 / BibTeX](<literature/citations.md#cite-dimo-vad>)
+
+> **DiMo-VAD · 分歧触发协作辩论与时序记忆**
+>
+> 依据题名，使用分歧触发的协作—辩论推理与角色感知时序记忆应对视频异常检测。
+
+方法归类按题名暂定，[核验依据](<https://guowen-xu.github.io/publications/>)。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-dimo-vad>)*
+
+---
+
+<a id="paper-safe-vad"></a>
+
+#### SAFE-VAD: Sparse Autoencoder Features of Frozen MLLMs for Tuning-Free Video Anomaly Detection
+
+[![AAAI](https://img.shields.io/badge/AAAI-2027-000080)](<https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/>)
+
+[论文](<https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/>) · [阅读笔记](<literature/catalog.md#paper-safe-vad>) · [引用 / BibTeX](<literature/citations.md#cite-safe-vad>)
+
+> **SAFE-VAD · 稀疏自编码器内部特征**
+>
+> 依据题名，利用冻结多模态大模型的稀疏自编码器特征进行免调参视频异常检测。
+
+方法归类按题名暂定，[核验依据](<https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/>)。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-safe-vad>)*
+
+---
+
+<a id="paper-scsm-cda"></a>
+
+#### Scene-Conditioned Semantic Modeling and Consensus-Diversity Aggregation for Federated Weakly Supervised Video Anomaly Detection
+
+[![AAAI](https://img.shields.io/badge/AAAI-2027-000080)](<https://visuang.github.io/>)
+
+[论文](<https://visuang.github.io/>) · [阅读笔记](<literature/catalog.md#paper-scsm-cda>) · [引用 / BibTeX](<literature/citations.md#cite-scsm-cda>)
+
+> **Scene-Conditioned VAD · 场景语义与联邦聚合**
+>
+> 依据题名，面向联邦弱监督 VAD 的场景条件语义建模和共识—多样性聚合。
+
+方法归类按题名暂定，[核验依据](<https://visuang.github.io/>)。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-scsm-cda>)*
+
+---
+
+<a id="paper-free-the-normal"></a>
+
+#### Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection
+
+[![AAAI](https://img.shields.io/badge/AAAI-2027-000080)](<https://arxiv.org/abs/2612.19737>)
+
+[论文](<https://arxiv.org/abs/2612.19737>) · [阅读笔记](<literature/catalog.md#paper-free-the-normal>) · [引用 / BibTeX](<literature/citations.md#cite-free-the-normal>)
+
+> **SD-MIL · 正常异常语义解耦监督**
+>
+> 在仅视频级标签条件下，分离异常语义保持与正常语义增强目标，通过相对响应挖掘异常视频中的可靠正常片段。
+
+[![SD-MIL 原论文方法图](assets/papers/free-the-normal.png)](assets/papers/free-the-normal.png)
+
+*Figure 2：SD-MIL 方法框架。 Zhanjie Wu et al. / SD-MIL · [来源](<assets/papers/README.md#figure-free-the-normal>)*
+
+---
+
+<a id="paper-temporal-anomaly-allocation"></a>
+
+#### Temporal Anomaly-Aware Representation Allocation for Weakly Supervised Video Anomaly Detection
+
+[![AAAI](https://img.shields.io/badge/AAAI-2027-000080)](<https://beierzhu.github.io/publications/>)
+
+[论文](<https://beierzhu.github.io/publications/>) · [阅读笔记](<literature/catalog.md#paper-temporal-anomaly-allocation>) · [引用 / BibTeX](<literature/citations.md#cite-temporal-anomaly-allocation>)
+
+> **Temporal Allocation · 时序异常感知表征分配**
+>
+> 依据题名，利用时序异常感知的表征分配改善弱监督视频异常检测。
+
+方法归类按题名暂定，[核验依据](<https://beierzhu.github.io/publications/>)。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-temporal-anomaly-allocation>)*
+
+---
+
+
+<a id="year-2027-iclr"></a>
+
+### ICLR
+
+<a id="paper-aria"></a>
+
+#### ARIA: Adaptive Reasoning for Video Anomaly Detection with Vision-Language Model
+
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4B0082)](<https://openreview.net/forum?id=Z5iWtuFRLd>)
+
+[论文](<https://openreview.net/forum?id=Z5iWtuFRLd>) · [阅读笔记](<literature/catalog.md#paper-aria>) · [引用 / BibTeX](<literature/citations.md#cite-aria>)
+
+> **ARIA · 停止补看协作的自适应路由**
+>
+> 对初始回答做可靠性估计与自适应路由，选择直接停止、加密视觉采样或引入另一模型的解释，依据纠错结果学习路由策略。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-aria>)*
+
+---
+
+<a id="paper-camvlm"></a>
+
+#### Thinking with Cameras: Active Visual Reasoning via Dynamic Viewpoint Control for Surveillance Video Understanding
+
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4B0082)](<https://arxiv.org/abs/2609.06475>)
+[![Project](https://img.shields.io/badge/Project-Website-537A7A)](<https://github.com/xiaozhang79/CamVLM>)
+
+[论文](<https://arxiv.org/abs/2609.06475>) · [阅读笔记](<literature/catalog.md#paper-camvlm>) · [引用 / BibTeX](<literature/citations.md#cite-camvlm>)
+
+> **CamVLM · 动态视角控制主动视觉推理**
+>
+> 将监控录像完整画面视作虚拟全景，逐步执行模拟相机的平移和缩放动作，用强化学习获取任务相关视觉证据；构建 CCTV-Anomaly 和 CamTrack-53K。
+
+[![CamVLM 原论文方法图](assets/papers/camvlm.png)](assets/papers/camvlm.png)
+
+*Figure 3：CamVLM 方法框架。 Xiao Zhang et al. / CamVLM · [来源](<assets/papers/README.md#figure-camvlm>)*
+
+---
+
+<a id="paper-disco-vad"></a>
+
+#### DisCo: Distillation via Conflict for Weakly Supervised Video Anomaly Detection
+
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4B0082)](<https://openreview.net/forum?id=8nDPn8kPUe>)
+
+[论文](<https://openreview.net/forum?id=8nDPn8kPUe>) · [阅读笔记](<literature/catalog.md#paper-disco-vad>) · [引用 / BibTeX](<literature/citations.md#cite-disco-vad>)
+
+> **DisCo · 冲突驱动的语义蒸馏**
+>
+> 利用语义与运动冲突选择异常类别，将视觉语言模型知识蒸馏至轻量弱监督检测器，推理不再调用 VLM。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-disco-vad>)*
+
+---
+
+<a id="paper-homeace"></a>
+
+#### HomeACE: A Comprehensive Evaluation Benchmark for Home Anomaly Video Understanding
+
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4B0082)](<https://openreview.net/forum?id=GCPTdL1JNC>)
+
+[论文](<https://openreview.net/forum?id=GCPTdL1JNC>) · [阅读笔记](<literature/catalog.md#paper-homeace>) · [引用 / BibTeX](<literature/citations.md#cite-homeace>)
+
+> **HomeACE · 家庭异常与风险视频评测**
+>
+> 构建家庭视频异常理解评测，区分正常、仅有风险与已发生异常，涵盖真实和生成视频，关注家庭环境中的异常与风险理解。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-homeace>)*
+
+---
+
+<a id="paper-openva-bench"></a>
+
+#### OpenVA-Bench: Evaluating Open-World Video Anomaly Understanding
+
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4B0082)](<https://openreview.net/forum?id=rpXERv433g>)
+
+[论文](<https://openreview.net/forum?id=rpXERv433g>) · [阅读笔记](<literature/catalog.md#paper-openva-bench>) · [引用 / BibTeX](<literature/citations.md#cite-openva-bench>)
+
+> **OpenVA-Bench · 开放世界异常理解基准**
+>
+> 面向开放世界视频异常理解，考察已知类别与未知异常事件的区分，并评估模型置信和解释。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-openva-bench>)*
+
+---
+
+<a id="paper-pulse"></a>
+
+#### PULSE: Prototype-Based Latent Surprise Detects Physics Anomalies
+
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4B0082)](<https://openreview.net/forum?id=l4Z3IUQtuU>)
+
+[论文](<https://openreview.net/forum?id=l4Z3IUQtuU>) · [阅读笔记](<literature/catalog.md#paper-pulse>) · [引用 / BibTeX](<literature/citations.md#cite-pulse>)
+
+> **PULSE · 多未来原型潜空间异常评分**
+>
+> 在正常视频的冻结视觉特征空间中学习物理动态，将正常特征聚类成原型并预测概率分布，以潜空间惊讶度区分异常演化与多种合理未来。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-pulse>)*
+
+---
+
+<a id="paper-rba-vad"></a>
+
+#### Representation--Behavior Alignment for Explainable Weakly-Supervised Video Anomaly Detection
+
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4B0082)](<https://arxiv.org/abs/2610.05129>)
+
+[论文](<https://arxiv.org/abs/2610.05129>) · [阅读笔记](<literature/catalog.md#paper-rba-vad>) · [引用 / BibTeX](<literature/citations.md#cite-rba-vad>)
+
+> **RBA · 表征行为对齐**
+>
+> 针对多模态模型内部判别表征与原生输出不一致的问题，用视频级弱监督适配部分注意力模块，对齐表征和异常行为输出。
+
+[![RBA 原论文方法图](assets/papers/rba-vad.png)](assets/papers/rba-vad.png)
+
+*Figure 3：RBA 方法框架。 Chao Huang et al. / RBA · [来源](<assets/papers/README.md#figure-rba-vad>)*
+
+---
+
+<a id="paper-savor"></a>
+
+#### When Anomalies Are Too Small to See: Organizing evidence for Video Anomaly Detection
+
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4B0082)](<https://openreview.net/forum?id=SM3s5iEIOw>)
+
+[论文](<https://openreview.net/forum?id=SM3s5iEIOw>) · [阅读笔记](<literature/catalog.md#paper-savor>) · [引用 / BibTeX](<literature/citations.md#cite-savor>)
+
+> **SAVOR · 小目标跨帧证据组织**
+>
+> 针对小目标异常被背景掩盖的问题，融合时序压缩、空间事件推理及跨帧关联，组织细小对象的证据以提高检测与定位。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-savor>)*
+
+---
+
+<a id="paper-seeing-twice"></a>
+
+#### Seeing Twice: Hierarchical Re-Observation for Training-Free Video Anomaly Detection
+
+[![ICLR](https://img.shields.io/badge/ICLR-2027-4B0082)](<https://openreview.net/forum?id=xNUPi0q71L>)
+
+[论文](<https://openreview.net/forum?id=xNUPi0q71L>) · [阅读笔记](<literature/catalog.md#paper-seeing-twice>) · [引用 / BibTeX](<literature/citations.md#cite-seeing-twice>)
+
+> **Seeing Twice · 层次重观察与语义消歧**
+>
+> 免训练地对单一粒度下观测不足的区间开展层次化补看，联合相关时间区间以恢复隐含线索，并以视觉一致性筛选语义判断。
+
+*配图待补：尚未取得可核验的论文原图。[查看检索记录](<assets/papers/README.md#missing-seeing-twice>)*
+
+---
+
 
 <a id="year-2026"></a>
 
@@ -1015,25 +1307,6 @@ Evaluations and Datasets · [论文](<https://neurips.cc/virtual/2026/poster/139
 [![AgenticVAU：图 2：多智能体通过探索、观察、证据记忆与验证形成异常判断。](assets/papers/agenticvau.png)](assets/papers/agenticvau.png)
 
 *图 2：多智能体通过探索、观察、证据记忆与验证形成异常判断。 Duan, Yuxiang et al. / AgenticVAU · [来源](<assets/papers/README.md#figure-agenticvau>)*
-
----
-
-<a id="paper-anomalycraft"></a>
-
-#### AnomalyCraft-700K: Component-Level Controllable and Verifiable Synthetic Anomalies for Fine-Grained Video Anomaly Understanding
-
-[![arXiv](https://img.shields.io/badge/arXiv-2026-b31b1b?logo=arxiv)](<https://arxiv.org/abs/2609.06978>)
-[![Project](https://img.shields.io/badge/Project-Website-537A7A)](<https://github.com/Eagen-l/AnomalyCraft>)
-
-[论文](<https://arxiv.org/abs/2609.06978>) · [阅读笔记](<literature/catalog.md#paper-anomalycraft>) · [引用 / BibTeX](<literature/citations.md#cite-anomalycraft>)
-
-> **AnomalyCraft-700K · 语义组件控制生成与逐项验证**
->
-> 以细粒度语义组件控制异常视频生成，逐组件校正文图不一致，并构造类别相关的困难正常样本，支持多任务异常理解。
-
-[![AnomalyCraft-700K：图 2：AnomalyCraft 视频异常数据生成流程。](assets/papers/anomalycraft.png)](assets/papers/anomalycraft.png)
-
-*图 2：AnomalyCraft 视频异常数据生成流程。 Long, Yuzhou et al. / AnomalyCraft-700K · [来源](<assets/papers/README.md#figure-anomalycraft>)*
 
 ---
 

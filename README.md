@@ -15,9 +15,9 @@ A curated reading collection on **anomaly understanding**: what happened, why it
 
 ## Latest update
 
-**2026-10-04** — The **visual anomaly understanding** map now prioritizes layout within each year: independent route spacing, approximate publication order, and year labels without quarter ticks. The fixed **7400×2576** canvas holds **87 stations**, retaining all **57 papers on the lower understanding routes**. TTHF remains in supplementary reading; the **127-paper** library and **39 data resources** are preserved. See the [selection and layout notes](research/video-understanding-focus-2026-10-04.md) and [changelog](CHANGELOG.md).
+**2026-12-24** — Added research from AAAI 2027 (7 papers) and ICLR 2027 (9 papers): 15 new entries and one venue update for AnomalyCraft-700K, without duplication. The library now contains **142 papers**, **97 map stations**, seven directions and 39 data resources. All previous 87 stations remain, with 10 representative additions on a fixed **7400×2576** canvas. See the [coverage and acceptance audit](research/aaai-iclr-2027-2026-12-24.md) and [changelog](CHANGELOG.md).
 
-103 papers include original figures; see [image sources and pending figures](assets/papers/README.md).
+107 papers include original figures; see [image sources and pending figures](assets/papers/README.md).
 
 ## Preprints
 
@@ -32,8 +32,8 @@ Conference names open the latest paper lists; year links browse earlier editions
 - [![ECCV 2026](https://img.shields.io/badge/ECCV-2026-0B84FE?style=flat)](llm4vad.md#year-2026-eccv) — European Conference on Computer Vision · [2024](llm4vad.md#year-2024-eccv)
 - [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-2DB55D?style=flat)](llm4vad.md#year-2026-neurips) — Neural Information Processing Systems · [2025](llm4vad.md#year-2025-neurips) · [2024](llm4vad.md#year-2024-neurips)
 - [![ICML 2026](https://img.shields.io/badge/ICML-2026-FF6B6B?style=flat)](llm4vad.md#year-2026-icml) — International Conference on Machine Learning · [2025](llm4vad.md#year-2025-icml)
-- [![ICLR 2026](https://img.shields.io/badge/ICLR-2026-4B0082?style=flat)](llm4vad.md#year-2026-iclr) — International Conference on Learning Representations · [2025](llm4vad.md#year-2025-iclr)
-- [![AAAI 2026](https://img.shields.io/badge/AAAI-2026-000080?style=flat)](llm4vad.md#year-2026-aaai) — AAAI Conference on Artificial Intelligence · [2025](llm4vad.md#year-2025-aaai) · [2024](llm4vad.md#year-2024-aaai) · [2023](llm4vad.md#year-2023-aaai)
+- [![ICLR 2027](https://img.shields.io/badge/ICLR-2027-4B0082?style=flat)](llm4vad.md#year-2027-iclr) — International Conference on Learning Representations · [2026](llm4vad.md#year-2026-iclr) · [2025](llm4vad.md#year-2025-iclr)
+- [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-000080?style=flat)](llm4vad.md#year-2027-aaai) — AAAI Conference on Artificial Intelligence · [2026](llm4vad.md#year-2026-aaai) · [2025](llm4vad.md#year-2025-aaai) · [2024](llm4vad.md#year-2024-aaai) · [2023](llm4vad.md#year-2023-aaai)
 - [![IJCAI 2026](https://img.shields.io/badge/IJCAI-2026-537A7A?style=flat)](llm4vad.md#year-2026-ijcai) — International Joint Conference on Artificial Intelligence
 - [![ACM MM 2026](https://img.shields.io/badge/ACM_MM-2026-FF69B4?style=flat)](llm4vad.md#year-2026-acm-mm) — ACM Multimedia · [2025](llm4vad.md#year-2025-acm-mm) · [2024](llm4vad.md#year-2024-acm-mm)
 - [![ACL 2026](https://img.shields.io/badge/ACL-2026-537A7A?style=flat)](llm4vad.md#year-2026-acl) — Annual Meeting of the Association for Computational Linguistics

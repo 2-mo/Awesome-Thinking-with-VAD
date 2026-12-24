@@ -15,9 +15,9 @@
 
 ## 最新更新
 
-**2026-10-04** — **视觉异常理解**地图改为“年份准确、年内布局优先”：各线路独立分配横向间距，保留大致先后，去掉季度刻度。固定 **7400×2576**，当前 **87 站**；下方理解相关 **57 篇全部保留**，TTHF 留作补充阅读。完整目录 **127 篇**、数据资源 **39 项**不变。详见[选篇与布局记录](research/video-understanding-focus-2026-10-04.md)及[更新记录](CHANGELOG.md)。
+**2026-12-24** — 补录 AAAI 2027（7 篇）和 ICLR 2027（9 篇）研究：新增 15 篇，AnomalyCraft-700K 更新为 AAAI 2027（不重复计数）。完整目录 **142 篇**、地图 **97 站**、7 个方向和 39 项数据资源；保留此前 87 个站点，新增 10 个代表性站点，固定 **7400×2576** 画幅。详见[本轮检索范围与录用核验](research/aaai-iclr-2027-2026-12-24.md)及[更新记录](CHANGELOG.md)。
 
-其中 103 篇配有论文原图，详见[图片来源与待补记录](assets/papers/README.md)。
+其中 107 篇配有论文原图，详见[图片来源与待补记录](assets/papers/README.md)。
 
 ## 预印本
 
@@ -32,8 +32,8 @@
 - [![ECCV 2026](https://img.shields.io/badge/ECCV-2026-0B84FE?style=flat)](llm4vad.md#year-2026-eccv) — European Conference on Computer Vision · [2024](llm4vad.md#year-2024-eccv)
 - [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-2DB55D?style=flat)](llm4vad.md#year-2026-neurips) — Neural Information Processing Systems · [2025](llm4vad.md#year-2025-neurips) · [2024](llm4vad.md#year-2024-neurips)
 - [![ICML 2026](https://img.shields.io/badge/ICML-2026-FF6B6B?style=flat)](llm4vad.md#year-2026-icml) — International Conference on Machine Learning · [2025](llm4vad.md#year-2025-icml)
-- [![ICLR 2026](https://img.shields.io/badge/ICLR-2026-4B0082?style=flat)](llm4vad.md#year-2026-iclr) — International Conference on Learning Representations · [2025](llm4vad.md#year-2025-iclr)
-- [![AAAI 2026](https://img.shields.io/badge/AAAI-2026-000080?style=flat)](llm4vad.md#year-2026-aaai) — AAAI Conference on Artificial Intelligence · [2025](llm4vad.md#year-2025-aaai) · [2024](llm4vad.md#year-2024-aaai) · [2023](llm4vad.md#year-2023-aaai)
+- [![ICLR 2027](https://img.shields.io/badge/ICLR-2027-4B0082?style=flat)](llm4vad.md#year-2027-iclr) — International Conference on Learning Representations · [2026](llm4vad.md#year-2026-iclr) · [2025](llm4vad.md#year-2025-iclr)
+- [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-000080?style=flat)](llm4vad.md#year-2027-aaai) — AAAI Conference on Artificial Intelligence · [2026](llm4vad.md#year-2026-aaai) · [2025](llm4vad.md#year-2025-aaai) · [2024](llm4vad.md#year-2024-aaai) · [2023](llm4vad.md#year-2023-aaai)
 - [![IJCAI 2026](https://img.shields.io/badge/IJCAI-2026-537A7A?style=flat)](llm4vad.md#year-2026-ijcai) — International Joint Conference on Artificial Intelligence
 - [![ACM MM 2026](https://img.shields.io/badge/ACM_MM-2026-FF69B4?style=flat)](llm4vad.md#year-2026-acm-mm) — ACM Multimedia · [2025](llm4vad.md#year-2025-acm-mm) · [2024](llm4vad.md#year-2024-acm-mm)
 - [![ACL 2026](https://img.shields.io/badge/ACL-2026-537A7A?style=flat)](llm4vad.md#year-2026-acl) — Annual Meeting of the Association for Computational Linguistics

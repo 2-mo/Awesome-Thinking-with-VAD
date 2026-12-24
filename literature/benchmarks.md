@@ -113,7 +113,7 @@
 
 获取：作者页提供视频整包、分包及测试时序标注入口；本轮未逐包下载。
 
-相关工作：[VadCLIP](<catalog.md#paper-vadclip>) · [LAVAD](<catalog.md#paper-lavad>) · [Ex-VAD](<catalog.md#paper-ex-vad>) · [EventVAD](<catalog.md#paper-eventvad>) · [MoniTor](<catalog.md#paper-monitor>) · [OVVAD](<catalog.md#paper-ovvad>) · [TPWNG](<catalog.md#paper-tpwng>) · [UCA](<catalog.md#paper-uca-paper>) · [Anomize](<catalog.md#paper-anomize>) · [VA-GPT](<catalog.md#paper-va-gpt>) · [LAVIDA](<catalog.md#paper-lavida>) · [LAS-VAD](<catalog.md#paper-las-vad>) · [VADTree](<catalog.md#paper-vadtree>) · [MemoVAD](<catalog.md#paper-memovad>) · [Flashback](<catalog.md#paper-flashback>) · [LRPO](<catalog.md#paper-lrpo>) · [TD-VAD](<catalog.md#paper-td-vad>) · [URF-ZS-HVAA](<catalog.md#paper-urf-zs-hvaa>) · [CLUE-VAD](<catalog.md#paper-clue-vad>) · [HeadHunt-VAD](<catalog.md#paper-headhunt-vad>) · [Probe-VAD](<catalog.md#paper-probe-vad>) · [HiProbe-VAD](<catalog.md#paper-hiprobe-vad>) · [PEL](<catalog.md#paper-pel>) · [PromptVAD](<catalog.md#paper-promptvad>) · [PA-VAD](<catalog.md#paper-pa-vad>) · [S2MGraph-VAD](<catalog.md#paper-s2mgraph-vad>) · [DSRL](<catalog.md#paper-dsrl>) · [PiercingEye](<catalog.md#paper-piercingeye>) · [MGFN](<catalog.md#paper-mgfn>) · [UR-DMU](<catalog.md#paper-ur-dmu>) · [FPDM](<catalog.md#paper-fpdm>) · [BN-WVAD](<catalog.md#paper-bn-wvad>) · [PE-MIL](<catalog.md#paper-pe-mil>) · [FedVAD](<catalog.md#paper-fedvad>) · [PI-VAD](<catalog.md#paper-pi-vad>) · [LEC-VAD](<catalog.md#paper-lec-vad>) · [D²MIL](<catalog.md#paper-d2mil>) · [STPrompt](<catalog.md#paper-stprompt>) · [Fine-VAD](<catalog.md#paper-fine-vad>)
+相关工作：[VadCLIP](<catalog.md#paper-vadclip>) · [LAVAD](<catalog.md#paper-lavad>) · [Ex-VAD](<catalog.md#paper-ex-vad>) · [EventVAD](<catalog.md#paper-eventvad>) · [MoniTor](<catalog.md#paper-monitor>) · [OVVAD](<catalog.md#paper-ovvad>) · [TPWNG](<catalog.md#paper-tpwng>) · [UCA](<catalog.md#paper-uca-paper>) · [Anomize](<catalog.md#paper-anomize>) · [VA-GPT](<catalog.md#paper-va-gpt>) · [LAVIDA](<catalog.md#paper-lavida>) · [LAS-VAD](<catalog.md#paper-las-vad>) · [VADTree](<catalog.md#paper-vadtree>) · [MemoVAD](<catalog.md#paper-memovad>) · [Flashback](<catalog.md#paper-flashback>) · [LRPO](<catalog.md#paper-lrpo>) · [TD-VAD](<catalog.md#paper-td-vad>) · [URF-ZS-HVAA](<catalog.md#paper-urf-zs-hvaa>) · [CLUE-VAD](<catalog.md#paper-clue-vad>) · [HeadHunt-VAD](<catalog.md#paper-headhunt-vad>) · [Probe-VAD](<catalog.md#paper-probe-vad>) · [HiProbe-VAD](<catalog.md#paper-hiprobe-vad>) · [PEL](<catalog.md#paper-pel>) · [PromptVAD](<catalog.md#paper-promptvad>) · [PA-VAD](<catalog.md#paper-pa-vad>) · [S2MGraph-VAD](<catalog.md#paper-s2mgraph-vad>) · [DSRL](<catalog.md#paper-dsrl>) · [PiercingEye](<catalog.md#paper-piercingeye>) · [MGFN](<catalog.md#paper-mgfn>) · [UR-DMU](<catalog.md#paper-ur-dmu>) · [FPDM](<catalog.md#paper-fpdm>) · [BN-WVAD](<catalog.md#paper-bn-wvad>) · [PE-MIL](<catalog.md#paper-pe-mil>) · [FedVAD](<catalog.md#paper-fedvad>) · [PI-VAD](<catalog.md#paper-pi-vad>) · [LEC-VAD](<catalog.md#paper-lec-vad>) · [D²MIL](<catalog.md#paper-d2mil>) · [STPrompt](<catalog.md#paper-stprompt>) · [Fine-VAD](<catalog.md#paper-fine-vad>) · [SD-MIL](<catalog.md#paper-free-the-normal>) · [ARIA](<catalog.md#paper-aria>)
 
 来源：[1](<https://openaccess.thecvf.com/content_cvpr_2018/html/Sultani_Real-World_Anomaly_Detection_CVPR_2018_paper.html>) · [2](<https://www.crcv.ucf.edu/research/real-world-anomaly-detection-in-surveillance-videos/>)
 
@@ -142,7 +142,7 @@
 
 获取：官方页提供视频、测试标注及特征；旧百度训练链接标为失效，另有阿里云与 OneDrive 入口。
 
-相关工作：[VadCLIP](<catalog.md#paper-vadclip>) · [LAVAD](<catalog.md#paper-lavad>) · [Ex-VAD](<catalog.md#paper-ex-vad>) · [EventVAD](<catalog.md#paper-eventvad>) · [MoniTor](<catalog.md#paper-monitor>) · [OVVAD](<catalog.md#paper-ovvad>) · [TPWNG](<catalog.md#paper-tpwng>) · [Anomize](<catalog.md#paper-anomize>) · [VA-GPT](<catalog.md#paper-va-gpt>) · [LAVIDA](<catalog.md#paper-lavida>) · [LAS-VAD](<catalog.md#paper-las-vad>) · [VADTree](<catalog.md#paper-vadtree>) · [MemoVAD](<catalog.md#paper-memovad>) · [Flashback](<catalog.md#paper-flashback>) · [LRPO](<catalog.md#paper-lrpo>) · [TD-VAD](<catalog.md#paper-td-vad>) · [URF-ZS-HVAA](<catalog.md#paper-urf-zs-hvaa>) · [CLUE-VAD](<catalog.md#paper-clue-vad>) · [HeadHunt-VAD](<catalog.md#paper-headhunt-vad>) · [Probe-VAD](<catalog.md#paper-probe-vad>) · [HiProbe-VAD](<catalog.md#paper-hiprobe-vad>) · [PEL](<catalog.md#paper-pel>) · [PromptVAD](<catalog.md#paper-promptvad>) · [PA-VAD](<catalog.md#paper-pa-vad>) · [S2MGraph-VAD](<catalog.md#paper-s2mgraph-vad>) · [DEAL](<catalog.md#paper-deal-vad>) · [DSRL](<catalog.md#paper-dsrl>) · [PiercingEye](<catalog.md#paper-piercingeye>) · [MGFN](<catalog.md#paper-mgfn>) · [UR-DMU](<catalog.md#paper-ur-dmu>) · [BN-WVAD](<catalog.md#paper-bn-wvad>) · [PE-MIL](<catalog.md#paper-pe-mil>) · [FedVAD](<catalog.md#paper-fedvad>) · [PI-VAD](<catalog.md#paper-pi-vad>) · [LEC-VAD](<catalog.md#paper-lec-vad>) · [Fine-VAD](<catalog.md#paper-fine-vad>)
+相关工作：[VadCLIP](<catalog.md#paper-vadclip>) · [LAVAD](<catalog.md#paper-lavad>) · [Ex-VAD](<catalog.md#paper-ex-vad>) · [EventVAD](<catalog.md#paper-eventvad>) · [MoniTor](<catalog.md#paper-monitor>) · [OVVAD](<catalog.md#paper-ovvad>) · [TPWNG](<catalog.md#paper-tpwng>) · [Anomize](<catalog.md#paper-anomize>) · [VA-GPT](<catalog.md#paper-va-gpt>) · [LAVIDA](<catalog.md#paper-lavida>) · [LAS-VAD](<catalog.md#paper-las-vad>) · [VADTree](<catalog.md#paper-vadtree>) · [MemoVAD](<catalog.md#paper-memovad>) · [Flashback](<catalog.md#paper-flashback>) · [LRPO](<catalog.md#paper-lrpo>) · [TD-VAD](<catalog.md#paper-td-vad>) · [URF-ZS-HVAA](<catalog.md#paper-urf-zs-hvaa>) · [CLUE-VAD](<catalog.md#paper-clue-vad>) · [HeadHunt-VAD](<catalog.md#paper-headhunt-vad>) · [Probe-VAD](<catalog.md#paper-probe-vad>) · [HiProbe-VAD](<catalog.md#paper-hiprobe-vad>) · [PEL](<catalog.md#paper-pel>) · [PromptVAD](<catalog.md#paper-promptvad>) · [PA-VAD](<catalog.md#paper-pa-vad>) · [S2MGraph-VAD](<catalog.md#paper-s2mgraph-vad>) · [DEAL](<catalog.md#paper-deal-vad>) · [DSRL](<catalog.md#paper-dsrl>) · [PiercingEye](<catalog.md#paper-piercingeye>) · [MGFN](<catalog.md#paper-mgfn>) · [UR-DMU](<catalog.md#paper-ur-dmu>) · [BN-WVAD](<catalog.md#paper-bn-wvad>) · [PE-MIL](<catalog.md#paper-pe-mil>) · [FedVAD](<catalog.md#paper-fedvad>) · [PI-VAD](<catalog.md#paper-pi-vad>) · [LEC-VAD](<catalog.md#paper-lec-vad>) · [Fine-VAD](<catalog.md#paper-fine-vad>) · [SD-MIL](<catalog.md#paper-free-the-normal>) · [ARIA](<catalog.md#paper-aria>)
 
 来源：[1](<https://roc-ng.github.io/XD-Violence/>)
 
@@ -742,7 +742,7 @@ Forecaster 仅见事件前，Detective 见前后片段，Reporter 见完整视�
 
 获取：官方仓库公开 train、test、videos 目录，以及 train\_cue\_reason.json 和 test\_cue\_reason.json。
 
-相关工作：[CueBench / Cue-R1](<catalog.md#paper-cuebench>)
+相关工作：[CueBench / Cue-R1](<catalog.md#paper-cuebench>) · [CORE-VAD](<catalog.md#paper-core-vad>)
 
 来源：[1](<https://ojs.aaai.org/index.php/AAAI/article/view/38209>) · [2](<https://huggingface.co/datasets/CueBench/CueBench>) · [3](<https://huggingface.co/datasets/CueBench/CueBench/tree/main>)
 
@@ -1001,7 +1001,7 @@ Forecaster 仅见事件前，Detective 见前后片段，Reporter 见完整视�
 
 ### VALU
 
-[![ACL](https://img.shields.io/badge/ACL-2026-537A7A)](<https://aclanthology.org/2026.acl-long.56/>) [![Data](https://img.shields.io/badge/Data-%E9%A1%B9%E7%9B%AE%E5%85%A5%E5%8F%A3-537A7A)](<https://aclanthology.org/2026.acl-long.56/>)
+[![ACL](https://img.shields.io/badge/ACL-2026-537A7A)](<https://aclanthology.org/2026.acl-long.56/>) [![Data](https://img.shields.io/badge/Data-%E9%83%A8%E5%88%86%E5%BC%80%E6%94%BE-A87938)](<https://github.com/Mr-xiu/VALU#data>)
 
 > 以五个语义层级组织异常事件的时间边界与细粒度文本，支持时序定位、异常定位及描述细节辨析。
 
@@ -1014,11 +1014,13 @@ Forecaster 仅见事件前，Detective 见前后片段，Reporter 见完整视�
 <details>
 <summary>划分与相关工作</summary>
 
-按语义层级分别评估 temporal grounding、anomaly localization 和 detail discrimination。论文页写明将公开基准，本次未确认下载状态。
+按语义层级分别评估 temporal grounding、anomaly localization and description 及 anomaly description choice；作者公开 TDG、ALD、ADC 三组 Parquet 标注，UCF-Crime 与 ECVA 的掩码处理视频由 Hugging Face 提供，MSAD 视频需向原作者申请。
+
+获取：标注表与两类源视频公开，MSAD 需申请；具体文件内容未逐个下载核验。
 
 相关工作：[VALU](<catalog.md#paper-valu>)
 
-来源：[1](<https://aclanthology.org/2026.acl-long.56/>)
+来源：[1](<https://aclanthology.org/2026.acl-long.56/>) · [2](<https://github.com/Mr-xiu/VALU#data>) · [3](<https://huggingface.co/datasets/NIRCVAD/VALU/tree/main>)
 
 </details>
 

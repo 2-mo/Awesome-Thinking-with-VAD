@@ -1,6 +1,6 @@
 # 论文配图来源
 
-核验：2026-10-04 · 已配图 103 / 127 篇。由 data/catalog.json 自动生成。
+核验：2026-12-24 · 已配图 107 / 142 篇。由 data/catalog.json 自动生成。
 
 图片用于原论文导读，版权归原作者／出版方；不纳入本仓库文字与代码的许可。优先保留作者原图；PDF 图区仅作原图渲染，不重绘、补造或更改科研内容。这里的预印本／作者图版本可能早于正式发表版本，发表信息与图片来源分别记录。
 
@@ -111,6 +111,10 @@
 | <a id="figure-d2mil"></a>[D²MIL](<../../llm4vad.md#paper-d2mil>) | [图片](<d2mil.png>) | Figure 2：D²MIL 的动态去噪与视觉语言去偏复核。 | [原图 / PDF](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_Learning_from_Noisy_Supervision_A_Denoising-Debiasing_Framework_for_Weakly_Supervised_CVPR_2026_paper.pdf#page=4>) | [来源页面](<https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Learning_from_Noisy_Supervision_A_Denoising-Debiasing_Framework_for_Weakly_Supervised_CVPR_2026_paper.html>) | Yaxin Zhao et al. / CVPR 2026 | 2026-10-04 |
 | <a id="figure-stprompt"></a>[STPrompt](<../../llm4vad.md#paper-stprompt>) | [图片](<stprompt.png>) | Figure 2：STPrompt 的时序检测与空间定位双分支。 | [原图 / PDF](<https://arxiv.org/pdf/2408.05905#page=4>) | [来源页面](<https://arxiv.org/abs/2408.05905>) | Peng Wu et al. / ACM MM 2024 | 2026-10-04 |
 | <a id="figure-fine-vad"></a>[Fine-VAD](<../../llm4vad.md#paper-fine-vad>) | [图片](<fine-vad.png>) | Figure 2：Fine-VAD 从粗粒度到类别语义的渐进对齐。 | [原图 / PDF](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Fine-VAD_Towards_Fine-Grained_Video_Anomaly_Detection_via_Progressive_Cross-Granularity_Learning_CVPR_2026_paper.pdf#page=4>) | [来源页面](<https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Fine-VAD_Towards_Fine-Grained_Video_Anomaly_Detection_via_Progressive_Cross-Granularity_Learning_CVPR_2026_paper.html>) | Menghao Zhang et al. / CVPR 2026 | 2026-10-04 |
+| <a id="figure-core-vad"></a>[CORE-VAD](<../../llm4vad.md#paper-core-vad>) | [图片](<core-vad.png>) | Figure 3：CORE-VAD 方法框架。 | [原图 / PDF](<https://arxiv.org/html/2612.26062v1/framework.png>) | [来源页面](<https://arxiv.org/html/2612.26062v1>) | Juhyun Park et al. / CORE-VAD | 2026-12-24 |
+| <a id="figure-free-the-normal"></a>[SD-MIL](<../../llm4vad.md#paper-free-the-normal>) | [图片](<free-the-normal.png>) | Figure 2：SD-MIL 方法框架。 | [原图 / PDF](<https://arxiv.org/html/2612.19737v1/Framework.png>) | [来源页面](<https://arxiv.org/html/2612.19737v1>) | Zhanjie Wu et al. / SD-MIL | 2026-12-24 |
+| <a id="figure-rba-vad"></a>[RBA](<../../llm4vad.md#paper-rba-vad>) | [图片](<rba-vad.png>) | Figure 3：RBA 方法框架。 | [原图 / PDF](<https://arxiv.org/html/2610.05129v1/fig3.png>) | [来源页面](<https://arxiv.org/html/2610.05129v1>) | Chao Huang et al. / RBA | 2026-12-24 |
+| <a id="figure-camvlm"></a>[CamVLM](<../../llm4vad.md#paper-camvlm>) | [图片](<camvlm.png>) | Figure 3：CamVLM 方法框架。 | [原图 / PDF](<https://arxiv.org/html/2609.06475v1/fig_3.png>) | [来源页面](<https://arxiv.org/html/2609.06475v1>) | Xiao Zhang et al. / CamVLM | 2026-12-24 |
 
 ## 待补原图
 
@@ -307,3 +311,91 @@ IEEE 页面返回访问限制；未取得可核验的正文原图。
 本批次补齐书目与方法摘要；基础阅读条目的原图尚待整理。
 
 [已查来源 1](<https://europepmc.org/article/MED/34797762>)
+
+<a id="missing-safe-vad"></a>
+
+### SAFE-VAD
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/>)
+
+<a id="missing-scsm-cda"></a>
+
+### Scene-Conditioned VAD
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://visuang.github.io/>)
+
+<a id="missing-dimo-vad"></a>
+
+### DiMo-VAD
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://guowen-xu.github.io/publications/>)
+
+<a id="missing-temporal-anomaly-allocation"></a>
+
+### Temporal Allocation
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://beierzhu.github.io/publications/>)
+
+<a id="missing-homeace"></a>
+
+### HomeACE
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://acceptodds.com/papers/iclr2027-1685>) · [已查来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [已查来源 3](<https://openreview.net/forum?id=GCPTdL1JNC>)
+
+<a id="missing-openva-bench"></a>
+
+### OpenVA-Bench
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://acceptodds.com/papers/iclr2027-10857>) · [已查来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [已查来源 3](<https://openreview.net/forum?id=rpXERv433g>)
+
+<a id="missing-disco-vad"></a>
+
+### DisCo
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://acceptodds.com/papers/iclr2027-22553>) · [已查来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [已查来源 3](<https://openreview.net/forum?id=8nDPn8kPUe>)
+
+<a id="missing-aria"></a>
+
+### ARIA
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://acceptodds.com/papers/iclr2027-34648>) · [已查来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [已查来源 3](<https://openreview.net/forum?id=Z5iWtuFRLd>) · [已查来源 4](<https://panhe.org/>)
+
+<a id="missing-seeing-twice"></a>
+
+### Seeing Twice
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://acceptodds.com/papers/iclr2027-38444>) · [已查来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [已查来源 3](<https://openreview.net/forum?id=xNUPi0q71L>) · [已查来源 4](<https://zhangleuestc.cn/index.php/publications/>)
+
+<a id="missing-savor"></a>
+
+### SAVOR
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://acceptodds.com/papers/iclr2027-38475>) · [已查来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [已查来源 3](<https://openreview.net/forum?id=SM3s5iEIOw>) · [已查来源 4](<https://zhangleuestc.cn/index.php/publications/>)
+
+<a id="missing-pulse"></a>
+
+### PULSE
+
+暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
+
+[已查来源 1](<https://acceptodds.com/papers/iclr2027-33265>) · [已查来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [已查来源 3](<https://openreview.net/forum?id=l4Z3IUQtuU>)

@@ -58,7 +58,7 @@ test('duplicate local route definitions do not duplicate choices and missing pap
 
 test('restored model mechanisms and provisional understanding papers follow their intended routes', () => {
   assert.deepEqual(neighbors('alignment', 'headhunt-vad'), { previous: ['mpgdfl'], next: ['steervad'] });
-  assert.deepEqual(neighbors('evidence', 'seek-vau'), { previous: ['vto'], next: [] });
+  assert.deepEqual(neighbors('evidence', 'seek-vau'), { previous: ['vto'], next: ['aria'] });
   assert.deepEqual(neighbors('explanation', 'road'), { previous: ['prime-vad'], next: [] });
   assert.deepEqual(neighbors('explanation', 'ca-judge'), { previous: ['probe-vad'], next: [] });
 });

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-04",
+  "updatedAt": "2026-12-24",
   "clusters": [
     {
       "id": "alignment",
@@ -45,11 +45,14 @@
             "ewad",
             "deal-vad",
             "scene-dependent-vad",
-            "spherevad"
+            "spherevad",
+            "free-the-normal",
+            "core-vad",
+            "rba-vad"
           ],
           "evidence": {
             "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Majhi_Just_Dance_with_pi_A_Poly-modal_Inductor_for_Weakly-supervised_Video_CVPR_2025_paper.html",
-            "note": "蓝色连续主干合并语义检测和多模态理解；Fine-VAD 的细粒度语义、PI-VAD 的多模态诱导、HeadHunt-VAD 的内部注意力头等均为表征与理解阅读内容，不以是否输出自然语言解释划界。 连线是编辑阅读顺序，不声明方法继承。"
+            "note": "蓝色连续主干合并语义检测和多模态理解；Fine-VAD 的细粒度语义、PI-VAD 的多模态诱导、HeadHunt-VAD 的内部注意力头等均为表征与理解阅读内容，不以是否输出自然语言解释划界。 连线是编辑阅读顺序，不声明方法继承。 2027 年补录为同方向编辑阅读次序，不声明继承。 SD-MIL、CORE-VAD 与 RBA 对应正常异常语义解耦、MLLM 上下文表征以及内部表征与输出行为对齐。"
           }
         },
         {
@@ -171,11 +174,12 @@
             "memovad",
             "reactvau",
             "s2mgraph-vad",
-            "peer-vad"
+            "peer-vad",
+            "savor"
           ],
           "evidence": {
             "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Yuan_Towards_Surveillance_Video-and-Language_Understanding_New_Dataset_Baselines_and_Challenges_CVPR_2024_paper.html",
-            "note": "从 UCA 视频语言标注进入多粒度理解、有效词元、场景与原子动作语义、事件组织及在线记忆；保留连续主干，移出通用背景数据入口。连线为编辑阅读关联，不声明继承。"
+            "note": "从 UCA 视频语言标注进入多粒度理解、有效词元、场景与原子动作语义、事件组织及在线记忆；保留连续主干，移出通用背景数据入口。连线为编辑阅读关联，不声明继承。 SAVOR 补充小目标异常的跨帧组织与时序建模。"
           }
         }
       ]
@@ -231,11 +235,13 @@
             "pistachio",
             "ecva-anomshield",
             "tau-bench",
-            "tar-bench"
+            "tar-bench",
+            "homeace",
+            "openva-bench"
           ],
           "evidence": {
             "url": "https://icml.cc/virtual/2026/poster/66013",
-            "note": "后期评测阅读段从 CG-CoE 的结构化评价链与元评测共享节点接出，经 ECVA / AnomShield 的异常因果理解与 AnomEval 评测，连接 TAU-Bench、TAR-Bench 与 Pistachio。早期评测段在 Vad-R1-Plus 回接推理与验证主线，不再跨过 Anom-π 接到后段；两段沿用同一评测分类和颜色，通过各自真实论文节点接入网络。这是贡献关联与阅读次序，不是直接继承声明。 Pistachio 按用户提供的 2026-07-07 版本日期移至 CG-CoE 之后。"
+            "note": "后期评测阅读段从 CG-CoE 的结构化评价链与元评测共享节点接出，经 ECVA / AnomShield 的异常因果理解与 AnomEval 评测，连接 TAU-Bench、TAR-Bench 与 Pistachio。早期评测段在 Vad-R1-Plus 回接推理与验证主线，不再跨过 Anom-π 接到后段；两段沿用同一评测分类和颜色，通过各自真实论文节点接入网络。这是贡献关联与阅读次序，不是直接继承声明。 Pistachio 按用户提供的 2026-07-07 版本日期移至 CG-CoE 之后。 2027 年补录为同方向编辑阅读次序，不声明继承。"
           }
         },
         {
@@ -286,11 +292,12 @@
             "cg-coe",
             "o-vad",
             "clue-vad",
-            "avar"
+            "avar",
+            "dimo-vad"
           ],
           "evidence": {
             "url": "https://arxiv.org/abs/2607.18142",
-            "note": "按真实发表时间串联视频异常解释、因果与关系推理、反思验证和对象状态演化。O-VAD 是工业视频理解，回到主干；工业图像支线移出。 连线为编辑阅读关联，不声明直接继承。"
+            "note": "按真实发表时间串联视频异常解释、因果与关系推理、反思验证和对象状态演化。O-VAD 是工业视频理解，回到主干；工业图像支线移出。 连线为编辑阅读关联，不声明直接继承。 2027 年补录为同方向编辑阅读次序，不声明继承。"
           }
         },
         {
@@ -332,7 +339,7 @@
           ],
           "evidence": {
             "url": "https://neurips.cc/Downloads/2026",
-            "note": "保留语言判断、显式异常定义、规则与提示优化主干；ROAD 按题名的规则与上下文判断关联接入。保留题名暂定归类和方法细节待核验说明，连线不表示直接继承。"
+            "note": "保留语言判断、显式异常定义、规则与提示优化主干；ROAD 按题名的规则与上下文判断关联接入。保留题名暂定归类和方法细节待核验说明，连线不表示直接继承。 2027 年补录为同方向编辑阅读次序，不声明继承。"
           }
         },
         {
@@ -3970,8 +3977,8 @@
       "id": "anomalycraft",
       "shortTitle": "AnomalyCraft-700K",
       "title": "AnomalyCraft-700K: Component-Level Controllable and Verifiable Synthetic Anomalies for Fine-Grained Video Anomaly Understanding",
-      "year": 2026,
-      "venue": "arXiv",
+      "year": 2027,
+      "venue": "AAAI",
       "scope": "core",
       "cluster": "synthesis",
       "tasks": [
@@ -3989,14 +3996,18 @@
       "sources": [
         {
           "url": "https://arxiv.org/abs/2609.06978",
-          "note": "一手论文确认题名、方法与任务；arXiv v1 首发 2026-09-07，未核实正式会议录用。"
+          "note": "作者原始预印本（2026-09-07）核验题名、作者、机制；已有原图及时间线沿用首次公开日期。"
         },
         {
           "url": "https://github.com/Eagen-l/AnomalyCraft",
           "note": "作者项目仓库核验时仅有 README，故标为项目入口而非已发布代码。"
+        },
+        {
+          "url": "https://www.guansongpang.com/publications",
+          "note": "作者发表列表 2027 年 AAAI 条目确认录用；与原预印本为同一项工作。"
         }
       ],
-      "verifiedAt": "2026-09-30",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "mechanism": "语义组件控制生成与逐项验证",
       "timeline": {
@@ -4005,7 +4016,8 @@
         "source": {
           "url": "https://arxiv.org/abs/2609.06978",
           "note": "arXiv v1 submitted 2026-09-07."
-        }
+        },
+        "year": 2026
       },
       "comparison": {
         "outputs": {
@@ -4020,9 +4032,9 @@
         }
       },
       "citation": {
-        "key": "anomalycraft2026",
+        "key": "anomalycraft2027",
         "type": "misc",
-        "version": "preprint",
+        "version": "accepted",
         "title": "AnomalyCraft-700K: Component-Level Controllable and Verifiable Synthetic Anomalies for Fine-Grained Video Anomaly Understanding",
         "authors": [
           "Long, Yuzhou",
@@ -4031,17 +4043,20 @@
           "Wu, Peng",
           "Pang, Guansong"
         ],
-        "year": 2026,
+        "year": 2027,
         "url": "https://arxiv.org/abs/2609.06978",
         "sources": [
           {
             "url": "https://arxiv.org/abs/2609.06978",
-            "note": "一手页面引用元数据：核对该版本的题名、作者顺序、年份与出版信息。"
+            "note": "作者原始预印本（2026-09-07）核验题名、作者、机制；已有原图及时间线沿用首次公开日期。"
+          },
+          {
+            "url": "https://www.guansongpang.com/publications",
+            "note": "作者发表列表 2027 年 AAAI 条目确认录用；与原预印本为同一项工作。"
           }
         ],
-        "verifiedAt": "2026-09-30",
-        "arxivId": "2609.06978",
-        "doi": "10.48550/arXiv.2609.06978"
+        "verifiedAt": "2026-12-24",
+        "publication": "AAAI 2027"
       },
       "contribution": {
         "kind": "hybrid",
@@ -13565,6 +13580,1429 @@
         "credit": "Menghao Zhang et al. / CVPR 2026",
         "verifiedAt": "2026-10-04"
       }
+    },
+    {
+      "id": "core-vad",
+      "shortTitle": "CORE-VAD",
+      "title": "CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift",
+      "year": 2027,
+      "venue": "AAAI",
+      "scope": "core",
+      "cluster": "alignment",
+      "tasks": [
+        "异常检测",
+        "异常定位"
+      ],
+      "summary": "同一事件在不同上下文可能对应不同异常标签；冻结 MLLM 作为判别编码器，结合无参数视觉词元剪枝、累积偏离与上下文感知 MIL。",
+      "takeaway": "把异常判别从事件类别推进到场景条件和上下文。",
+      "limitation": "阅读关注：标签漂移协议、剪枝对微小异常线索的影响及冻结编码器与训练检测头的区别。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.26062",
+        "code": "https://github.com/PerceptualAI-Lab/CORE-VAD",
+        "project": "https://perceptualai-lab.github.io/CORE-VAD/"
+      },
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.26062",
+          "note": "作者 arXiv 注明 Accepted to AAAI 2027；摘要及有序作者。"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.26062v1",
+          "note": "正文 §3 与 Fig.3 核验细节。"
+        },
+        {
+          "url": "https://github.com/PerceptualAI-Lab/CORE-VAD",
+          "note": "公开训练、测试源码及 CueBench 标签漂移协议。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [
+        "cuebench-data"
+      ],
+      "mechanism": "上下文标签漂移与累积偏离",
+      "timeline": {
+        "month": 2,
+        "basis": "conference",
+        "source": {
+          "url": "https://aaai.org/conference/aaai/aaai-27/",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "corevad2027",
+        "title": "CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift",
+        "authors": [
+          "Juhyun Park",
+          "Giyeol Kim",
+          "Chanho Eom"
+        ],
+        "year": 2027,
+        "publication": "AAAI 2027",
+        "url": "https://arxiv.org/abs/2612.26062",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2612.26062",
+            "note": "作者 arXiv 注明 Accepted to AAAI 2027；摘要及有序作者。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.26062v1",
+            "note": "正文 §3 与 Fig.3 核验细节。"
+          },
+          {
+            "url": "https://github.com/PerceptualAI-Lab/CORE-VAD",
+            "note": "公开训练、测试源码及 CueBench 标签漂移协议。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "figure": {
+        "src": "assets/papers/core-vad.png",
+        "alt": "CORE-VAD 原论文方法图",
+        "caption": "Figure 3：CORE-VAD 方法框架。",
+        "sourceUrl": "https://arxiv.org/html/2612.26062v1/framework.png",
+        "sourcePageUrl": "https://arxiv.org/html/2612.26062v1",
+        "credit": "Juhyun Park et al. / CORE-VAD",
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://arxiv.org/abs/2612.26062",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "free-the-normal",
+      "shortTitle": "SD-MIL",
+      "title": "Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection",
+      "year": 2027,
+      "venue": "AAAI",
+      "scope": "core",
+      "cluster": "alignment",
+      "tasks": [
+        "异常检测",
+        "异常定位"
+      ],
+      "summary": "在仅视频级标签条件下，分离异常语义保持与正常语义增强目标，通过相对响应挖掘异常视频中的可靠正常片段。",
+      "takeaway": "正常片段不应因属于异常视频而被整体压制；细粒度识别需兼顾正常与异常语义。",
+      "limitation": "阅读关注：类别和时间定位 mAP；正文与算法中的排序域需按正式实现核对。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2612.19737"
+      },
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2612.19737",
+          "note": "作者 arXiv 注明 Accepted by AAAI 2027。"
+        },
+        {
+          "url": "https://arxiv.org/html/2612.19737v1",
+          "note": "正文与 Figure 2 核验训练机制及评测。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [
+        "ucf-crime",
+        "xd-violence"
+      ],
+      "mechanism": "正常异常语义解耦监督",
+      "timeline": {
+        "month": 2,
+        "basis": "conference",
+        "source": {
+          "url": "https://aaai.org/conference/aaai/aaai-27/",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "freethenormal2027",
+        "title": "Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection",
+        "authors": [
+          "Zhanjie Wu",
+          "Mingpi Tan",
+          "Haowei Liu",
+          "Mengjingcheng Mo",
+          "Changjiang Kuang",
+          "Shuang Li",
+          "Jiaxu Leng",
+          "Xinbo Gao"
+        ],
+        "year": 2027,
+        "publication": "AAAI 2027",
+        "url": "https://arxiv.org/abs/2612.19737",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2612.19737",
+            "note": "作者 arXiv 注明 Accepted by AAAI 2027。"
+          },
+          {
+            "url": "https://arxiv.org/html/2612.19737v1",
+            "note": "正文与 Figure 2 核验训练机制及评测。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "figure": {
+        "src": "assets/papers/free-the-normal.png",
+        "alt": "SD-MIL 原论文方法图",
+        "caption": "Figure 2：SD-MIL 方法框架。",
+        "sourceUrl": "https://arxiv.org/html/2612.19737v1/Framework.png",
+        "sourcePageUrl": "https://arxiv.org/html/2612.19737v1",
+        "credit": "Zhanjie Wu et al. / SD-MIL",
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://arxiv.org/abs/2612.19737",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "safe-vad",
+      "shortTitle": "SAFE-VAD",
+      "title": "SAFE-VAD: Sparse Autoencoder Features of Frozen MLLMs for Tuning-Free Video Anomaly Detection",
+      "year": 2027,
+      "venue": "AAAI",
+      "scope": "core",
+      "cluster": "alignment",
+      "tasks": [
+        "异常检测"
+      ],
+      "summary": "依据题名，利用冻结多模态大模型的稀疏自编码器特征进行免调参视频异常检测。",
+      "takeaway": "从内部表征寻找异常相关特征。",
+      "limitation": "阅读关注：全文公开后核对监督信号、评测协议、实际输出与方法机制。",
+      "links": {
+        "paper": "https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/"
+      },
+      "sources": [
+        {
+          "url": "https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/",
+          "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "稀疏自编码器内部特征",
+      "timeline": {
+        "month": 2,
+        "basis": "conference",
+        "source": {
+          "url": "https://aaai.org/conference/aaai/aaai-27/",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "safevad2027",
+        "title": "SAFE-VAD: Sparse Autoencoder Features of Frozen MLLMs for Tuning-Free Video Anomaly Detection",
+        "authors": [
+          "Minwoo Hong",
+          "Youngwan Jo",
+          "Hyunwook Jeong",
+          "Sanghyun Park"
+        ],
+        "year": 2027,
+        "publication": "AAAI 2027",
+        "url": "https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/",
+        "sources": [
+          {
+            "url": "https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/",
+            "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "classification": {
+        "basis": "title",
+        "evidence": {
+          "url": "https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/",
+          "note": "按题名暂定归类，尚未核验全文、训练设置或实验。"
+        }
+      },
+      "mapExclusion": {
+        "note": "作为同方向补充阅读保留在完整目录；固定宽幅主图优先展示直接异常理解、主动观察和新判据的代表性工作。"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/",
+            "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "scsm-cda",
+      "shortTitle": "Scene-Conditioned VAD",
+      "title": "Scene-Conditioned Semantic Modeling and Consensus-Diversity Aggregation for Federated Weakly Supervised Video Anomaly Detection",
+      "year": 2027,
+      "venue": "AAAI",
+      "scope": "core",
+      "cluster": "alignment",
+      "tasks": [
+        "异常检测"
+      ],
+      "summary": "依据题名，面向联邦弱监督 VAD 的场景条件语义建模和共识—多样性聚合。",
+      "takeaway": "关注分布式场景异质性与异常语义共享。",
+      "limitation": "阅读关注：全文公开后核对监督信号、评测协议、实际输出与方法机制。",
+      "links": {
+        "paper": "https://visuang.github.io/"
+      },
+      "sources": [
+        {
+          "url": "https://visuang.github.io/",
+          "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "场景语义与联邦聚合",
+      "timeline": {
+        "month": 2,
+        "basis": "conference",
+        "source": {
+          "url": "https://aaai.org/conference/aaai/aaai-27/",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "scsmcda2027",
+        "title": "Scene-Conditioned Semantic Modeling and Consensus-Diversity Aggregation for Federated Weakly Supervised Video Anomaly Detection",
+        "authors": [
+          "Jiaxu Leng",
+          "Zihao Tan",
+          "Mingpi Tan",
+          "Zhanjie Wu",
+          "Shuang Li",
+          "Ji Gan"
+        ],
+        "year": 2027,
+        "publication": "AAAI 2027",
+        "url": "https://visuang.github.io/",
+        "sources": [
+          {
+            "url": "https://visuang.github.io/",
+            "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "classification": {
+        "basis": "title",
+        "evidence": {
+          "url": "https://visuang.github.io/",
+          "note": "按题名暂定归类，尚未核验全文、训练设置或实验。"
+        }
+      },
+      "mapExclusion": {
+        "note": "作为同方向补充阅读保留在完整目录；固定宽幅主图优先展示直接异常理解、主动观察和新判据的代表性工作。"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://visuang.github.io/",
+            "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://visuang.github.io/",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "dimo-vad",
+      "shortTitle": "DiMo-VAD",
+      "title": "DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection",
+      "year": 2027,
+      "venue": "AAAI",
+      "scope": "core",
+      "cluster": "reasoning",
+      "tasks": [
+        "异常检测"
+      ],
+      "summary": "依据题名，使用分歧触发的协作—辩论推理与角色感知时序记忆应对视频异常检测。",
+      "takeaway": "将判断分歧作为协作推理的触发信号。",
+      "limitation": "阅读关注：全文公开后核对监督信号、评测协议、实际输出与方法机制。",
+      "links": {
+        "paper": "https://guowen-xu.github.io/publications/"
+      },
+      "sources": [
+        {
+          "url": "https://guowen-xu.github.io/publications/",
+          "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "分歧触发协作辩论与时序记忆",
+      "timeline": {
+        "month": 2,
+        "basis": "conference",
+        "source": {
+          "url": "https://aaai.org/conference/aaai/aaai-27/",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "dimovad2027",
+        "title": "DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection",
+        "authors": [
+          "Hangcheng Cao",
+          "Pengwei Wang",
+          "Guowen Xu",
+          "Ziyang He",
+          "Xinyuan Qian",
+          "Chaoshun Zuo",
+          "Haonan An",
+          "Shinan Liu",
+          "Hongwei Li"
+        ],
+        "year": 2027,
+        "publication": "AAAI 2027",
+        "url": "https://guowen-xu.github.io/publications/",
+        "sources": [
+          {
+            "url": "https://guowen-xu.github.io/publications/",
+            "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "classification": {
+        "basis": "title",
+        "evidence": {
+          "url": "https://guowen-xu.github.io/publications/",
+          "note": "按题名暂定归类，尚未核验全文、训练设置或实验。"
+        }
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://guowen-xu.github.io/publications/",
+            "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://guowen-xu.github.io/publications/",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "temporal-anomaly-allocation",
+      "shortTitle": "Temporal Allocation",
+      "title": "Temporal Anomaly-Aware Representation Allocation for Weakly Supervised Video Anomaly Detection",
+      "year": 2027,
+      "venue": "AAAI",
+      "scope": "core",
+      "cluster": "alignment",
+      "tasks": [
+        "异常检测"
+      ],
+      "summary": "依据题名，利用时序异常感知的表征分配改善弱监督视频异常检测。",
+      "takeaway": "关注不同时段表征分配与弱监督异常语义。",
+      "limitation": "阅读关注：全文公开后核对监督信号、评测协议、实际输出与方法机制。",
+      "links": {
+        "paper": "https://beierzhu.github.io/publications/"
+      },
+      "sources": [
+        {
+          "url": "https://beierzhu.github.io/publications/",
+          "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "时序异常感知表征分配",
+      "timeline": {
+        "month": 2,
+        "basis": "conference",
+        "source": {
+          "url": "https://aaai.org/conference/aaai/aaai-27/",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "temporalanomalyallocation2027",
+        "title": "Temporal Anomaly-Aware Representation Allocation for Weakly Supervised Video Anomaly Detection",
+        "authors": [
+          "Hui Lv",
+          "Zihao Chen",
+          "Beier Zhu",
+          "Rui Xu",
+          "Jianjun Qian"
+        ],
+        "year": 2027,
+        "publication": "AAAI 2027",
+        "url": "https://beierzhu.github.io/publications/",
+        "sources": [
+          {
+            "url": "https://beierzhu.github.io/publications/",
+            "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "classification": {
+        "basis": "title",
+        "evidence": {
+          "url": "https://beierzhu.github.io/publications/",
+          "note": "按题名暂定归类，尚未核验全文、训练设置或实验。"
+        }
+      },
+      "mapExclusion": {
+        "note": "作为同方向补充阅读保留在完整目录；固定宽幅主图优先展示直接异常理解、主动观察和新判据的代表性工作。"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://beierzhu.github.io/publications/",
+            "note": "作者或实验室公开发表列表确认题名、作者顺序与 AAAI 2027 录用。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://beierzhu.github.io/publications/",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "rba-vad",
+      "shortTitle": "RBA",
+      "title": "Representation--Behavior Alignment for Explainable Weakly-Supervised Video Anomaly Detection",
+      "year": 2027,
+      "venue": "ICLR",
+      "scope": "core",
+      "cluster": "alignment",
+      "tasks": [
+        "异常检测",
+        "异常解释"
+      ],
+      "summary": "针对多模态模型内部判别表征与原生输出不一致的问题，用视频级弱监督适配部分注意力模块，对齐表征和异常行为输出。",
+      "takeaway": "借助可解释内部表征提升异常输出一致性。",
+      "limitation": "阅读关注：隐藏状态判别方向与输出行为的对齐证据、轻量微调的泛化。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2610.05129"
+      },
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2610.05129",
+          "note": "作者公开预印本核验题名、摘要及作者。"
+        },
+        {
+          "url": "https://acceptodds.com/papers/iclr2027-1081",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        },
+        {
+          "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+          "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #1081 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=QLMHtA7hoi",
+          "note": "原始 OpenReview 论文入口。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "表征行为对齐",
+      "timeline": {
+        "month": 4,
+        "basis": "conference",
+        "source": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "rbavad2027",
+        "title": "Representation--Behavior Alignment for Explainable Weakly-Supervised Video Anomaly Detection",
+        "authors": [
+          "Chao Huang",
+          "Pengfei Wei",
+          "Kaige Li",
+          "Chengliang Liu",
+          "Wei Wang",
+          "Wenqi Ren",
+          "Xiaochun Cao"
+        ],
+        "year": 2027,
+        "publication": "ICLR 2027",
+        "url": "https://arxiv.org/abs/2610.05129",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2610.05129",
+            "note": "作者公开预印本核验题名、摘要及作者。"
+          },
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-1081",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #1081 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=QLMHtA7hoi",
+            "note": "原始 OpenReview 论文入口。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "figure": {
+        "src": "assets/papers/rba-vad.png",
+        "alt": "RBA 原论文方法图",
+        "caption": "Figure 3：RBA 方法框架。",
+        "sourceUrl": "https://arxiv.org/html/2610.05129v1/fig3.png",
+        "sourcePageUrl": "https://arxiv.org/html/2610.05129v1",
+        "credit": "Chao Huang et al. / RBA",
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://arxiv.org/abs/2610.05129",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "homeace",
+      "shortTitle": "HomeACE",
+      "title": "HomeACE: A Comprehensive Evaluation Benchmark for Home Anomaly Video Understanding",
+      "year": 2027,
+      "venue": "ICLR",
+      "scope": "core",
+      "cluster": "evaluation",
+      "tasks": [
+        "基准评测",
+        "异常解释",
+        "异常推理"
+      ],
+      "summary": "构建家庭视频异常理解评测，区分正常、仅有风险与已发生异常，涵盖真实和生成视频，关注家庭环境中的异常与风险理解。",
+      "takeaway": "区分当前异常与潜在风险，拓展监控异常评测。",
+      "limitation": "阅读关注：真实与合成数据分别表现、风险标签定义与可见证据。",
+      "links": {
+        "paper": "https://openreview.net/forum?id=GCPTdL1JNC"
+      },
+      "sources": [
+        {
+          "url": "https://acceptodds.com/papers/iclr2027-1685",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        },
+        {
+          "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+          "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #1685 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=GCPTdL1JNC",
+          "note": "原始 OpenReview 论文入口。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "家庭异常与风险视频评测",
+      "timeline": {
+        "month": 4,
+        "basis": "conference",
+        "source": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "pending",
+        "title": "HomeACE: A Comprehensive Evaluation Benchmark for Home Anomaly Video Understanding",
+        "year": 2027,
+        "url": "https://openreview.net/forum?id=GCPTdL1JNC",
+        "note": "公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-1685",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #1685 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=GCPTdL1JNC",
+            "note": "原始 OpenReview 论文入口。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-1685",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #1685 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=GCPTdL1JNC",
+            "note": "原始 OpenReview 论文入口。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "contribution": {
+        "kind": "resource",
+        "evidence": {
+          "url": "https://acceptodds.com/papers/iclr2027-1685",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        }
+      }
+    },
+    {
+      "id": "openva-bench",
+      "shortTitle": "OpenVA-Bench",
+      "title": "OpenVA-Bench: Evaluating Open-World Video Anomaly Understanding",
+      "year": 2027,
+      "venue": "ICLR",
+      "scope": "core",
+      "cluster": "evaluation",
+      "tasks": [
+        "基准评测",
+        "异常检测",
+        "异常解释"
+      ],
+      "summary": "面向开放世界视频异常理解，考察已知类别与未知异常事件的区分，并评估模型置信和解释。",
+      "takeaway": "从固定异常类别扩展到未知异常，衡量发现和解释能力。",
+      "limitation": "阅读关注：已知/未知划分、异常类别开放程度与置信校准。",
+      "links": {
+        "paper": "https://openreview.net/forum?id=rpXERv433g"
+      },
+      "sources": [
+        {
+          "url": "https://acceptodds.com/papers/iclr2027-10857",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        },
+        {
+          "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+          "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #10857 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=rpXERv433g",
+          "note": "原始 OpenReview 论文入口。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "开放世界异常理解基准",
+      "timeline": {
+        "month": 4,
+        "basis": "conference",
+        "source": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "pending",
+        "title": "OpenVA-Bench: Evaluating Open-World Video Anomaly Understanding",
+        "year": 2027,
+        "url": "https://openreview.net/forum?id=rpXERv433g",
+        "note": "公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-10857",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #10857 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=rpXERv433g",
+            "note": "原始 OpenReview 论文入口。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-10857",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #10857 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=rpXERv433g",
+            "note": "原始 OpenReview 论文入口。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "contribution": {
+        "kind": "resource",
+        "evidence": {
+          "url": "https://acceptodds.com/papers/iclr2027-10857",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        }
+      }
+    },
+    {
+      "id": "camvlm",
+      "shortTitle": "CamVLM",
+      "title": "Thinking with Cameras: Active Visual Reasoning via Dynamic Viewpoint Control for Surveillance Video Understanding",
+      "year": 2027,
+      "venue": "ICLR",
+      "scope": "core",
+      "cluster": "evidence",
+      "tasks": [
+        "异常推理",
+        "异常检测",
+        "视频问答"
+      ],
+      "summary": "将监控录像完整画面视作虚拟全景，逐步执行模拟相机的平移和缩放动作，用强化学习获取任务相关视觉证据；构建 CCTV-Anomaly 和 CamTrack-53K。",
+      "takeaway": "由固定视频的被动观看走向虚拟相机动态视角控制，为真实相机主动观察提供参考。",
+      "limitation": "阅读关注：当前以视频内虚拟相机验证为主，不等同于真实物理相机部署；动作预算和任务反馈需独立比较。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2609.06475",
+        "project": "https://github.com/xiaozhang79/CamVLM"
+      },
+      "sources": [
+        {
+          "url": "https://arxiv.org/abs/2609.06475",
+          "note": "作者公开预印本核验题名、摘要及作者。"
+        },
+        {
+          "url": "https://acceptodds.com/papers/iclr2027-21122",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        },
+        {
+          "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+          "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #21122 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=AmLGDCifnT",
+          "note": "原始 OpenReview 论文入口。"
+        },
+        {
+          "url": "https://huggingface.co/xiaozhang79/CamVLM-8B",
+          "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "动态视角控制主动视觉推理",
+      "timeline": {
+        "month": 4,
+        "basis": "conference",
+        "source": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "camvlm2027",
+        "title": "Thinking with Cameras: Active Visual Reasoning via Dynamic Viewpoint Control for Surveillance Video Understanding",
+        "authors": [
+          "Xiao Zhang",
+          "Wang Zeng",
+          "Sheng Jin",
+          "Wentao Liu",
+          "Chen Qian",
+          "Shichao Kan"
+        ],
+        "year": 2027,
+        "publication": "ICLR 2027",
+        "url": "https://arxiv.org/abs/2609.06475",
+        "sources": [
+          {
+            "url": "https://arxiv.org/abs/2609.06475",
+            "note": "作者公开预印本核验题名、摘要及作者。"
+          },
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-21122",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #21122 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=AmLGDCifnT",
+            "note": "原始 OpenReview 论文入口。"
+          },
+          {
+            "url": "https://huggingface.co/xiaozhang79/CamVLM-8B",
+            "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "figure": {
+        "src": "assets/papers/camvlm.png",
+        "alt": "CamVLM 原论文方法图",
+        "caption": "Figure 3：CamVLM 方法框架。",
+        "sourceUrl": "https://arxiv.org/html/2609.06475v1/fig_3.png",
+        "sourcePageUrl": "https://arxiv.org/html/2609.06475v1",
+        "credit": "Xiao Zhang et al. / CamVLM",
+        "verifiedAt": "2026-12-24"
+      }
+    },
+    {
+      "id": "disco-vad",
+      "shortTitle": "DisCo",
+      "title": "DisCo: Distillation via Conflict for Weakly Supervised Video Anomaly Detection",
+      "year": 2027,
+      "venue": "ICLR",
+      "scope": "core",
+      "cluster": "alignment",
+      "tasks": [
+        "异常检测"
+      ],
+      "summary": "利用语义与运动冲突选择异常类别，将视觉语言模型知识蒸馏至轻量弱监督检测器，推理不再调用 VLM。",
+      "takeaway": "结合语义和运动冲突，关注轻量检测器如何保留异常知识。",
+      "limitation": "阅读关注：冲突选择、蒸馏教师以及测试时计算开销。",
+      "links": {
+        "paper": "https://openreview.net/forum?id=8nDPn8kPUe"
+      },
+      "sources": [
+        {
+          "url": "https://acceptodds.com/papers/iclr2027-22553",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        },
+        {
+          "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+          "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #22553 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=8nDPn8kPUe",
+          "note": "原始 OpenReview 论文入口。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "冲突驱动的语义蒸馏",
+      "timeline": {
+        "month": 4,
+        "basis": "conference",
+        "source": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "pending",
+        "title": "DisCo: Distillation via Conflict for Weakly Supervised Video Anomaly Detection",
+        "year": 2027,
+        "url": "https://openreview.net/forum?id=8nDPn8kPUe",
+        "note": "公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-22553",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #22553 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=8nDPn8kPUe",
+            "note": "原始 OpenReview 论文入口。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapExclusion": {
+        "note": "作为同方向补充阅读保留在完整目录；固定宽幅主图优先展示直接异常理解、主动观察和新判据的代表性工作。"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-22553",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #22553 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=8nDPn8kPUe",
+            "note": "原始 OpenReview 论文入口。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://acceptodds.com/papers/iclr2027-22553",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "aria",
+      "shortTitle": "ARIA",
+      "title": "ARIA: Adaptive Reasoning for Video Anomaly Detection with Vision-Language Model",
+      "year": 2027,
+      "venue": "ICLR",
+      "scope": "core",
+      "cluster": "evidence",
+      "tasks": [
+        "异常检测",
+        "异常解释",
+        "异常推理"
+      ],
+      "summary": "对初始回答做可靠性估计与自适应路由，选择直接停止、加密视觉采样或引入另一模型的解释，依据纠错结果学习路由策略。",
+      "takeaway": "把计算预算倾斜到需要进一步检查的异常片段。",
+      "limitation": "阅读关注：相同额外预算下的纠错与误改、路由器训练、实际因果部署延迟。",
+      "links": {
+        "paper": "https://openreview.net/forum?id=Z5iWtuFRLd"
+      },
+      "sources": [
+        {
+          "url": "https://acceptodds.com/papers/iclr2027-34648",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        },
+        {
+          "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+          "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #34648 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=Z5iWtuFRLd",
+          "note": "原始 OpenReview 论文入口。"
+        },
+        {
+          "url": "https://panhe.org/",
+          "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [
+        "ucf-crime",
+        "xd-violence"
+      ],
+      "mechanism": "停止补看协作的自适应路由",
+      "timeline": {
+        "month": 4,
+        "basis": "conference",
+        "source": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "pending",
+        "title": "ARIA: Adaptive Reasoning for Video Anomaly Detection with Vision-Language Model",
+        "year": 2027,
+        "url": "https://openreview.net/forum?id=Z5iWtuFRLd",
+        "note": "公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-34648",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #34648 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=Z5iWtuFRLd",
+            "note": "原始 OpenReview 论文入口。"
+          },
+          {
+            "url": "https://panhe.org/",
+            "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-34648",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #34648 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=Z5iWtuFRLd",
+            "note": "原始 OpenReview 论文入口。"
+          },
+          {
+            "url": "https://panhe.org/",
+            "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      }
+    },
+    {
+      "id": "seeing-twice",
+      "shortTitle": "Seeing Twice",
+      "title": "Seeing Twice: Hierarchical Re-Observation for Training-Free Video Anomaly Detection",
+      "year": 2027,
+      "venue": "ICLR",
+      "scope": "core",
+      "cluster": "evidence",
+      "tasks": [
+        "异常检测",
+        "异常推理"
+      ],
+      "summary": "免训练地对单一粒度下观测不足的区间开展层次化补看，联合相关时间区间以恢复隐含线索，并以视觉一致性筛选语义判断。",
+      "takeaway": "多时间粒度补看可以恢复上下文依赖线索。",
+      "limitation": "阅读关注：何时触发补看、不同尺度信息与视觉一致性判断。",
+      "links": {
+        "paper": "https://openreview.net/forum?id=xNUPi0q71L"
+      },
+      "sources": [
+        {
+          "url": "https://acceptodds.com/papers/iclr2027-38444",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        },
+        {
+          "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+          "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #38444 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=xNUPi0q71L",
+          "note": "原始 OpenReview 论文入口。"
+        },
+        {
+          "url": "https://zhangleuestc.cn/index.php/publications/",
+          "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "层次重观察与语义消歧",
+      "timeline": {
+        "month": 4,
+        "basis": "conference",
+        "source": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "seeingtwice2027",
+        "title": "Seeing Twice: Hierarchical Re-Observation for Training-Free Video Anomaly Detection",
+        "authors": [
+          "Jianhao Li",
+          "Lin Zhao",
+          "Ying Li",
+          "Di Wang",
+          "Chen Gong",
+          "Le Zhang"
+        ],
+        "year": 2027,
+        "publication": "ICLR 2027",
+        "url": "https://openreview.net/forum?id=xNUPi0q71L",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-38444",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #38444 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=xNUPi0q71L",
+            "note": "原始 OpenReview 论文入口。"
+          },
+          {
+            "url": "https://zhangleuestc.cn/index.php/publications/",
+            "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-38444",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #38444 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=xNUPi0q71L",
+            "note": "原始 OpenReview 论文入口。"
+          },
+          {
+            "url": "https://zhangleuestc.cn/index.php/publications/",
+            "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://acceptodds.com/papers/iclr2027-38444",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "savor",
+      "shortTitle": "SAVOR",
+      "title": "When Anomalies Are Too Small to See: Organizing evidence for Video Anomaly Detection",
+      "year": 2027,
+      "venue": "ICLR",
+      "scope": "core",
+      "cluster": "understanding",
+      "tasks": [
+        "异常检测",
+        "空间定位"
+      ],
+      "summary": "针对小目标异常被背景掩盖的问题，融合时序压缩、空间事件推理及跨帧关联，组织细小对象的证据以提高检测与定位。",
+      "takeaway": "针对微小异常识别，补充全局和局部时空证据。",
+      "limitation": "阅读关注：小目标划分、追踪依赖和空间定位评测。",
+      "links": {
+        "paper": "https://openreview.net/forum?id=SM3s5iEIOw"
+      },
+      "sources": [
+        {
+          "url": "https://acceptodds.com/papers/iclr2027-38475",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        },
+        {
+          "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+          "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #38475 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=SM3s5iEIOw",
+          "note": "原始 OpenReview 论文入口。"
+        },
+        {
+          "url": "https://zhangleuestc.cn/index.php/publications/",
+          "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "小目标跨帧证据组织",
+      "timeline": {
+        "month": 4,
+        "basis": "conference",
+        "source": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "accepted",
+        "type": "misc",
+        "key": "savor2027",
+        "title": "When Anomalies Are Too Small to See: Organizing evidence for Video Anomaly Detection",
+        "authors": [
+          "Jiaqi Wu",
+          "Lin Zhao",
+          "Ying Li",
+          "Di Wang",
+          "Chen Gong",
+          "Le Zhang"
+        ],
+        "year": 2027,
+        "publication": "ICLR 2027",
+        "url": "https://openreview.net/forum?id=SM3s5iEIOw",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-38475",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #38475 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=SM3s5iEIOw",
+            "note": "原始 OpenReview 论文入口。"
+          },
+          {
+            "url": "https://zhangleuestc.cn/index.php/publications/",
+            "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-38475",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #38475 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=SM3s5iEIOw",
+            "note": "原始 OpenReview 论文入口。"
+          },
+          {
+            "url": "https://zhangleuestc.cn/index.php/publications/",
+            "note": "作者公开页面核验论文或录用信息；有作者名单时采用其顺序。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://acceptodds.com/papers/iclr2027-38475",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
+    },
+    {
+      "id": "pulse",
+      "shortTitle": "PULSE",
+      "title": "PULSE: Prototype-Based Latent Surprise Detects Physics Anomalies",
+      "year": 2027,
+      "venue": "ICLR",
+      "scope": "core",
+      "cluster": "understanding",
+      "tasks": [
+        "异常检测"
+      ],
+      "summary": "在正常视频的冻结视觉特征空间中学习物理动态，将正常特征聚类成原型并预测概率分布，以潜空间惊讶度区分异常演化与多种合理未来。",
+      "takeaway": "物理异常不仅是不可预测，关键是区分多个正常演化结果。",
+      "limitation": "阅读关注：正常动态建模、跨场景迁移和物理异常事件的时间粒度。",
+      "links": {
+        "paper": "https://openreview.net/forum?id=l4Z3IUQtuU"
+      },
+      "sources": [
+        {
+          "url": "https://acceptodds.com/papers/iclr2027-33265",
+          "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+        },
+        {
+          "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+          "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #33265 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=l4Z3IUQtuU",
+          "note": "原始 OpenReview 论文入口。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "mechanism": "多未来原型潜空间异常评分",
+      "timeline": {
+        "month": 4,
+        "basis": "conference",
+        "source": {
+          "url": "https://iclr.cc/Conferences/2027",
+          "note": "主会月份。"
+        }
+      },
+      "citation": {
+        "version": "pending",
+        "title": "PULSE: Prototype-Based Latent Surprise Detects Physics Anomalies",
+        "year": 2027,
+        "url": "https://openreview.net/forum?id=l4Z3IUQtuU",
+        "note": "公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-33265",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #33265 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=l4Z3IUQtuU",
+            "note": "原始 OpenReview 论文入口。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapExclusion": {
+        "note": "作为同方向补充阅读保留在完整目录；固定宽幅主图优先展示直接异常理解、主动观察和新判据的代表性工作。"
+      },
+      "figurePending": {
+        "note": "暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。",
+        "sources": [
+          {
+            "url": "https://acceptodds.com/papers/iclr2027-33265",
+            "note": "公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。"
+          },
+          {
+            "url": "https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json",
+            "note": "2026-12-24 核对公开 OpenReview 决议镜像，论文 #33265 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。"
+          },
+          {
+            "url": "https://openreview.net/forum?id=l4Z3IUQtuU",
+            "note": "原始 OpenReview 论文入口。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      },
+      "mapIcon": {
+        "kind": "video",
+        "evidence": {
+          "url": "https://acceptodds.com/papers/iclr2027-33265",
+          "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
+        }
+      }
     }
   ],
   "datasets": [
@@ -14268,15 +15706,23 @@
         "分层时间边界",
         "细粒度描述"
       ],
-      "protocol": "按语义层级分别评估 temporal grounding、anomaly localization 和 detail discrimination。论文页写明将公开基准，本次未确认下载状态。",
+      "protocol": "按语义层级分别评估 temporal grounding、anomaly localization and description 及 anomaly description choice；作者公开 TDG、ALD、ADC 三组 Parquet 标注，UCF-Crime 与 ECVA 的掩码处理视频由 Hugging Face 提供，MSAD 视频需向原作者申请。",
       "links": {
-        "website": "https://aclanthology.org/2026.acl-long.56/",
+        "website": "https://github.com/Mr-xiu/VALU#data",
         "paper": "https://aclanthology.org/2026.acl-long.56/"
       },
       "sources": [
         {
           "url": "https://aclanthology.org/2026.acl-long.56/",
           "note": "一手论文确认数据集名称、标注和任务；未据论文存在推定资源已经开放下载。"
+        },
+        {
+          "url": "https://github.com/Mr-xiu/VALU#data",
+          "note": "作者 README 列出标注文件、字段与对应视频分发条件。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/NIRCVAD/VALU/tree/main",
+          "note": "作者 README 指向 UCF-Crime 和 ECVA 掩码处理视频；未验证逐个文件及时间戳对应。"
         }
       ],
       "thumbnail": {
@@ -14284,6 +15730,15 @@
         "alt": "VALU：多层级异常标注示例原论文图",
         "sourceUrl": "https://aclanthology.org/2026.acl-long.56.pdf",
         "credit": "Yixiao He et al. / VALU"
+      },
+      "availability": {
+        "status": "partial",
+        "note": "标注表与两类源视频公开，MSAD 需申请；具体文件内容未逐个下载核验。",
+        "evidence": {
+          "url": "https://github.com/Mr-xiu/VALU#data",
+          "note": "作者 README 列出标注文件、字段与对应视频分发条件。"
+        },
+        "verifiedAt": "2026-12-24"
       }
     },
     {

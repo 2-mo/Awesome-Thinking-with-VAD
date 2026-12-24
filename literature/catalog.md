@@ -2,7 +2,7 @@
 
 这是从结构化数据生成的精选核验目录，并非完整文献综述。原仓库的会议笔记作为额外资料保留，尚未全面复核，不应视作本目录的核验条目。
 
-数据更新时间：2026-10-04 · 127 篇论文。另见 [按年份阅读](../llm4vad.md)、[发表索引](venues.md)、[阅读路线](reading-guide.md)与[引用导出](citations.md)。
+数据更新时间：2026-12-24 · 142 篇论文。另见 [按年份阅读](../llm4vad.md)、[发表索引](venues.md)、[阅读路线](reading-guide.md)与[引用导出](citations.md)。
 
 ## Core research / 核心研究
 
@@ -654,6 +654,114 @@
 - 阅读关注：依赖视频级二值与类别标签；细粒度评测按异常视频上的类别时间定位 mAP，不将该指标与全测试集二值 AUC 直接比较，也不视为开放词汇识别。
 - 核验：2026-10-04；[来源 1](<https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Fine-VAD_Towards_Fine-Grained_Video_Anomaly_Detection_via_Progressive_Cross-Granularity_Learning_CVPR_2026_paper.html>) · [来源 2](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Fine-VAD_Towards_Fine-Grained_Video_Anomaly_Detection_via_Progressive_Cross-Granularity_Learning_CVPR_2026_paper.pdf>)
 
+<a id="paper-core-vad"></a>
+
+### CORE-VAD: Context-Aware Video Anomaly Detection Under Label Shift
+
+**2027 · AAAI** · [paper](<https://arxiv.org/abs/2612.26062>) · [code](<https://github.com/PerceptualAI-Lab/CORE-VAD>) · [project](<https://perceptualai-lab.github.io/CORE-VAD/>) · [引用 / BibTeX](<citations.md#cite-core-vad>)
+
+**创新：上下文标签漂移与累积偏离**
+
+同一事件在不同上下文可能对应不同异常标签；冻结 MLLM 作为判别编码器，结合无参数视觉词元剪枝、累积偏离与上下文感知 MIL。
+
+- 任务：异常检测、异常定位
+- 核心启示：把异常判别从事件类别推进到场景条件和上下文。
+- 阅读关注：标签漂移协议、剪枝对微小异常线索的影响及冻结编码器与训练检测头的区别。
+- 核验：2026-12-24；[来源 1](<https://arxiv.org/abs/2612.26062>) · [来源 2](<https://arxiv.org/html/2612.26062v1>) · [来源 3](<https://github.com/PerceptualAI-Lab/CORE-VAD>)
+
+<a id="paper-free-the-normal"></a>
+
+### Free the Normal: Semantic Decoupled Multiple Instance Learning for Weakly Supervised Fine-Grained Video Anomaly Detection
+
+**2027 · AAAI** · [paper](<https://arxiv.org/abs/2612.19737>) · [引用 / BibTeX](<citations.md#cite-free-the-normal>)
+
+**创新：正常异常语义解耦监督**
+
+在仅视频级标签条件下，分离异常语义保持与正常语义增强目标，通过相对响应挖掘异常视频中的可靠正常片段。
+
+- 任务：异常检测、异常定位
+- 核心启示：正常片段不应因属于异常视频而被整体压制；细粒度识别需兼顾正常与异常语义。
+- 阅读关注：类别和时间定位 mAP；正文与算法中的排序域需按正式实现核对。
+- 核验：2026-12-24；[来源 1](<https://arxiv.org/abs/2612.19737>) · [来源 2](<https://arxiv.org/html/2612.19737v1>)
+
+<a id="paper-safe-vad"></a>
+
+### SAFE-VAD: Sparse Autoencoder Features of Frozen MLLMs for Tuning-Free Video Anomaly Detection
+
+**2027 · AAAI** · [paper](<https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/>) · [引用 / BibTeX](<citations.md#cite-safe-vad>)
+
+**创新：稀疏自编码器内部特征**
+
+依据题名，利用冻结多模态大模型的稀疏自编码器特征进行免调参视频异常检测。
+
+- 任务：异常检测
+- 归类状态：按题名暂定；[依据](<https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/>) — 按题名暂定归类，尚未核验全文、训练设置或实验。
+- 核心启示：从内部表征寻找异常相关特征。
+- 阅读关注：全文公开后核对监督信号、评测协议、实际输出与方法机制。
+- 核验：2026-12-24；[来源 1](<https://delab.yonsei.ac.kr/publications/international/conference/2026-11-30-SAFE-VAD%3A%20Sparse%20Autoencoder%20Features%20of%20Frozen%20MLLMs%20for%20Tuning-Free%20Video%20Anomaly%20Detection/>)
+
+<a id="paper-scsm-cda"></a>
+
+### Scene-Conditioned Semantic Modeling and Consensus-Diversity Aggregation for Federated Weakly Supervised Video Anomaly Detection
+
+**2027 · AAAI** · [paper](<https://visuang.github.io/>) · [引用 / BibTeX](<citations.md#cite-scsm-cda>)
+
+**创新：场景语义与联邦聚合**
+
+依据题名，面向联邦弱监督 VAD 的场景条件语义建模和共识—多样性聚合。
+
+- 任务：异常检测
+- 归类状态：按题名暂定；[依据](<https://visuang.github.io/>) — 按题名暂定归类，尚未核验全文、训练设置或实验。
+- 核心启示：关注分布式场景异质性与异常语义共享。
+- 阅读关注：全文公开后核对监督信号、评测协议、实际输出与方法机制。
+- 核验：2026-12-24；[来源 1](<https://visuang.github.io/>)
+
+<a id="paper-temporal-anomaly-allocation"></a>
+
+### Temporal Anomaly-Aware Representation Allocation for Weakly Supervised Video Anomaly Detection
+
+**2027 · AAAI** · [paper](<https://beierzhu.github.io/publications/>) · [引用 / BibTeX](<citations.md#cite-temporal-anomaly-allocation>)
+
+**创新：时序异常感知表征分配**
+
+依据题名，利用时序异常感知的表征分配改善弱监督视频异常检测。
+
+- 任务：异常检测
+- 归类状态：按题名暂定；[依据](<https://beierzhu.github.io/publications/>) — 按题名暂定归类，尚未核验全文、训练设置或实验。
+- 核心启示：关注不同时段表征分配与弱监督异常语义。
+- 阅读关注：全文公开后核对监督信号、评测协议、实际输出与方法机制。
+- 核验：2026-12-24；[来源 1](<https://beierzhu.github.io/publications/>)
+
+<a id="paper-rba-vad"></a>
+
+### Representation--Behavior Alignment for Explainable Weakly-Supervised Video Anomaly Detection
+
+**2027 · ICLR** · [paper](<https://arxiv.org/abs/2610.05129>) · [引用 / BibTeX](<citations.md#cite-rba-vad>)
+
+**创新：表征行为对齐**
+
+针对多模态模型内部判别表征与原生输出不一致的问题，用视频级弱监督适配部分注意力模块，对齐表征和异常行为输出。
+
+- 任务：异常检测、异常解释
+- 核心启示：借助可解释内部表征提升异常输出一致性。
+- 阅读关注：隐藏状态判别方向与输出行为的对齐证据、轻量微调的泛化。
+- 核验：2026-12-24；[来源 1](<https://arxiv.org/abs/2610.05129>) · [来源 2](<https://acceptodds.com/papers/iclr2027-1081>) · [来源 3](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 4](<https://openreview.net/forum?id=QLMHtA7hoi>)
+
+<a id="paper-disco-vad"></a>
+
+### DisCo: Distillation via Conflict for Weakly Supervised Video Anomaly Detection
+
+**2027 · ICLR** · [paper](<https://openreview.net/forum?id=8nDPn8kPUe>) · [引用 / BibTeX](<citations.md#cite-disco-vad>)
+
+**创新：冲突驱动的语义蒸馏**
+
+利用语义与运动冲突选择异常类别，将视觉语言模型知识蒸馏至轻量弱监督检测器，推理不再调用 VLM。
+
+- 任务：异常检测
+- 核心启示：结合语义和运动冲突，关注轻量检测器如何保留异常知识。
+- 阅读关注：冲突选择、蒸馏教师以及测试时计算开销。
+- 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-22553>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=8nDPn8kPUe>)
+
 ## 异常构造与监督
 
 从语言定义、伪标签与伪异常到可控视频生成，为异常检测构造学习信号。
@@ -714,7 +822,7 @@
 
 ### AnomalyCraft-700K: Component-Level Controllable and Verifiable Synthetic Anomalies for Fine-Grained Video Anomaly Understanding
 
-**2026 · arXiv** · [paper](<https://arxiv.org/abs/2609.06978>) · [project](<https://github.com/Eagen-l/AnomalyCraft>) · [引用 / BibTeX](<citations.md#cite-anomalycraft>)
+**2027 · AAAI** · [paper](<https://arxiv.org/abs/2609.06978>) · [project](<https://github.com/Eagen-l/AnomalyCraft>) · [引用 / BibTeX](<citations.md#cite-anomalycraft>)
 
 **创新：语义组件控制生成与逐项验证**
 
@@ -723,7 +831,7 @@
 - 任务：异常检测、异常解释、异常推理
 - 核心启示：合成数据的价值取决于异常语义可控、标注可验证及正常边界足够困难。
 - 阅读关注：生成伪迹、组件覆盖和合成到真实视频的迁移差距。
-- 核验：2026-09-30；[来源 1](<https://arxiv.org/abs/2609.06978>) · [来源 2](<https://github.com/Eagen-l/AnomalyCraft>)
+- 核验：2026-12-24；[来源 1](<https://arxiv.org/abs/2609.06978>) · [来源 2](<https://github.com/Eagen-l/AnomalyCraft>) · [来源 3](<https://www.guansongpang.com/publications>)
 
 <a id="paper-pa-vad"></a>
 
@@ -1131,6 +1239,36 @@
 - 阅读关注：核心输出仍是异常检测结果，不能将其直接视为开放式原因解释或异常问答系统。
 - 核验：2026-10-04；[来源 1](<https://doi.org/10.1109/TIP.2025.3623392>) · [来源 2](<https://scholar.korea.ac.kr/item/26547082-0865-4289-9181-69f54af7cece>)
 
+<a id="paper-savor"></a>
+
+### When Anomalies Are Too Small to See: Organizing evidence for Video Anomaly Detection
+
+**2027 · ICLR** · [paper](<https://openreview.net/forum?id=SM3s5iEIOw>) · [引用 / BibTeX](<citations.md#cite-savor>)
+
+**创新：小目标跨帧证据组织**
+
+针对小目标异常被背景掩盖的问题，融合时序压缩、空间事件推理及跨帧关联，组织细小对象的证据以提高检测与定位。
+
+- 任务：异常检测、空间定位
+- 核心启示：针对微小异常识别，补充全局和局部时空证据。
+- 阅读关注：小目标划分、追踪依赖和空间定位评测。
+- 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-38475>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=SM3s5iEIOw>) · [来源 4](<https://zhangleuestc.cn/index.php/publications/>)
+
+<a id="paper-pulse"></a>
+
+### PULSE: Prototype-Based Latent Surprise Detects Physics Anomalies
+
+**2027 · ICLR** · [paper](<https://openreview.net/forum?id=l4Z3IUQtuU>) · [引用 / BibTeX](<citations.md#cite-pulse>)
+
+**创新：多未来原型潜空间异常评分**
+
+在正常视频的冻结视觉特征空间中学习物理动态，将正常特征聚类成原型并预测概率分布，以潜空间惊讶度区分异常演化与多种合理未来。
+
+- 任务：异常检测
+- 核心启示：物理异常不仅是不可预测，关键是区分多个正常演化结果。
+- 阅读关注：正常动态建模、跨场景迁移和物理异常事件的时间粒度。
+- 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-33265>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=l4Z3IUQtuU>)
+
 ## 主动观察与工具决策
 
 创新：场景规划、工具调用、补充采样与交互策略学习，让异常证据获取随当前疑点调整。
@@ -1312,6 +1450,51 @@
 - 核心启示：把可检索的领域图文依据接入异常解释，补充仅靠模型内部知识作答的路径。
 - 阅读关注：方法依赖知识库与异常专家；检索命中及分类准确率不能单独证明解释忠实性，工业和医学场景应分别评估。
 - 核验：2026-10-04；[来源 1](<https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.html>) · [来源 2](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.pdf>)
+
+<a id="paper-camvlm"></a>
+
+### Thinking with Cameras: Active Visual Reasoning via Dynamic Viewpoint Control for Surveillance Video Understanding
+
+**2027 · ICLR** · [paper](<https://arxiv.org/abs/2609.06475>) · [project](<https://github.com/xiaozhang79/CamVLM>) · [引用 / BibTeX](<citations.md#cite-camvlm>)
+
+**创新：动态视角控制主动视觉推理**
+
+将监控录像完整画面视作虚拟全景，逐步执行模拟相机的平移和缩放动作，用强化学习获取任务相关视觉证据；构建 CCTV-Anomaly 和 CamTrack-53K。
+
+- 任务：异常推理、异常检测、视频问答
+- 核心启示：由固定视频的被动观看走向虚拟相机动态视角控制，为真实相机主动观察提供参考。
+- 阅读关注：当前以视频内虚拟相机验证为主，不等同于真实物理相机部署；动作预算和任务反馈需独立比较。
+- 核验：2026-12-24；[来源 1](<https://arxiv.org/abs/2609.06475>) · [来源 2](<https://acceptodds.com/papers/iclr2027-21122>) · [来源 3](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 4](<https://openreview.net/forum?id=AmLGDCifnT>) · [来源 5](<https://huggingface.co/xiaozhang79/CamVLM-8B>)
+
+<a id="paper-aria"></a>
+
+### ARIA: Adaptive Reasoning for Video Anomaly Detection with Vision-Language Model
+
+**2027 · ICLR** · [paper](<https://openreview.net/forum?id=Z5iWtuFRLd>) · [引用 / BibTeX](<citations.md#cite-aria>)
+
+**创新：停止补看协作的自适应路由**
+
+对初始回答做可靠性估计与自适应路由，选择直接停止、加密视觉采样或引入另一模型的解释，依据纠错结果学习路由策略。
+
+- 任务：异常检测、异常解释、异常推理
+- 核心启示：把计算预算倾斜到需要进一步检查的异常片段。
+- 阅读关注：相同额外预算下的纠错与误改、路由器训练、实际因果部署延迟。
+- 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-34648>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=Z5iWtuFRLd>) · [来源 4](<https://panhe.org/>)
+
+<a id="paper-seeing-twice"></a>
+
+### Seeing Twice: Hierarchical Re-Observation for Training-Free Video Anomaly Detection
+
+**2027 · ICLR** · [paper](<https://openreview.net/forum?id=xNUPi0q71L>) · [引用 / BibTeX](<citations.md#cite-seeing-twice>)
+
+**创新：层次重观察与语义消歧**
+
+免训练地对单一粒度下观测不足的区间开展层次化补看，联合相关时间区间以恢复隐含线索，并以视觉一致性筛选语义判断。
+
+- 任务：异常检测、异常推理
+- 核心启示：多时间粒度补看可以恢复上下文依赖线索。
+- 阅读关注：何时触发补看、不同尺度信息与视觉一致性判断。
+- 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-38444>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=xNUPi0q71L>) · [来源 4](<https://zhangleuestc.cn/index.php/publications/>)
 
 ## 评测与任务拓展
 
@@ -1507,6 +1690,36 @@
 - 核心启示：异常理解不仅要给出解释，还应能根据新增观察撤销或修正原有假设。
 - 阅读关注：短视频意外事件问答不同于长监控视频中的帧级异常检测，预测、溯因与修正任务须分别比较。
 - 核验：2026-10-04；[来源 1](<https://openaccess.thecvf.com/content/CVPR2025/html/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.html>) · [来源 2](<https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf>)
+
+<a id="paper-homeace"></a>
+
+### HomeACE: A Comprehensive Evaluation Benchmark for Home Anomaly Video Understanding
+
+**2027 · ICLR** · [paper](<https://openreview.net/forum?id=GCPTdL1JNC>) · [引用 / BibTeX](<citations.md#cite-homeace>)
+
+**创新：家庭异常与风险视频评测**
+
+构建家庭视频异常理解评测，区分正常、仅有风险与已发生异常，涵盖真实和生成视频，关注家庭环境中的异常与风险理解。
+
+- 任务：基准评测、异常解释、异常推理
+- 核心启示：区分当前异常与潜在风险，拓展监控异常评测。
+- 阅读关注：真实与合成数据分别表现、风险标签定义与可见证据。
+- 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-1685>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=GCPTdL1JNC>)
+
+<a id="paper-openva-bench"></a>
+
+### OpenVA-Bench: Evaluating Open-World Video Anomaly Understanding
+
+**2027 · ICLR** · [paper](<https://openreview.net/forum?id=rpXERv433g>) · [引用 / BibTeX](<citations.md#cite-openva-bench>)
+
+**创新：开放世界异常理解基准**
+
+面向开放世界视频异常理解，考察已知类别与未知异常事件的区分，并评估模型置信和解释。
+
+- 任务：基准评测、异常检测、异常解释
+- 核心启示：从固定异常类别扩展到未知异常，衡量发现和解释能力。
+- 阅读关注：已知/未知划分、异常类别开放程度与置信校准。
+- 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-10857>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=rpXERv433g>)
 
 ## 结构化推理与验证
 
@@ -1842,6 +2055,22 @@
 - 阅读关注：类型、位置和一致性奖励主要依赖结构化答案匹配，尚不能等同于自由解释的因果正确性。
 - 核验：2026-10-04；[来源 1](<https://ojs.aaai.org/index.php/AAAI/article/view/37588>) · [来源 2](<https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550>)
 
+<a id="paper-dimo-vad"></a>
+
+### DiMo-VAD: Disagreement-Triggered Cooperation–Debate Reasoning with Role-Aware Temporal Memory for Video Anomaly Detection
+
+**2027 · AAAI** · [paper](<https://guowen-xu.github.io/publications/>) · [引用 / BibTeX](<citations.md#cite-dimo-vad>)
+
+**创新：分歧触发协作辩论与时序记忆**
+
+依据题名，使用分歧触发的协作—辩论推理与角色感知时序记忆应对视频异常检测。
+
+- 任务：异常检测
+- 归类状态：按题名暂定；[依据](<https://guowen-xu.github.io/publications/>) — 按题名暂定归类，尚未核验全文、训练设置或实验。
+- 核心启示：将判断分歧作为协作推理的触发信号。
+- 阅读关注：全文公开后核对监督信号、评测协议、实际输出与方法机制。
+- 核验：2026-12-24；[来源 1](<https://guowen-xu.github.io/publications/>)
+
 ## 异常判据与提示优化
 
 创新：可读属性与正常模式、字幕到判断的语言中介、规则归纳与提示优化，将异常标准显式化。
@@ -2148,13 +2377,13 @@
 
 ### VALU
 
-**2026 · ACL** · [来源入口](<https://aclanthology.org/2026.acl-long.56/>)
+**2026 · ACL** · [来源入口](<https://github.com/Mr-xiu/VALU#data>)
 
 以五个语义层级组织异常事件的时间边界与细粒度文本，支持时序定位、异常定位及描述细节辨析。
 
-- 评估协议：按语义层级分别评估 temporal grounding、anomaly localization 和 detail discrimination。论文页写明将公开基准，本次未确认下载状态。
+- 评估协议：按语义层级分别评估 temporal grounding、anomaly localization and description 及 anomaly description choice；作者公开 TDG、ALD、ADC 三组 Parquet 标注，UCF-Crime 与 ECVA 的掩码处理视频由 Hugging Face 提供，MSAD 视频需向原作者申请。
 - 图片：[VALU：多层级异常标注示例原论文图](<https://aclanthology.org/2026.acl-long.56.pdf>)；署名：Yixiao He et al. / VALU
-- 核验：[来源 1](<https://aclanthology.org/2026.acl-long.56/>)
+- 核验：[来源 1](<https://aclanthology.org/2026.acl-long.56/>) · [来源 2](<https://github.com/Mr-xiu/VALU#data>) · [来源 3](<https://huggingface.co/datasets/NIRCVAD/VALU/tree/main>)
 
 ### A2Seek
 

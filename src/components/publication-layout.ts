@@ -1426,7 +1426,7 @@ export function createPublicationLayout(papers: Paper[], clusters: Cluster[] = [
     for (const gap of station.platforms.length > 1 && !station.continuation ? [20, 28, 36, 44, 52, 60, 68]
       : [16, 24, 32]) {
       for (const side of [-1, 1]) {
-        for (const align of [0, -.25, .25, -.5, .5, -.75, .75, -1, 1]) {
+        for (const align of (station.continuation ? [0, -.025, .025, -.25, .25, -.5, .5, -.75, .75, -1, 1] : [0, -.25, .25, -.5, .5, -.75, .75, -1, 1])) {
           const box = { ...station.label,
             x: Math.max(year.x + 4, Math.min(year.x + year.width - station.label.width - 4,
               station.x - station.label.width / 2 + align * (station.label.width / 2 - 8))),
