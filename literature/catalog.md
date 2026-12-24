@@ -2,7 +2,7 @@
 
 这是从结构化数据生成的精选核验目录，并非完整文献综述。原仓库的会议笔记作为额外资料保留，尚未全面复核，不应视作本目录的核验条目。
 
-数据更新时间：2026-12-24 · 142 篇论文。另见 [按年份阅读](../llm4vad.md)、[发表索引](venues.md)、[阅读路线](reading-guide.md)与[引用导出](citations.md)。
+数据更新时间：2026-12-24 · 145 篇论文。另见 [按年份阅读](../llm4vad.md)、[发表索引](venues.md)、[阅读路线](reading-guide.md)与[引用导出](citations.md)。
 
 ## Core research / 核心研究
 
@@ -248,7 +248,7 @@
 
 ### Scene-Dependent Video Anomaly Detection via Discriminative-Contrastive Learning from Intrinsic Scene Labels
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [引用 / BibTeX](<citations.md#cite-scene-dependent-vad>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3835493>) · [引用 / BibTeX](<citations.md#cite-scene-dependent-vad>)
 
 **创新：场景标签判别与前景对比**
 
@@ -257,13 +257,13 @@
 - 任务：异常检测
 - 核心启示：场景语义可显式参与正常事件的判别。
 - 阅读关注：跨摄像头新场景及场景标签质量可能改变判别边界。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3835493>) · [来源 3](<https://lab-ant.github.io/Papers/2026/2.SDVAD.pdf>)
 
 <a id="paper-upr-vad"></a>
 
 ### UPR-VAD: Uncertainty-guided Signal Purification and Regularization for Weakly-Supervised Video Anomaly Detection
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [code](<https://github.com/WeiliangHuang-UM-connect/UPR-VAD>) · [引用 / BibTeX](<citations.md#cite-upr-vad>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3835959>) · [project](<https://github.com/WeiliangHuang-UM-connect/UPR-VAD>) · [引用 / BibTeX](<citations.md#cite-upr-vad>)
 
 **创新：不确定性净化与对比约束**
 
@@ -272,13 +272,13 @@
 - 任务：异常检测
 - 核心启示：弱监督视频标签需要控制模糊片段带来的训练噪声。
 - 阅读关注：不确定性估计可能把困难但真实的异常片段一并压制。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3835959>) · [来源 3](<https://github.com/WeiliangHuang-UM-connect/UPR-VAD>)
 
 <a id="paper-deal-vad"></a>
 
 ### DEAL: Deep Evidential Audio-Visual Learning for Weakly Supervised Video Anomaly Detection
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [引用 / BibTeX](<citations.md#cite-deal-vad>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3836181>) · [引用 / BibTeX](<citations.md#cite-deal-vad>)
 
 **创新：音视频时序对齐与证据融合**
 
@@ -288,13 +288,13 @@
 - 方法与场景标签：音视频融合
 - 核心启示：音视频融合应同时处理时间错位与各模态的可靠性。
 - 阅读关注：验证静音、背景噪声及缺失模态下的鲁棒性。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3836181>)
 
 <a id="paper-copra"></a>
 
 ### COPRA: Conditional Parameter Adaptation with Reinforcement Learning for Video Anomaly Detection
 
-**2026 · NeurIPS** · [paper](<https://arxiv.org/abs/2605.15325>) · [引用 / BibTeX](<citations.md#cite-copra>)
+**2026 · NeurIPS** · [paper](<https://arxiv.org/abs/2605.15325>) · [code](<https://github.com/THE-MALT-LAB/COPRA>) · [引用 / BibTeX](<citations.md#cite-copra>)
 
 **创新：片段条件化参数适配**
 
@@ -303,13 +303,13 @@
 - 任务：异常检测
 - 核心启示：随输入变化的权重适配有助于处理跨域视频异常。
 - 阅读关注：额外参数生成的开销及跨域收益需与固定适配对照。
-- 核验：2026-10-01；[来源 1](<https://neurips.cc/Downloads/2026>) · [来源 2](<https://neurips.cc/virtual/2026/poster/151176>) · [来源 3](<https://arxiv.org/abs/2605.15325>)
+- 核验：2026-12-24；[来源 1](<https://neurips.cc/Downloads/2026>) · [来源 2](<https://neurips.cc/virtual/2026/poster/151176>) · [来源 3](<https://arxiv.org/abs/2605.15325>) · [来源 4](<https://neurips.cc/virtual/2026/poster/151176>) · [来源 5](<https://arxiv.org/abs/2605.15325>) · [来源 6](<https://github.com/THE-MALT-LAB/COPRA>)
 
 <a id="paper-spherevad"></a>
 
 ### SphereVAD: Training-Free Video Anomaly Detection via Geodesic Inference on the Unit Hypersphere
 
-**2026 · NeurIPS** · [paper](<https://neurips.cc/virtual/2026/poster/152043>) · [引用 / BibTeX](<citations.md#cite-spherevad>)
+**2026 · NeurIPS** · [paper](<https://arxiv.org/abs/2605.08003>) · [code](<https://github.com/S1inetzz/SphereVAD>) · [引用 / BibTeX](<citations.md#cite-spherevad>)
 
 **创新：超球面测地异常推断**
 
@@ -318,7 +318,7 @@
 - 任务：异常检测
 - 核心启示：几何归一化可为免训练异常评分提供另一种判别空间。
 - 阅读关注：核查合成图像校准、场景变化与超参数对免训练设定的影响。
-- 核验：2026-10-01；[来源 1](<https://neurips.cc/Downloads/2026>) · [来源 2](<https://neurips.cc/virtual/2026/poster/152043>) · [来源 3](<https://arxiv.org/abs/2605.08003>)
+- 核验：2026-12-24；[来源 1](<https://neurips.cc/Downloads/2026>) · [来源 2](<https://neurips.cc/virtual/2026/poster/152043>) · [来源 3](<https://arxiv.org/abs/2605.08003>) · [来源 4](<https://neurips.cc/virtual/2026/poster/152043>) · [来源 5](<https://arxiv.org/abs/2605.08003>) · [来源 6](<https://github.com/S1inetzz/SphereVAD>)
 
 <a id="paper-anomaly-ov"></a>
 
@@ -762,6 +762,21 @@
 - 阅读关注：冲突选择、蒸馏教师以及测试时计算开销。
 - 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-22553>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=8nDPn8kPUe>)
 
+<a id="paper-cmhkf"></a>
+
+### CMHKF: Cross-Modality Heterogeneous Knowledge Fusion for Weakly Supervised Video Anomaly Detection
+
+**2025 · ACL** · [paper](<https://aclanthology.org/2025.acl-long.1524/>) · [引用 / BibTeX](<citations.md#cite-cmhkf>)
+
+**创新：视觉、音频和文本知识融合**
+
+采用视觉文本知识匹配、音频显著性对齐及多模态知识融合，在视频级弱标签下进行粗细粒度异常检测。
+
+- 任务：异常检测、异常定位
+- 核心启示：音频可补充视觉难以观察的事件线索。
+- 阅读关注：音频干扰下的融合稳健性与异常定位。
+- 核验：2026-12-24；[来源 1](<https://aclanthology.org/2025.acl-long.1524/>)
+
 ## 异常构造与监督
 
 从语言定义、伪标签与伪异常到可控视频生成，为异常检测构造学习信号。
@@ -853,7 +868,7 @@
 
 ### Customized Anomalous Video Generation for Incremental Learning in Weakly-Supervised Video Anomaly Detection
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [引用 / BibTeX](<citations.md#cite-cavge>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3835723>) · [引用 / BibTeX](<citations.md#cite-cavge>)
 
 **创新：脚本—关键帧—视频可控生成**
 
@@ -863,7 +878,7 @@
 - 方法与场景标签：异常视频生成、增量学习
 - 核心启示：生成管线可补充增量任务所需的异常类别与多粒度标注。
 - 阅读关注：合成视频的真实感、生成偏置及增量遗忘需单独验证。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3835723>)
 
 <a id="paper-background-agnostic-vad"></a>
 
@@ -1045,7 +1060,7 @@
 
 ### PEER-VAD: Prior-enhanced Event Refinement for Video Anomaly Detection
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [code](<https://github.com/HaochengY/PEER-VAD>) · [引用 / BibTeX](<citations.md#cite-peer-vad>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3835130>) · [code](<https://github.com/HaochengY/PEER-VAD>) · [引用 / BibTeX](<citations.md#cite-peer-vad>)
 
 **创新：先验消歧与双向事件细化**
 
@@ -1054,13 +1069,13 @@
 - 任务：异常检测、异常定位
 - 核心启示：事后事件一致性处理可改善免训练大模型检测器的定位。
 - 阅读关注：查看上游预测错误是否会被双向窗口传播。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3835130>) · [来源 3](<https://github.com/HaochengY/PEER-VAD>)
 
 <a id="paper-s2mgraph-vad"></a>
 
 ### S2MGraph-VAD: Scene-to-Moment Graph-Guided Training-Free Video Anomaly Detection
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [引用 / BibTeX](<citations.md#cite-s2mgraph-vad>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3835570>) · [引用 / BibTeX](<citations.md#cite-s2mgraph-vad>)
 
 **创新：场景—片段图与稀疏查询**
 
@@ -1069,7 +1084,7 @@
 - 任务：异常检测、异常定位
 - 核心启示：多尺度结构有助于保留被长视频正常内容淹没的短暂异常。
 - 阅读关注：检查场景切分和图构造错误对定位的影响。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3835570>) · [来源 3](<https://mhaiyang.github.io/#publications>)
 
 <a id="paper-nwpu-campus-paper"></a>
 
@@ -1269,6 +1284,21 @@
 - 阅读关注：正常动态建模、跨场景迁移和物理异常事件的时间粒度。
 - 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-33265>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=l4Z3IUQtuU>)
 
+<a id="paper-embodied-scene-world-model"></a>
+
+### World Models for Embodied Scene Anomaly Detection in Robotic Cleaning
+
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3835000>) · [引用 / BibTeX](<citations.md#cite-embodied-scene-world-model>)
+
+**创新：世界模型预测与场景异常**
+
+面向清洁机器人的场景异常，利用世界模型对正常物体状态与外观进行建模，以预测差异识别异常，并结合多模态模型和恢复策略。
+
+- 任务：异常检测、异常解释
+- 核心启示：异常定义从现成监控视频转向机器人执行任务时不符合预期的物体状态。
+- 阅读关注：机器人主动观测与异常识别的交互，以及人工构造场景向现实场景迁移。
+- 核验：2026-12-24；[来源 1](<https://doi.org/10.1145/3767308.3835000>) · [来源 2](<https://2026.acmmm.org/site/program-data.json>)
+
 ## 主动观察与工具决策
 
 创新：场景规划、工具调用、补充采样与交互策略学习，让异常证据获取随当前疑点调整。
@@ -1390,7 +1420,7 @@
 
 ### VTO: Visual Tool Orchestration for Video Anomaly Detection
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [code](<https://github.com/MICLAB-BUPT/VTO>) · [引用 / BibTeX](<citations.md#cite-vto>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3836202>) · [code](<https://github.com/MICLAB-BUPT/VTO>) · [引用 / BibTeX](<citations.md#cite-vto>)
 
 **创新：视觉工具编排与过程奖励**
 
@@ -1400,13 +1430,13 @@
 - 方法与场景标签：工具调用、强化学习
 - 核心启示：异常推理的工具调用顺序可通过中间步骤反馈优化。
 - 阅读关注：分析工具调用成本及过程奖励与真实检测收益的一致性。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3836202>) · [来源 3](<https://arxiv.org/abs/2608.08219>) · [来源 4](<https://github.com/MICLAB-BUPT/VTO>)
 
 <a id="paper-vibes"></a>
 
 ### Zoom In, Reason Out: Efficient Far-field Anomaly Detection in Expressway Surveillance Videos via Focused VLM Reasoning Guided by Bayesian Inference
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [code](<https://github.com/maoxiaowei97/VIBES>) · [引用 / BibTeX](<citations.md#cite-vibes>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3836554>) · [code](<https://github.com/maoxiaowei97/VIBES>) · [引用 / BibTeX](<citations.md#cite-vibes>)
 
 **创新：贝叶斯轨迹触发与局部推理**
 
@@ -1416,24 +1446,23 @@
 - 方法与场景标签：交通监控、远景异常
 - 核心启示：先用廉价的运动证据触发，再对远景目标局部放大推理。
 - 阅读关注：检查跟踪误差和触发阈值对漏检与延迟的影响。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3836554>) · [来源 3](<https://github.com/maoxiaowei97/VIBES>)
 
 <a id="paper-seek-vau"></a>
 
 ### SEEK-VAU: Towards Evidence-Faithful Video Anomaly Understanding via Agentic Search
 
-**2026 · NeurIPS** · [paper](<https://neurips.cc/virtual/2026/poster/152176>) · [引用 / BibTeX](<citations.md#cite-seek-vau>)
+**2026 · NeurIPS** · [paper](<https://arxiv.org/abs/2611.04554>) · [code](<https://github.com/MingheWang/SEEK-VAU>) · [引用 / BibTeX](<citations.md#cite-seek-vau>)
 
 **创新：智能体搜索与证据忠实性**
 
-依据题名，暂将其归为通过智能体搜索获取证据的视频异常理解方法。
+通过扫描、搜索、验证与作答组织视频主动观察；以事件阶段（前兆、触发、后果）构建证据链，并以反事实删减评价证据充分性、紧凑性和触发证据必要性。
 
-- 任务：异常解释
+- 任务：异常解释、异常推理、异常定位、视频问答
 - 方法与场景标签：SeekVAU、Agentic Search
-- 归类状态：按题名暂定；[依据](<https://neurips.cc/Downloads/2026>) — 按题名暂定归类；方法细节、训练设置与实验结果待摘要或正文核验。
-- 核心启示：待正文核验：搜索空间、证据忠实性的定义与验证方式。
-- 阅读关注：当前方法归类仅依据官方题名；作者、摘要与完整引用元数据待补。
-- 核验：2026-10-01；[来源 1](<https://neurips.cc/Downloads/2026>)
+- 核心启示：将多轮取证与证据忠实性联合训练，而非只奖励最终答案。
+- 阅读关注：证据删减评价与实际边界定位收益是否一致，及重复观察的代价。
+- 核验：2026-12-24；[来源 1](<https://neurips.cc/Downloads/2026>) · [来源 2](<https://neurips.cc/virtual/2026/poster/152176>) · [来源 3](<https://arxiv.org/abs/2611.04554>)
 
 <a id="paper-adseeker"></a>
 
@@ -1610,7 +1639,7 @@
 - 方法与场景标签：交通异常、评测基准
 - 核心启示：问答正确率不能替代事件定位与原因推理的联合评测。
 - 阅读关注：核查来自不同交通视频数据源的分布偏差和推理标注质量。
-- 核验：2026-10-01；[来源 1](<https://neurips.cc/virtual/2026/poster/139099>) · [来源 2](<https://arxiv.org/abs/2608.10317>) · [来源 3](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>)
+- 核验：2026-12-24；[来源 1](<https://neurips.cc/virtual/2026/poster/139099>) · [来源 2](<https://arxiv.org/abs/2608.10317>) · [来源 3](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>) · [来源 4](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>)
 
 <a id="paper-ecva-anomshield"></a>
 
@@ -1720,6 +1749,21 @@
 - 核心启示：从固定异常类别扩展到未知异常，衡量发现和解释能力。
 - 阅读关注：已知/未知划分、异常类别开放程度与置信校准。
 - 核验：2026-12-24；[来源 1](<https://acceptodds.com/papers/iclr2027-10857>) · [来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [来源 3](<https://openreview.net/forum?id=rpXERv433g>)
+
+<a id="paper-a3bench"></a>
+
+### A³Bench: Compositional Reasoning over Aggressive Interactions in Videos
+
+**2026 · NeurIPS Evaluations and Datasets** · [paper](<https://arxiv.org/abs/2611.24762>) · [code](<https://github.com/austincbaker/A3Bench>) · [project](<https://a3bench.github.io/a3bench/>) · [引用 / BibTeX](<citations.md#cite-a3bench>)
+
+**创新：攻击性互动组合推理基准**
+
+针对视频中的攻击性互动，评估模型对参与者角色、行为及其组合关系的理解。
+
+- 任务：异常推理、视频问答、基准评测
+- 核心启示：区分行为识别与人物角色、关系的组合推理能力。
+- 阅读关注：与通用开放异常及时间边界定位的任务差异。
+- 核验：2026-12-24；[来源 1](<https://neurips.cc/virtual/2026/poster/139138>) · [来源 2](<https://arxiv.org/abs/2611.24762>)
 
 ## 结构化推理与验证
 
@@ -1949,7 +1993,7 @@
 
 ### Advancing Video Anomaly Retrieval via Action-Focused Temporal Reasoning and Query-Adaptive Routing
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [引用 / BibTeX](<citations.md#cite-avar>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3835094>) · [引用 / BibTeX](<citations.md#cite-avar>)
 
 **创新：动作聚焦与查询自适应路由**
 
@@ -1959,7 +2003,7 @@
 - 方法与场景标签：异常检索
 - 核心启示：异常检索需要把动作目标和时间上下文同时纳入匹配。
 - 阅读关注：查询措辞变化及与普通视频文本检索的差异需要验证。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3835094>) · [来源 3](<https://developer.cloud.tencent.com/article/2708494?policyId=1003>)
 
 <a id="paper-adversa"></a>
 
@@ -2204,7 +2248,7 @@
 
 ### Rule-Guided Evolution of Hierarchical Reasoning for Explainable Video Anomaly Detection
 
-**2026 · ACM MM** · [paper](<https://2026.acmmm.org/site/technical-programme.html>) · [引用 / BibTeX](<citations.md#cite-prime-vad>)
+**2026 · ACM MM** · [paper](<https://doi.org/10.1145/3767308.3836475>) · [引用 / BibTeX](<citations.md#cite-prime-vad>)
 
 **创新：规则记忆与分层提示演化**
 
@@ -2213,7 +2257,7 @@
 - 任务：异常检测、异常解释
 - 核心启示：显式模块化提示有助于检查场景判据与事件证据的对应关系。
 - 阅读关注：提示规则可能过拟合训练场景或依赖模型自身反馈。
-- 核验：2026-10-01；[来源 1](<https://2026.acmmm.org/site/program-data.json>)
+- 核验：2026-12-24；[来源 1](<https://2026.acmmm.org/site/program-data.json>) · [来源 2](<https://doi.org/10.1145/3767308.3836475>)
 
 <a id="paper-ca-judge"></a>
 
@@ -2223,29 +2267,27 @@
 
 **创新：比较驱动的异常判断**
 
-依据题名，暂将其归为通过比较教导大模型判断视频异常的方法。
+以生成的正常及异常文本参照进行比较，利用 Bradley–Terry 模型估计潜在异常程度，并按预期信息量选择比较，形成异常后验概率。
 
 - 任务：异常检测
-- 归类状态：按题名暂定；[依据](<https://neurips.cc/Downloads/2026>) — 按题名暂定归类；方法细节、训练设置与实验结果待摘要或正文核验。
-- 核心启示：待正文核验：比较对象、监督方式与异常判断流程。
-- 阅读关注：当前方法归类仅依据官方题名；作者、摘要与完整引用元数据待补。
-- 核验：2026-10-01；[来源 1](<https://neurips.cc/Downloads/2026>)
+- 核心启示：免训练设置下，将绝对异常评分转化为相对比较与不确定性估计。
+- 阅读关注：参照文本的适用性与自适应比较的推理成本；全文原图待核。
+- 核验：2026-12-24；[来源 1](<https://neurips.cc/Downloads/2026>) · [来源 2](<https://neurips.cc/virtual/2026/poster/153516>) · [来源 3](<https://openreview.net/forum?id=Km1kogguK0>) · [来源 4](<https://lacuna.tiptreesystems.com/work/ca-judge-teach-large-models-to-judge-anomalies>)
 
 <a id="paper-road"></a>
 
-### ROAD: Rule-Grounded Context-Aware Open-World Driver Anomaly Detection
+### ROAD: Rule-Grounded Context-Aware Open-Vocabulary Driver Anomaly Detection
 
 **2026 · NeurIPS** · [paper](<https://neurips.cc/virtual/2026/poster/154937>) · [引用 / BibTeX](<citations.md#cite-road>)
 
 **创新：规则约束与上下文判断**
 
-依据题名，暂将其归为规则约束、上下文感知的开放世界驾驶员异常检测。
+将车内驾驶行为与车外道路情境对齐，通过安全规则编码和开放词汇行为表示进行结构化异常推理。
 
 - 任务：异常检测
-- 归类状态：按题名暂定；[依据](<https://neurips.cc/Downloads/2026>) — 按题名暂定归类；方法细节、训练设置与实验结果待摘要或正文核验。
-- 核心启示：待正文核验：输入模态、规则来源与开放世界评测设置。
-- 阅读关注：当前方法归类仅依据官方题名；作者、摘要与完整引用元数据待补。
-- 核验：2026-10-01；[来源 1](<https://neurips.cc/Downloads/2026>)
+- 核心启示：同一驾驶行为的异常性取决于道路情境与规则，而非动作外观本身。
+- 阅读关注：规则覆盖、车内外视角对齐及开放词汇泛化；全文原图待核。
+- 核验：2026-12-24；[来源 1](<https://neurips.cc/Downloads/2026>) · [来源 2](<https://neurips.cc/virtual/2026/poster/154937>) · [来源 3](<https://openreview.net/forum?id=9p9YEuoqnX>) · [来源 4](<https://lacuna.tiptreesystems.com/work/road-rule-grounded-context-aware-open-vocabulary-driver>)
 
 <a id="paper-log-sad"></a>
 
@@ -2458,7 +2500,7 @@
 
 交通异常多任务推理资源，TAR 提供 44,040 条训练伪标注，TAR-Bench 以 960 条人工标注组成官方测试。
 
-- 评估协议：训练部分为 3,670 段视频的 44,040 条伪标注；官方测试为 80 段视频的 960 条人工标注。测试问题公开、答案隐藏，需通过官方评测服务评估；视频从原始来源单独获取。
+- 评估协议：训练部分为 3,670 段视频的 44,040 条伪标注；官方测试为 80 段视频的 960 条人工标注。2026-12 数据卡已公开测试参考答案及本地评估脚本；视频从原始来源单独获取。
 - 图片：[Figure 1: TAR 与 TAR-Bench 交通异常多任务标注示意（作者预印本）](<https://arxiv.org/html/2608.10317v3/TAR-teaser-2a-.png>)；署名：Han Zhang et al. / TAR / TAR-Bench
 - 核验：[来源 1](<https://arxiv.org/abs/2608.10317>) · [来源 2](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>) · [来源 3](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning#source-videos>)
 

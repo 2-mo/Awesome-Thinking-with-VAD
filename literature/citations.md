@@ -2,7 +2,7 @@
 
 [论文年表](../llm4vad.md) · [更新记录](../CHANGELOG.md) · [查看完整 BibTeX](references.bib) · [下载 references.bib](https://raw.githubusercontent.com/2-mo/Awesome-Thinking-with-VAD/main/literature/references.bib)
 
-142 篇论文，134 条完整引用；其中 100 条引用正式发表版本，22 条为会议已录用记录，12 条引用预印本。另有 8 篇已录用论文待补书目，暂不导出 BibTeX。核验日期：2026-12-24。
+145 篇论文，140 条完整引用；其中 112 条引用正式发表版本，18 条为会议已录用记录，10 条引用预印本。另有 5 篇已录用论文待补书目，暂不导出 BibTeX。核验日期：2026-12-24。
 
 复制下方单篇 BibTeX，或下载整库加入文献管理器。优先引用正式版本；尚未取得完整正式书目信息时，区分已录用记录与预印本。DOI 未核验时不填写；arXiv DOI 仅用于预印本，不代替会议／期刊 DOI。引用的是原始论文，不是本仓库。
 
@@ -73,22 +73,22 @@
 | [EWAD](#cite-ewad) | 2026 · Computer Vision – ECCV 2026 | 未核验 |
 | [STEP](#cite-step-vad) | 2026 · Computer Vision – ECCV 2026 | 未核验 |
 | [TrajVAD](#cite-trajvad) | 2026 · Computer Vision – ECCV 2026 | 未核验 |
-| [PEER-VAD](#cite-peer-vad) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [Scene-Dependent VAD](#cite-scene-dependent-vad) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [S2MGraph-VAD](#cite-s2mgraph-vad) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [CAVGE](#cite-cavge) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [UPR-VAD](#cite-upr-vad) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [DEAL](#cite-deal-vad) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [VTO](#cite-vto) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [PRIME](#cite-prime-vad) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [VIBES](#cite-vibes) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [AVAR](#cite-avar) | 2026 · ACM Multimedia 2026 · 已录用 | 未核验 |
-| [COPRA](#cite-copra) | 2026 · arXiv 预印本 | 未核验 |
-| [SphereVAD](#cite-spherevad) | 2026 · arXiv 预印本 | 未核验 |
+| [PEER-VAD](#cite-peer-vad) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3835130](<https://doi.org/10.1145/3767308.3835130>) |
+| [Scene-Dependent VAD](#cite-scene-dependent-vad) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3835493](<https://doi.org/10.1145/3767308.3835493>) |
+| [S2MGraph-VAD](#cite-s2mgraph-vad) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3835570](<https://doi.org/10.1145/3767308.3835570>) |
+| [CAVGE](#cite-cavge) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3835723](<https://doi.org/10.1145/3767308.3835723>) |
+| [UPR-VAD](#cite-upr-vad) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3835959](<https://doi.org/10.1145/3767308.3835959>) |
+| [DEAL](#cite-deal-vad) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3836181](<https://doi.org/10.1145/3767308.3836181>) |
+| [VTO](#cite-vto) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3836202](<https://doi.org/10.1145/3767308.3836202>) |
+| [PRIME](#cite-prime-vad) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3836475](<https://doi.org/10.1145/3767308.3836475>) |
+| [VIBES](#cite-vibes) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3836554](<https://doi.org/10.1145/3767308.3836554>) |
+| [AVAR](#cite-avar) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3835094](<https://doi.org/10.1145/3767308.3835094>) |
+| [COPRA](#cite-copra) | 2026 · NeurIPS 2026 · 已录用 | 未核验 |
+| [SphereVAD](#cite-spherevad) | 2026 · NeurIPS 2026 · 已录用 | 未核验 |
 | [TAR / TAR-Bench](#cite-tar-bench) | 2026 · NeurIPS 2026 Evaluations and Datasets · 已录用 | 未核验 |
-| [SEEK-VAU](#cite-seek-vau) | 2026 · NeurIPS · 已录用，书目待补 | 未核验 |
-| [CA-Judge](#cite-ca-judge) | 2026 · NeurIPS · 已录用，书目待补 | 未核验 |
-| [ROAD](#cite-road) | 2026 · NeurIPS · 已录用，书目待补 | 未核验 |
+| [SEEK-VAU](#cite-seek-vau) | 2026 · NeurIPS 2026 · 已录用 | 未核验 |
+| [CA-Judge](#cite-ca-judge) | 2026 · NeurIPS 2026 · 已录用 | 未核验 |
+| [ROAD](#cite-road) | 2026 · NeurIPS 2026 · 已录用 | 未核验 |
 | [ECVA / AnomShield](#cite-ecva-anomshield) | 2026 · International Journal of Computer Vision | [10.1007/s11263-026-02983-0](<https://doi.org/10.1007/s11263-026-02983-0>) |
 | [ADVersa](#cite-adversa) | 2026 · IEEE Transactions on Pattern Analysis and Machine Intelligence | [10.1109/tpami.2026.3663545](<https://doi.org/10.1109/tpami.2026.3663545>) |
 | [JUDO](#cite-judo) | 2026 · International Conference on Learning Representations | 未核验 |
@@ -150,6 +150,9 @@
 | [Seeing Twice](#cite-seeing-twice) | 2027 · ICLR 2027 · 已录用 | 未核验 |
 | [SAVOR](#cite-savor) | 2027 · ICLR 2027 · 已录用 | 未核验 |
 | [PULSE](#cite-pulse) | 2027 · ICLR · 已录用，书目待补 | 未核验 |
+| [CMHKF](#cite-cmhkf) | 2025 · Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers) | [10.18653/v1/2025.acl-long.1524](<https://doi.org/10.18653/v1/2025.acl-long.1524>) |
+| [A³Bench](#cite-a3bench) | 2026 · NeurIPS 2026 Evaluations and Datasets · 已录用 | 未核验 |
+| [World Models for Embodied SAD](#cite-embodied-scene-world-model) | 2026 · Proceedings of the 34th ACM International Conference on Multimedia | [10.1145/3767308.3835000](<https://doi.org/10.1145/3767308.3835000>) |
 
 <a id="cite-vadclip"></a>
 
@@ -1719,19 +1722,21 @@
 
 **PEER-VAD: Prior-enhanced Event Refinement for Video Anomaly Detection**
 
-作者（原顺序）：Haocheng Yang；Mingjie Sun；Yupei Wu；Eng Lim
+作者（原顺序）：Haocheng Yang；Mingjie Sun；Yupei Wu；Eng Gee Lim
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp1302，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3835130>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3835130>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{peer-vad2026,
-  author = {Haocheng Yang and Mingjie Sun and Yupei Wu and Eng Lim},
+@inproceedings{peer-vad2026,
+  author = {Haocheng Yang and Mingjie Sun and Yupei Wu and Eng Gee Lim},
   title = {{PEER-VAD: Prior-enhanced Event Refinement for Video Anomaly Detection}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {13107--13116},
+  doi = {10.1145/3767308.3835130},
+  url = {https://doi.org/10.1145/3767308.3835130}
 }
 ```
 
@@ -1743,17 +1748,19 @@
 
 作者（原顺序）：Xichen Tan；Guang Yu；Yuanjing Luo；Chang Liu；Siqi Wang；Fang Liu；Zhiping Cai
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp3297，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3835493>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3835493>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{scene-dependent-vad2026,
+@inproceedings{scene-dependent-vad2026,
   author = {Xichen Tan and Guang Yu and Yuanjing Luo and Chang Liu and Siqi Wang and Fang Liu and Zhiping Cai},
   title = {{Scene-Dependent Video Anomaly Detection via Discriminative-Contrastive Learning from Intrinsic Scene Labels}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {9412--9421},
+  doi = {10.1145/3767308.3835493},
+  url = {https://doi.org/10.1145/3767308.3835493}
 }
 ```
 
@@ -1765,17 +1772,19 @@
 
 作者（原顺序）：Youjiang Fang；Haiyang Mei；Chuanbin Liu；Liang Zhang；Zhichao Wu；Ziqi Wei；Xin Yang
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp3685，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3835570>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3835570>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{s2mgraph-vad2026,
+@inproceedings{s2mgraph-vad2026,
   author = {Youjiang Fang and Haiyang Mei and Chuanbin Liu and Liang Zhang and Zhichao Wu and Ziqi Wei and Xin Yang},
   title = {{S2MGraph-VAD: Scene-to-Moment Graph-Guided Training-Free Video Anomaly Detection}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {1910--1919},
+  doi = {10.1145/3767308.3835570},
+  url = {https://doi.org/10.1145/3767308.3835570}
 }
 ```
 
@@ -1787,17 +1796,19 @@
 
 作者（原顺序）：Weiliang Huang；Weichao Cai；Licheng Yan；Haozhuo Zhang；Bob Zhang；Biao Xue；Chao Huang；Fei Yuan；Baoyuan Wu
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp4504，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3835723>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3835723>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{cavge2026,
+@inproceedings{cavge2026,
   author = {Weiliang Huang and Weichao Cai and Licheng Yan and Haozhuo Zhang and Bob Zhang and Biao Xue and Chao Huang and Fei Yuan and Baoyuan Wu},
   title = {{Customized Anomalous Video Generation for Incremental Learning in Weakly-Supervised Video Anomaly Detection}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {3483--3492},
+  doi = {10.1145/3767308.3835723},
+  url = {https://doi.org/10.1145/3767308.3835723}
 }
 ```
 
@@ -1809,17 +1820,19 @@
 
 作者（原顺序）：Weiliang Huang；Weichao Cai；Bob Zhang；Chao Huang；Biao Xue；Rongxin Zhang
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp5823，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3835959>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3835959>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{upr-vad2026,
+@inproceedings{upr-vad2026,
   author = {Weiliang Huang and Weichao Cai and Bob Zhang and Chao Huang and Biao Xue and Rongxin Zhang},
   title = {{UPR-VAD: Uncertainty-guided Signal Purification and Regularization for Weakly-Supervised Video Anomaly Detection}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {3493--3501},
+  doi = {10.1145/3767308.3835959},
+  url = {https://doi.org/10.1145/3767308.3835959}
 }
 ```
 
@@ -1831,17 +1844,19 @@
 
 作者（原顺序）：Hao Zhou；Fan Zhou；Linxuan Han；Junheng Zhong；Ge Lin
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp7135，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3836181>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3836181>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{deal-vad2026,
+@inproceedings{deal-vad2026,
   author = {Hao Zhou and Fan Zhou and Linxuan Han and Junheng Zhong and Ge Lin},
   title = {{DEAL: Deep Evidential Audio-Visual Learning for Weakly Supervised Video Anomaly Detection}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {15861--15870},
+  doi = {10.1145/3767308.3836181},
+  url = {https://doi.org/10.1145/3767308.3836181}
 }
 ```
 
@@ -1853,17 +1868,19 @@
 
 作者（原顺序）：Rui Wang；Yeteng Wu；Xianlin Zhang；Mengshi Qi
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp7248，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3836202>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3836202>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{vto2026,
+@inproceedings{vto2026,
   author = {Rui Wang and Yeteng Wu and Xianlin Zhang and Mengshi Qi},
   title = {{VTO: Visual Tool Orchestration for Video Anomaly Detection}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {10469--10478},
+  doi = {10.1145/3767308.3836202},
+  url = {https://doi.org/10.1145/3767308.3836202}
 }
 ```
 
@@ -1875,17 +1892,19 @@
 
 作者（原顺序）：Kaige Li；Weimin Shi
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp8876，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3836475>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3836475>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{prime-vad2026,
+@inproceedings{prime-vad2026,
   author = {Kaige Li and Weimin Shi},
   title = {{Rule-Guided Evolution of Hierarchical Reasoning for Explainable Video Anomaly Detection}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {4846--4855},
+  doi = {10.1145/3767308.3836475},
+  url = {https://doi.org/10.1145/3767308.3836475}
 }
 ```
 
@@ -1897,17 +1916,19 @@
 
 作者（原顺序）：Xiaowei Mao；Bowen Sui；Weijie Zhang；Yawen Yang；Shengnan Guo；Shilong Zhao；Jiaqi Lin；Tingrui Wu；Youfang Lin；Huaiyu Wan
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp9489，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3836554>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3836554>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{vibes2026,
+@inproceedings{vibes2026,
   author = {Xiaowei Mao and Bowen Sui and Weijie Zhang and Yawen Yang and Shengnan Guo and Shilong Zhao and Jiaqi Lin and Tingrui Wu and Youfang Lin and Huaiyu Wan},
   title = {{Zoom In, Reason Out: Efficient Far-field Anomaly Detection in Expressway Surveillance Videos via Focused VLM Reasoning Guided by Bayesian Inference}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {7661--7669},
+  doi = {10.1145/3767308.3836554},
+  url = {https://doi.org/10.1145/3767308.3836554}
 }
 ```
 
@@ -1919,17 +1940,19 @@
 
 作者（原顺序）：Xinyi Wang；Fang Liu；Licheng Jiao；Hanyuan Ge；Puhua Chen
 
-引用版本：2026 · ACM Multimedia 2026 · 已录用。
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
 
-来源：[核验依据](<https://2026.acmmm.org/site/program-data.json>) — ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp1105，核验完整作者顺序；正式论文集信息未发布。
+来源：[核验依据](<https://doi.org/10.1145/3767308.3835094>) — 正式出版元数据与作者顺序。；[核验依据](<https://api.crossref.org/works/10.1145/3767308.3835094>) — Crossref 出版元数据核验。
 
 ```bibtex
-@misc{avar2026,
+@inproceedings{avar2026,
   author = {Xinyi Wang and Fang Liu and Licheng Jiao and Hanyuan Ge and Puhua Chen},
   title = {{Advancing Video Anomaly Retrieval via Action-Focused Temporal Reasoning and Query-Adaptive Routing}},
   year = {2026},
-  note = {Accepted to ACM Multimedia 2026},
-  url = {https://2026.acmmm.org/site/program-data.json}
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {10720--10729},
+  doi = {10.1145/3767308.3835094},
+  url = {https://doi.org/10.1145/3767308.3835094}
 }
 ```
 
@@ -1941,18 +1964,17 @@
 
 作者（原顺序）：Darryl Cherian Jacob；Xinyu Liu；Kai Wang；Pan He
 
-引用版本：2026 · arXiv 预印本。目录发表身份为 NeurIPS 2026；此处导出预印本，正式书目信息待补。
+引用版本：2026 · NeurIPS 2026 · 已录用。
 
-来源：[核验依据](<https://neurips.cc/Downloads/2026>) — NeurIPS 2026 官方录用名单/论文页面核验题名和录用身份。；[核验依据](<https://neurips.cc/virtual/2026/poster/151176>) — 官方论文页面核验 NeurIPS 2026 身份；作者与引用格式采用 arXiv 预印本。；[核验依据](<https://arxiv.org/abs/2605.15325>) — 引用导出采用此预印本的题名、作者顺序和年份，会议录用身份另由官方名单确认。
+来源：[核验依据](<https://neurips.cc/virtual/2026/poster/151176>) — 官方会议论文页与作者身份。
 
 ```bibtex
 @misc{copra2026,
   author = {Darryl Cherian Jacob and Xinyu Liu and Kai Wang and Pan He},
   title = {{COPRA: Conditional Parameter Adaptation with Reinforcement Learning for Video Anomaly Detection}},
   year = {2026},
-  eprint = {2605.15325},
-  archivePrefix = {arXiv},
-  url = {https://arxiv.org/abs/2605.15325}
+  note = {Accepted to NeurIPS 2026},
+  url = {https://neurips.cc/virtual/2026/poster/151176}
 }
 ```
 
@@ -1962,20 +1984,19 @@
 
 **SphereVAD: Training-Free Video Anomaly Detection via Geodesic Inference on the Unit Hypersphere**
 
-作者（原顺序）：Chao Huang；Penfei Wei；Wei Wang；Jie Wen；Zhihua Wang；Li Shen；Wenqi Ren；Xiaochun Cao
+作者（原顺序）：Chao Huang；Pengfei Wei；Wei Wang；Jie Wen；Zhihua Wang；Li Shen；Wenqi Ren；Xiaochun Cao
 
-引用版本：2026 · arXiv 预印本。目录发表身份为 NeurIPS 2026；此处导出预印本，正式书目信息待补。
+引用版本：2026 · NeurIPS 2026 · 已录用。
 
-来源：[核验依据](<https://neurips.cc/Downloads/2026>) — NeurIPS 2026 官方录用名单/论文页面核验题名和录用身份。；[核验依据](<https://neurips.cc/virtual/2026/poster/152043>) — 官方论文页面核验 NeurIPS 2026 身份；作者与引用格式采用 arXiv 预印本。；[核验依据](<https://arxiv.org/abs/2605.08003>) — 引用导出采用此预印本的题名、作者顺序和年份，会议录用身份另由官方名单确认。
+来源：[核验依据](<https://neurips.cc/virtual/2026/poster/152043>) — 官方会议论文页与作者身份。
 
 ```bibtex
 @misc{spherevad2026,
-  author = {Chao Huang and Penfei Wei and Wei Wang and Jie Wen and Zhihua Wang and Li Shen and Wenqi Ren and Xiaochun Cao},
+  author = {Chao Huang and Pengfei Wei and Wei Wang and Jie Wen and Zhihua Wang and Li Shen and Wenqi Ren and Xiaochun Cao},
   title = {{SphereVAD: Training-Free Video Anomaly Detection via Geodesic Inference on the Unit Hypersphere}},
   year = {2026},
-  eprint = {2605.08003},
-  archivePrefix = {arXiv},
-  url = {https://arxiv.org/abs/2605.08003}
+  note = {Accepted to NeurIPS 2026},
+  url = {https://neurips.cc/virtual/2026/poster/152043}
 }
 ```
 
@@ -2007,9 +2028,21 @@
 
 **SEEK-VAU: Towards Evidence-Faithful Video Anomaly Understanding via Agentic Search**
 
-状态：2026 · NeurIPS · 已录用，书目待补。官方名单已确认录用；完整作者顺序尚待核验，补齐后提供 BibTeX。
+作者（原顺序）：Minghe Wang；Weijun Zeng；Dapeng Luo；Xinyue Wang；Nong Sang
 
-来源：[核验依据](<https://neurips.cc/Downloads/2026>) — NeurIPS 2026 官方名单核验完整题名与录用身份，条目链接至 poster/152176。
+引用版本：2026 · NeurIPS 2026 · 已录用。
+
+来源：[核验依据](<https://neurips.cc/virtual/2026/poster/152176>) — 官方会议论文页与作者身份。
+
+```bibtex
+@misc{seek-vau2026,
+  author = {Minghe Wang and Weijun Zeng and Dapeng Luo and Xinyue Wang and Nong Sang},
+  title = {{SEEK-VAU: Towards Evidence-Faithful Video Anomaly Understanding via Agentic Search}},
+  year = {2026},
+  note = {Accepted to NeurIPS 2026},
+  url = {https://neurips.cc/virtual/2026/poster/152176}
+}
+```
 
 <a id="cite-ca-judge"></a>
 
@@ -2017,19 +2050,43 @@
 
 **CA-Judge: Teach Large Models to Judge Anomalies via Comparison for Video Anomaly Detection**
 
-状态：2026 · NeurIPS · 已录用，书目待补。官方名单已确认录用；完整作者顺序尚待核验，补齐后提供 BibTeX。
+作者（原顺序）：He Huang；Zixuan Hu；Dongxiao Li；Zhaoyi Li；Lingyu Duan
 
-来源：[核验依据](<https://neurips.cc/Downloads/2026>) — NeurIPS 2026 官方名单核验完整题名与录用身份，条目链接至 poster/153516。
+引用版本：2026 · NeurIPS 2026 · 已录用。
+
+来源：[核验依据](<https://neurips.cc/virtual/2026/poster/153516>) — 官方会议论文页与作者身份。
+
+```bibtex
+@misc{ca-judge2026,
+  author = {He Huang and Zixuan Hu and Dongxiao Li and Zhaoyi Li and Lingyu Duan},
+  title = {{CA-Judge: Teach Large Models to Judge Anomalies via Comparison for Video Anomaly Detection}},
+  year = {2026},
+  note = {Accepted to NeurIPS 2026},
+  url = {https://neurips.cc/virtual/2026/poster/153516}
+}
+```
 
 <a id="cite-road"></a>
 
 ## ROAD
 
-**ROAD: Rule-Grounded Context-Aware Open-World Driver Anomaly Detection**
+**ROAD: Rule-Grounded Context-Aware Open-Vocabulary Driver Anomaly Detection**
 
-状态：2026 · NeurIPS · 已录用，书目待补。官方名单已确认录用；完整作者顺序尚待核验，补齐后提供 BibTeX。
+作者（原顺序）：Shuaibo Li；Yingjin Li；Wei Ma；Fuxiang Zhai；Sixiang Chen；Zhijie Qiu；Zhaolu Kang；Lei Zhu
 
-来源：[核验依据](<https://neurips.cc/Downloads/2026>) — NeurIPS 2026 官方名单核验完整题名与录用身份，条目链接至 poster/154937。
+引用版本：2026 · NeurIPS 2026 · 已录用。
+
+来源：[核验依据](<https://neurips.cc/virtual/2026/poster/154937>) — 官方会议论文页与作者身份。
+
+```bibtex
+@misc{road2026,
+  author = {Shuaibo Li and Yingjin Li and Wei Ma and Fuxiang Zhai and Sixiang Chen and Zhijie Qiu and Zhaolu Kang and Lei Zhu},
+  title = {{ROAD: Rule-Grounded Context-Aware Open-Vocabulary Driver Anomaly Detection}},
+  year = {2026},
+  note = {Accepted to NeurIPS 2026},
+  url = {https://neurips.cc/virtual/2026/poster/154937}
+}
+```
 
 <a id="cite-ecva-anomshield"></a>
 
@@ -3431,3 +3488,73 @@
 状态：2027 · ICLR · 已录用，书目待补。公开录用线索已核对；完整有序作者待核实，暂不导出 BibTeX。
 
 来源：[核验依据](<https://acceptodds.com/papers/iclr2027-33265>) — 公开 OpenReview 投稿摘要的镜像；据作者摘要归纳方法，不采用评审评分。；[核验依据](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) — 2026-12-24 核对公开 OpenReview 决议镜像，论文 #33265 标记 Accepted；官方会场书目尚未发布，直接 OpenReview 页面要求访问验证。；[核验依据](<https://openreview.net/forum?id=l4Z3IUQtuU>) — 原始 OpenReview 论文入口。
+
+<a id="cite-cmhkf"></a>
+
+## CMHKF
+
+**CMHKF: Cross-Modality Heterogeneous Knowledge Fusion for Weakly Supervised Video Anomaly Detection**
+
+作者（原顺序）：Guohua Wang；Shengping Song；Wuchun He；Yongsen Zheng
+
+引用版本：2025 · Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)。
+
+来源：[核验依据](<https://aclanthology.org/2025.acl-long.1524/>) — 正式出版元数据与作者顺序。
+
+```bibtex
+@inproceedings{cmhkf2025,
+  author = {Guohua Wang and Shengping Song and Wuchun He and Yongsen Zheng},
+  title = {{CMHKF: Cross-Modality Heterogeneous Knowledge Fusion for Weakly Supervised Video Anomaly Detection}},
+  year = {2025},
+  booktitle = {Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)},
+  pages = {31594--31607},
+  doi = {10.18653/v1/2025.acl-long.1524},
+  url = {https://aclanthology.org/2025.acl-long.1524/}
+}
+```
+
+<a id="cite-a3bench"></a>
+
+## A³Bench
+
+**A³Bench: Compositional Reasoning over Aggressive Interactions in Videos**
+
+作者（原顺序）：Austin C Baker；Raiyaan Abdullah；Daniel Zeev Yoffe；Shruti Vyas；Yogesh S Rawat
+
+引用版本：2026 · NeurIPS 2026 Evaluations and Datasets · 已录用。
+
+来源：[核验依据](<https://neurips.cc/virtual/2026/poster/139138>) — 官方会议论文页与作者身份。
+
+```bibtex
+@misc{a3bench2026,
+  author = {Austin C Baker and Raiyaan Abdullah and Daniel Zeev Yoffe and Shruti Vyas and Yogesh S Rawat},
+  title = {{A³Bench: Compositional Reasoning over Aggressive Interactions in Videos}},
+  year = {2026},
+  note = {Accepted to NeurIPS 2026 Evaluations and Datasets},
+  url = {https://neurips.cc/virtual/2026/poster/139138}
+}
+```
+
+<a id="cite-embodied-scene-world-model"></a>
+
+## World Models for Embodied SAD
+
+**World Models for Embodied Scene Anomaly Detection in Robotic Cleaning**
+
+作者（原顺序）：Yifan Wang；Yonghuan Li；Suiwu Zheng；Qianfan Zhao；Youze Zhao；Ruiqi Liu；Boyi Sun；Renrui Zhang；Kai Liu；Xu Yang
+
+引用版本：2026 · Proceedings of the 34th ACM International Conference on Multimedia。
+
+来源：[核验依据](<https://doi.org/10.1145/3767308.3835000>) — 正式出版元数据与作者顺序。
+
+```bibtex
+@inproceedings{embodied-scene-world-model2026,
+  author = {Yifan Wang and Yonghuan Li and Suiwu Zheng and Qianfan Zhao and Youze Zhao and Ruiqi Liu and Boyi Sun and Renrui Zhang and Kai Liu and Xu Yang},
+  title = {{World Models for Embodied Scene Anomaly Detection in Robotic Cleaning}},
+  year = {2026},
+  booktitle = {Proceedings of the 34th ACM International Conference on Multimedia},
+  pages = {10857--10865},
+  doi = {10.1145/3767308.3835000},
+  url = {https://doi.org/10.1145/3767308.3835000}
+}
+```

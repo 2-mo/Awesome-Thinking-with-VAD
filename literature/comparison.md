@@ -60,6 +60,7 @@
 | [Temporal Allocation](<catalog.md#paper-temporal-anomaly-allocation>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [RBA](<catalog.md#paper-rba-vad>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [DisCo](<catalog.md#paper-disco-vad>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [CMHKF](<catalog.md#paper-cmhkf>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 
 ## 异常构造与监督
 
@@ -102,6 +103,7 @@
 | [Where and What](<catalog.md#paper-where-what>) | [视频异常检测结果](<https://scholar.korea.ac.kr/item/26547082-0865-4289-9181-69f54af7cece>) | [弱监督训练；片段选择焦点间隔损失](<https://scholar.korea.ac.kr/item/26547082-0865-4289-9181-69f54af7cece>) | 待核验 | 待核验 | 待核验 |
 | [SAVOR](<catalog.md#paper-savor>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [PULSE](<catalog.md#paper-pulse>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [World Models for Embodied SAD](<catalog.md#paper-embodied-scene-world-model>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 
 ## 主动观察与工具决策
 
@@ -140,6 +142,7 @@
 | [Black Swan](<catalog.md#paper-black-swan>) | [意外事件候选与解释（评测）；新证据下的假设修正（评测）](<https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf>) | 待核验 | 待核验 | 待核验 | [选择题与是非题准确率；生成式解释评测](<https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf>) |
 | [HomeACE](<catalog.md#paper-homeace>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 | [OpenVA-Bench](<catalog.md#paper-openva-bench>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
+| [A³Bench](<catalog.md#paper-a3bench>) | 待核验 | 待核验 | 待核验 | 待核验 | 待核验 |
 
 ## 结构化推理与验证
 

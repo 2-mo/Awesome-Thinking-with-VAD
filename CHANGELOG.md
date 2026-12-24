@@ -4,6 +4,12 @@
 
 按内容批次记录新增、纠错与版本处理。同日多个批次按完成顺序编号，最新批次在前；这里记录仓库内容变更，不代表已经发布 GitHub Release。
 
+## 2026-12-24 · 批次 42 · 顶会正式出版与跨领域补录
+
+- ACM MM 2026 十篇正式出版信息补齐，NeurIPS 2026 六篇内容、作者、代码或数据更新。
+- 新增 ACL 2025 CMHKF、NeurIPS 2026 A³Bench、ACM MM 2026 具身场景异常论文，完整目录 145 篇，地图保持 97 站；新增六张原文图。
+- [官方检索与核验](research/top-venues-supplement-2026-12-24.md)；[RSS / CoRL 具身异常相关阅读](research/robotic-anomaly-reading.md)，不与传统 VAD 混列。
+
 ## 2026-12-24 · 批次 41 · AAAI / ICLR 2027 补录
 
 - 7 篇 AAAI 2027（6 个新增条目和 AnomalyCraft-700K 录用更新）；9 篇 ICLR 2027 新条目。目录 127 → 142；保留原 87 个站点，加入 10 个新站，其他论文作为补充阅读。

@@ -1,6 +1,6 @@
 # 论文配图来源
 
-核验：2026-12-24 · 已配图 107 / 142 篇。由 data/catalog.json 自动生成。
+核验：2026-12-24 · 已配图 113 / 145 篇。由 data/catalog.json 自动生成。
 
 图片用于原论文导读，版权归原作者／出版方；不纳入本仓库文字与代码的许可。优先保留作者原图；PDF 图区仅作原图渲染，不重绘、补造或更改科研内容。这里的预印本／作者图版本可能早于正式发表版本，发表信息与图片来源分别记录。
 
@@ -71,11 +71,15 @@
 | <a id="figure-ewad"></a>[EWAD](<../../llm4vad.md#paper-ewad>) | [图片](<ewad.png>) | Figure 2: EWAD 事件流视频异常检测流程（作者预印本） | [原图 / PDF](<https://arxiv.org/html/2603.24991v2/pipeline4.png>) | [来源页面](<https://arxiv.org/html/2603.24991v2>) | Peng Wu et al. / EWAD | 2026-10-03 |
 | <a id="figure-step-vad"></a>[STEP](<../../llm4vad.md#paper-step-vad>) | [图片](<step-vad.png>) | Fig. 1：STEP 人体姿态时序能量异常检测流程（作者预印本，第 2 页）。 | [原图 / PDF](<https://arxiv.org/pdf/2608.19987v1>) | [来源页面](<https://arxiv.org/abs/2608.19987v1>) | Jakub Micorek et al. / STEP | 2026-10-03 |
 | <a id="figure-trajvad"></a>[TrajVAD](<../../llm4vad.md#paper-trajvad>) | [图片](<trajvad.png>) | Figure 2: TrajVAD 轨迹与姿态分支异常检测框架（作者预印本） | [原图 / PDF](<https://arxiv.org/html/2605.21957v2/figure2_architecture.png>) | [来源页面](<https://arxiv.org/html/2605.21957v2>) | Inpyo Song et al. / TrajVAD | 2026-10-03 |
+| <a id="figure-scene-dependent-vad"></a>[Scene-Dependent VAD](<../../llm4vad.md#paper-scene-dependent-vad>) | [图片](<scene-dependent-vad.png>) | Figure 2：场景依赖异常检测的判别与对比学习框架。 | [原图 / PDF](<https://lab-ant.github.io/Papers/2026/2.SDVAD.pdf#page=4>) | [来源页面](<https://lab-ant.github.io/Papers/2026/2.SDVAD.pdf>) | Xichen Tan et al. / SDVAD | 2026-12-24 |
+| <a id="figure-s2mgraph-vad"></a>[S2MGraph-VAD](<../../llm4vad.md#paper-s2mgraph-vad>) | [图片](<s2mgraph-vad.png>) | S2MGraph-VAD 原始场景到片段图引导框架。 | [原图 / PDF](<https://mhaiyang.github.io/2026_MM/teaser.png>) | [来源页面](<https://mhaiyang.github.io/#publications>) | Youjiang Fang et al. / S2MGraph-VAD | 2026-12-24 |
 | <a id="figure-vto"></a>[VTO](<../../llm4vad.md#paper-vto>) | [图片](<vto.png>) | VTO 视觉工具编排与过程监督强化学习框架（作者仓库） | [原图 / PDF](<https://raw.githubusercontent.com/MICLAB-BUPT/VTO/main/assets/vto_framework.png>) | [来源页面](<https://github.com/MICLAB-BUPT/VTO>) | Rui Wang et al. / VTO | 2026-10-03 |
 | <a id="figure-vibes"></a>[VIBES](<../../llm4vad.md#paper-vibes>) | [图片](<vibes.png>) | VIBES 贝叶斯异常提议与聚焦视觉语言推理框架（作者仓库） | [原图 / PDF](<https://raw.githubusercontent.com/maoxiaowei97/VIBES/main/assets/fig/Model.png>) | [来源页面](<https://github.com/maoxiaowei97/VIBES>) | Xiaowei Mao et al. / VIBES | 2026-10-03 |
+| <a id="figure-avar"></a>[AVAR](<../../llm4vad.md#paper-avar>) | [图片](<avar.png>) | AVAR 原论文框架：动作语义定位、双路异常推理与自适应查询路由。 | [原图 / PDF](<https://developer.qcloudimg.com/http-save/yehe-1638669/bbf7f464c14901b05b828e2eca946c3c.png>) | [来源页面](<https://developer.cloud.tencent.com/article/2708494?policyId=1003>) | Xinyi Wang et al. / AVAR；实验室介绍转载 | 2026-12-24 |
 | <a id="figure-copra"></a>[COPRA](<../../llm4vad.md#paper-copra>) | [图片](<copra.jpg>) | Figure 2: COPRA 实例条件参数生成与强化学习框架（作者预印本） | [原图 / PDF](<https://arxiv.org/html/2605.15325v1/assets/main_pg_figure.jpg>) | [来源页面](<https://arxiv.org/html/2605.15325v1>) | Darryl Cherian Jacob et al. / COPRA | 2026-10-03 |
 | <a id="figure-spherevad"></a>[SphereVAD](<../../llm4vad.md#paper-spherevad>) | [图片](<spherevad.png>) | Figure 2: SphereVAD 单位超球面测地推理流程（作者预印本） | [原图 / PDF](<https://arxiv.org/html/2605.08003v1/pipeline.png>) | [来源页面](<https://arxiv.org/html/2605.08003v1>) | Chao Huang et al. / SphereVAD | 2026-10-03 |
 | <a id="figure-tar-bench"></a>[TAR / TAR-Bench](<../../llm4vad.md#paper-tar-bench>) | [图片](<tar-bench.png>) | Figure 1: TAR 与 TAR-Bench 交通异常多任务标注示意（作者预印本） | [原图 / PDF](<https://arxiv.org/html/2608.10317v3/TAR-teaser-2a-.png>) | [来源页面](<https://arxiv.org/html/2608.10317v3>) | Han Zhang et al. / TAR / TAR-Bench | 2026-10-03 |
+| <a id="figure-seek-vau"></a>[SEEK-VAU](<../../llm4vad.md#paper-seek-vau>) | [图片](<seek-vau.png>) | Figure 2：SEEK-VAU 主动搜索和证据忠实性框架。 | [原图 / PDF](<https://arxiv.org/html/2611.04554v1/fig2_main.png>) | [来源页面](<https://arxiv.org/html/2611.04554v1>) | Minghe Wang et al. / SEEK-VAU | 2026-12-24 |
 | <a id="figure-ecva-anomshield"></a>[ECVA / AnomShield](<../../llm4vad.md#paper-ecva-anomshield>) | [图片](<ecva-anomshield.png>) | Fig. 5: AnomShield 关键帧选择与视频异常因果理解架构（作者预印本） | [原图 / PDF](<https://arxiv.org/html/2412.07183v1/architecture_v7.png>) | [来源页面](<https://arxiv.org/html/2412.07183v1>) | Hang Du et al. / ECVA / AnomShield | 2026-10-03 |
 | <a id="figure-adversa"></a>[ADVersa](<../../llm4vad.md#paper-adversa>) | [图片](<adversa.png>) | ADVersa 事故视频扩散与文本推理框架（作者主页所示 TPAMI 2026 版本） | [原图 / PDF](<https://doc-doc.github.io/cv/assets/images/research/arxiv/ADVersa.png>) | [来源页面](<https://doc-doc.github.io/cv/>) | Lei-Lei Li et al. / ADVersa | 2026-10-03 |
 | <a id="figure-judo"></a>[JUDO](<../../llm4vad.md#paper-judo>) | [图片](<judo.png>) | JUDO 三阶段训练：并置分割、领域知识注入与领域推理强化学习。原文 Figure 1。 | [原图 / PDF](<https://proceedings.iclr.cc/paper_files/paper/2026/file/92a7a03e1c716970848a4a86cc8243ee-Paper-Conference.pdf#page=4>) | [来源页面](<https://proceedings.iclr.cc/paper_files/paper/2026/hash/92a7a03e1c716970848a4a86cc8243ee-Abstract-Conference.html>) | Kang, Hyunju et al. / JUDO | 2026-10-03 |
@@ -115,6 +119,8 @@
 | <a id="figure-free-the-normal"></a>[SD-MIL](<../../llm4vad.md#paper-free-the-normal>) | [图片](<free-the-normal.png>) | Figure 2：SD-MIL 方法框架。 | [原图 / PDF](<https://arxiv.org/html/2612.19737v1/Framework.png>) | [来源页面](<https://arxiv.org/html/2612.19737v1>) | Zhanjie Wu et al. / SD-MIL | 2026-12-24 |
 | <a id="figure-rba-vad"></a>[RBA](<../../llm4vad.md#paper-rba-vad>) | [图片](<rba-vad.png>) | Figure 3：RBA 方法框架。 | [原图 / PDF](<https://arxiv.org/html/2610.05129v1/fig3.png>) | [来源页面](<https://arxiv.org/html/2610.05129v1>) | Chao Huang et al. / RBA | 2026-12-24 |
 | <a id="figure-camvlm"></a>[CamVLM](<../../llm4vad.md#paper-camvlm>) | [图片](<camvlm.png>) | Figure 3：CamVLM 方法框架。 | [原图 / PDF](<https://arxiv.org/html/2609.06475v1/fig_3.png>) | [来源页面](<https://arxiv.org/html/2609.06475v1>) | Xiao Zhang et al. / CamVLM | 2026-12-24 |
+| <a id="figure-cmhkf"></a>[CMHKF](<../../llm4vad.md#paper-cmhkf>) | [图片](<cmhkf.png>) | Figure 1：CMHKF 音视频和语言知识融合框架。 | [原图 / PDF](<https://aclanthology.org/2025.acl-long.1524.pdf#page=3>) | [来源页面](<https://aclanthology.org/2025.acl-long.1524/>) | Guohua Wang et al. / CMHKF | 2026-12-24 |
+| <a id="figure-a3bench"></a>[A³Bench](<../../llm4vad.md#paper-a3bench>) | [图片](<a3bench.png>) | Figure 1：攻击性互动视频的组合推理任务。 | [原图 / PDF](<https://arxiv.org/html/2611.24762v2/teaser.png>) | [来源页面](<https://arxiv.org/html/2611.24762v2>) | Austin C Baker et al. / A³Bench | 2026-12-24 |
 
 ## 待补原图
 
@@ -140,89 +146,57 @@
 
 ### PEER-VAD
 
-作者仓库明确标注 arXiv 论文待发布；已检查 README 与完整文件树，当前没有方法图。
+正式出版书目已核实；可核验的公开原始方法图待补。
 
-[已查来源 1](<https://2026.acmmm.org/site/technical-programme.html>) · [已查来源 2](<https://github.com/HaochengY/PEER-VAD>) · [已查来源 3](<https://2026.acmmm.org/site/program-data.json>)
-
-<a id="missing-scene-dependent-vad"></a>
-
-### Scene-Dependent VAD
-
-已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。
-
-[已查来源 1](<https://2026.acmmm.org/site/technical-programme.html>) · [已查来源 2](<https://2026.acmmm.org/site/program-data.json>)
-
-<a id="missing-s2mgraph-vad"></a>
-
-### S2MGraph-VAD
-
-已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。
-
-[已查来源 1](<https://2026.acmmm.org/site/technical-programme.html>) · [已查来源 2](<https://2026.acmmm.org/site/program-data.json>)
+[已查来源 1](<https://doi.org/10.1145/3767308.3835130>)
 
 <a id="missing-cavge"></a>
 
 ### CAVGE
 
-官方摘要链接的作者仓库目前只有生成视频示例与待发布说明，没有论文方法图；作者主页仅列书目。
+正式出版书目已核实；可核验的公开原始方法图待补。
 
-[已查来源 1](<https://2026.acmmm.org/site/technical-programme.html>) · [已查来源 2](<https://2026.acmmm.org/site/program-data.json>) · [已查来源 3](<https://github.com/WeiliangHuang-UM-connect/Customized-Anomalous-Video-Generation-for-Incremental-Learning-in-WSVAD>) · [已查来源 4](<https://sites.google.com/site/baoyuanwu2015/home>) · [已查来源 5](<https://adasiii.github.io/>)
+[已查来源 1](<https://doi.org/10.1145/3767308.3835723>)
 
 <a id="missing-upr-vad"></a>
 
 ### UPR-VAD
 
-作者仓库目前仅有待发布说明 README，完整文件树没有论文或图像。
+正式出版书目已核实；可核验的公开原始方法图待补。
 
-[已查来源 1](<https://2026.acmmm.org/site/technical-programme.html>) · [已查来源 2](<https://github.com/WeiliangHuang-UM-connect/UPR-VAD>) · [已查来源 3](<https://2026.acmmm.org/site/program-data.json>)
+[已查来源 1](<https://doi.org/10.1145/3767308.3835959>)
 
 <a id="missing-deal-vad"></a>
 
 ### DEAL
 
-已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。
+正式出版书目已核实；可核验的公开原始方法图待补。
 
-[已查来源 1](<https://2026.acmmm.org/site/technical-programme.html>) · [已查来源 2](<https://2026.acmmm.org/site/program-data.json>)
+[已查来源 1](<https://doi.org/10.1145/3767308.3836181>)
 
 <a id="missing-prime-vad"></a>
 
 ### PRIME
 
-已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。
+正式出版书目已核实；可核验的公开原始方法图待补。
 
-[已查来源 1](<https://2026.acmmm.org/site/technical-programme.html>) · [已查来源 2](<https://2026.acmmm.org/site/program-data.json>)
-
-<a id="missing-avar"></a>
-
-### AVAR
-
-已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。
-
-[已查来源 1](<https://2026.acmmm.org/site/technical-programme.html>) · [已查来源 2](<https://2026.acmmm.org/site/program-data.json>)
-
-<a id="missing-seek-vau"></a>
-
-### SEEK-VAU
-
-NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。
-
-[已查来源 1](<https://neurips.cc/virtual/2026/poster/152176>) · [已查来源 2](<https://neurips.cc/Downloads/2026>)
+[已查来源 1](<https://doi.org/10.1145/3767308.3836475>)
 
 <a id="missing-ca-judge"></a>
 
 ### CA-Judge
 
-NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。
+官方录用身份与作者已核验；原始全文图待作者公开。
 
-[已查来源 1](<https://neurips.cc/virtual/2026/poster/153516>) · [已查来源 2](<https://neurips.cc/Downloads/2026>)
+[已查来源 1](<https://neurips.cc/virtual/2026/poster/153516>)
 
 <a id="missing-road"></a>
 
 ### ROAD
 
-NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。
+官方录用身份与作者已核验；原始全文图待作者公开。
 
-[已查来源 1](<https://neurips.cc/virtual/2026/poster/154937>) · [已查来源 2](<https://neurips.cc/Downloads/2026>)
+[已查来源 1](<https://neurips.cc/virtual/2026/poster/154937>)
 
 <a id="missing-cagc-vad"></a>
 
@@ -399,3 +373,11 @@ IEEE 页面返回访问限制；未取得可核验的正文原图。
 暂未取得可核验的原论文框架图，保留出处，待作者原图或正文公开后补齐。
 
 [已查来源 1](<https://acceptodds.com/papers/iclr2027-33265>) · [已查来源 2](<https://dipta007.github.io/iclr-2027-rebuttal-radar/data/papers.json>) · [已查来源 3](<https://openreview.net/forum?id=l4Z3IUQtuU>)
+
+<a id="missing-embodied-scene-world-model"></a>
+
+### World Models for Embodied SAD
+
+已核验出版书目与官方摘要，公开原论文图待补。
+
+[已查来源 1](<https://doi.org/10.1145/3767308.3835000>)

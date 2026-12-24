@@ -684,7 +684,7 @@ test('dense late-year labels stay beside their stations instead of stacking far 
 });
 
 test('the focused map keeps understanding and bridge papers while retaining excluded bibliography', () => {
-  assert.equal(catalogPapers.length, 142);
+  assert.equal(catalogPapers.length, 145);
   assert.equal(layout.stations.size, 97);
   assert.equal(layout.lines.length, 7, 'five trunks and two branch directions');
   assert.equal(layout.lines.find(l => l.id === 'synthesis').color, layout.lines.find(l => l.id === 'alignment').color);
@@ -793,11 +793,12 @@ test('local branches open diagonally before settling onto their own shelf', () =
   }
 });
 
-test('relevant title-based entries stay visible with their provisional classification intact', () => {
+test('previously provisional NeurIPS papers retain map stations after metadata verification', () => {
   for (const id of ['seek-vau', 'ca-judge', 'road']) {
     const paper = catalogPapers.find(p => p.id === id);
-    assert.equal(paper.citation.version, 'pending');
-    assert.equal(paper.classification.basis, 'title');
+    assert.equal(paper.citation.version, 'accepted');
+    assert.ok(paper.citation.authors.length > 0);
+    assert.equal(paper.classification, undefined);
     assert.equal(paper.mapExclusion, undefined);
     assert.ok(layout.stations.has(id));
   }

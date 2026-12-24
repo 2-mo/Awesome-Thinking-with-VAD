@@ -7307,16 +7307,24 @@
       "takeaway": "事后事件一致性处理可改善免训练大模型检测器的定位。",
       "limitation": "阅读关注：查看上游预测错误是否会被双向窗口传播。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html",
+        "paper": "https://doi.org/10.1145/3767308.3835130",
         "code": "https://github.com/HaochengY/PEER-VAD"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp1302、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3835130",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
+        },
+        {
+          "url": "https://github.com/HaochengY/PEER-VAD",
+          "note": "已核查仓库含实现文件。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "timeline": {
         "month": 11,
@@ -7328,43 +7336,41 @@
       },
       "citation": {
         "key": "peer-vad2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "PEER-VAD: Prior-enhanced Event Refinement for Video Anomaly Detection",
         "authors": [
           "Haocheng Yang",
           "Mingjie Sun",
           "Yupei Wu",
-          "Eng Lim"
+          "Eng Gee Lim"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3835130",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp1302，核验完整作者顺序；正式论文集信息未发布。"
+            "url": "https://doi.org/10.1145/3767308.3835130",
+            "note": "正式出版元数据与作者顺序。"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1145/3767308.3835130",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3835130",
+        "pages": "13107-13116"
       },
       "figurePending": {
-        "note": "作者仓库明确标注 arXiv 论文待发布；已检查 README 与完整文件树，当前没有方法图。",
+        "note": "正式出版书目已核实；可核验的公开原始方法图待补。",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/technical-programme.html",
-            "note": "作者仓库明确标注 arXiv 论文待发布；已检查 README 与完整文件树，当前没有方法图。"
-          },
-          {
-            "url": "https://github.com/HaochengY/PEER-VAD",
-            "note": "作者仓库明确标注 arXiv 论文待发布；已检查 README 与完整文件树，当前没有方法图。"
-          },
-          {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "作者仓库明确标注 arXiv 论文待发布；已检查 README 与完整文件树，当前没有方法图。"
+            "url": "https://doi.org/10.1145/3767308.3835130",
+            "note": "正式出版页。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24"
       },
       "mapIcon": {
         "kind": "video",
@@ -7390,15 +7396,23 @@
       "takeaway": "场景语义可显式参与正常事件的判别。",
       "limitation": "阅读关注：跨摄像头新场景及场景标签质量可能改变判别边界。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html"
+        "paper": "https://doi.org/10.1145/3767308.3835493"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp3297、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3835493",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
+        },
+        {
+          "url": "https://lab-ant.github.io/Papers/2026/2.SDVAD.pdf",
+          "note": "作者公开正式全文，Figure 2。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "timeline": {
         "month": 11,
@@ -7410,8 +7424,8 @@
       },
       "citation": {
         "key": "scene-dependent-vad2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "Scene-Dependent Video Anomaly Detection via Discriminative-Contrastive Learning from Intrinsic Scene Labels",
         "authors": [
           "Xichen Tan",
@@ -7423,29 +7437,21 @@
           "Zhiping Cai"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3835493",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp3297，核验完整作者顺序；正式论文集信息未发布。"
-          }
-        ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
-      },
-      "figurePending": {
-        "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。",
-        "sources": [
-          {
-            "url": "https://2026.acmmm.org/site/technical-programme.html",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://doi.org/10.1145/3767308.3835493",
+            "note": "正式出版元数据与作者顺序。"
           },
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://api.crossref.org/works/10.1145/3767308.3835493",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3835493",
+        "pages": "9412-9421"
       },
       "mapIcon": {
         "kind": "video",
@@ -7453,6 +7459,15 @@
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "主要任务输出为视频异常判断、评分、定位或预判；使用推理组件不等同于开放式异常理解任务。"
         }
+      },
+      "figure": {
+        "src": "assets/papers/scene-dependent-vad.png",
+        "alt": "Figure 2：场景依赖异常检测的判别与对比学习框架。",
+        "caption": "Figure 2：场景依赖异常检测的判别与对比学习框架。",
+        "sourceUrl": "https://lab-ant.github.io/Papers/2026/2.SDVAD.pdf#page=4",
+        "sourcePageUrl": "https://lab-ant.github.io/Papers/2026/2.SDVAD.pdf",
+        "credit": "Xichen Tan et al. / SDVAD",
+        "verifiedAt": "2026-12-24"
       }
     },
     {
@@ -7472,15 +7487,23 @@
       "takeaway": "多尺度结构有助于保留被长视频正常内容淹没的短暂异常。",
       "limitation": "阅读关注：检查场景切分和图构造错误对定位的影响。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html"
+        "paper": "https://doi.org/10.1145/3767308.3835570"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp3685、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3835570",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
+        },
+        {
+          "url": "https://mhaiyang.github.io/#publications",
+          "note": "作者发表列表及原始框架图。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [
         "ucf-crime",
         "xd-violence"
@@ -7495,8 +7518,8 @@
       },
       "citation": {
         "key": "s2mgraph-vad2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "S2MGraph-VAD: Scene-to-Moment Graph-Guided Training-Free Video Anomaly Detection",
         "authors": [
           "Youjiang Fang",
@@ -7508,29 +7531,21 @@
           "Xin Yang"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3835570",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp3685，核验完整作者顺序；正式论文集信息未发布。"
-          }
-        ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
-      },
-      "figurePending": {
-        "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。",
-        "sources": [
-          {
-            "url": "https://2026.acmmm.org/site/technical-programme.html",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://doi.org/10.1145/3767308.3835570",
+            "note": "正式出版元数据与作者顺序。"
           },
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://api.crossref.org/works/10.1145/3767308.3835570",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3835570",
+        "pages": "1910-1919"
       },
       "mapIcon": {
         "kind": "video",
@@ -7538,6 +7553,15 @@
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "主要任务输出为视频异常判断、评分、定位或预判；使用推理组件不等同于开放式异常理解任务。"
         }
+      },
+      "figure": {
+        "src": "assets/papers/s2mgraph-vad.png",
+        "alt": "S2MGraph-VAD 原始场景到片段图引导框架。",
+        "caption": "S2MGraph-VAD 原始场景到片段图引导框架。",
+        "sourceUrl": "https://mhaiyang.github.io/2026_MM/teaser.png",
+        "sourcePageUrl": "https://mhaiyang.github.io/#publications",
+        "credit": "Youjiang Fang et al. / S2MGraph-VAD",
+        "verifiedAt": "2026-12-24"
       }
     },
     {
@@ -7556,15 +7580,19 @@
       "takeaway": "生成管线可补充增量任务所需的异常类别与多粒度标注。",
       "limitation": "阅读关注：合成视频的真实感、生成偏置及增量遗忘需单独验证。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html"
+        "paper": "https://doi.org/10.1145/3767308.3835723"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp4504、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3835723",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "tags": [
         "异常视频生成",
@@ -7580,8 +7608,8 @@
       },
       "citation": {
         "key": "cavge2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "Customized Anomalous Video Generation for Incremental Learning in Weakly-Supervised Video Anomaly Detection",
         "authors": [
           "Weiliang Huang",
@@ -7595,41 +7623,31 @@
           "Baoyuan Wu"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3835723",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp4504，核验完整作者顺序；正式论文集信息未发布。"
+            "url": "https://doi.org/10.1145/3767308.3835723",
+            "note": "正式出版元数据与作者顺序。"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1145/3767308.3835723",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3835723",
+        "pages": "3483-3492"
       },
       "figurePending": {
-        "note": "官方摘要链接的作者仓库目前只有生成视频示例与待发布说明，没有论文方法图；作者主页仅列书目。",
+        "note": "正式出版书目已核实；可核验的公开原始方法图待补。",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/technical-programme.html",
-            "note": "官方摘要链接的作者仓库目前只有生成视频示例与待发布说明，没有论文方法图；作者主页仅列书目。"
-          },
-          {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "官方摘要链接的作者仓库目前只有生成视频示例与待发布说明，没有论文方法图；作者主页仅列书目。"
-          },
-          {
-            "url": "https://github.com/WeiliangHuang-UM-connect/Customized-Anomalous-Video-Generation-for-Incremental-Learning-in-WSVAD",
-            "note": "官方摘要链接的作者仓库目前只有生成视频示例与待发布说明，没有论文方法图；作者主页仅列书目。"
-          },
-          {
-            "url": "https://sites.google.com/site/baoyuanwu2015/home",
-            "note": "官方摘要链接的作者仓库目前只有生成视频示例与待发布说明，没有论文方法图；作者主页仅列书目。"
-          },
-          {
-            "url": "https://adasiii.github.io/",
-            "note": "官方摘要链接的作者仓库目前只有生成视频示例与待发布说明，没有论文方法图；作者主页仅列书目。"
+            "url": "https://doi.org/10.1145/3767308.3835723",
+            "note": "正式出版页。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24"
       },
       "mapIcon": {
         "kind": "video",
@@ -7655,16 +7673,24 @@
       "takeaway": "弱监督视频标签需要控制模糊片段带来的训练噪声。",
       "limitation": "阅读关注：不确定性估计可能把困难但真实的异常片段一并压制。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html",
-        "code": "https://github.com/WeiliangHuang-UM-connect/UPR-VAD"
+        "paper": "https://doi.org/10.1145/3767308.3835959",
+        "project": "https://github.com/WeiliangHuang-UM-connect/UPR-VAD"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp5823、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3835959",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
+        },
+        {
+          "url": "https://github.com/WeiliangHuang-UM-connect/UPR-VAD",
+          "note": "作者仓库目前只有 README，暂不标记为开源代码。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "timeline": {
         "month": 11,
@@ -7676,8 +7702,8 @@
       },
       "citation": {
         "key": "upr-vad2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "UPR-VAD: Uncertainty-guided Signal Purification and Regularization for Weakly-Supervised Video Anomaly Detection",
         "authors": [
           "Weiliang Huang",
@@ -7688,33 +7714,31 @@
           "Rongxin Zhang"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3835959",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp5823，核验完整作者顺序；正式论文集信息未发布。"
+            "url": "https://doi.org/10.1145/3767308.3835959",
+            "note": "正式出版元数据与作者顺序。"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1145/3767308.3835959",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3835959",
+        "pages": "3493-3501"
       },
       "figurePending": {
-        "note": "作者仓库目前仅有待发布说明 README，完整文件树没有论文或图像。",
+        "note": "正式出版书目已核实；可核验的公开原始方法图待补。",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/technical-programme.html",
-            "note": "作者仓库目前仅有待发布说明 README，完整文件树没有论文或图像。"
-          },
-          {
-            "url": "https://github.com/WeiliangHuang-UM-connect/UPR-VAD",
-            "note": "作者仓库目前仅有待发布说明 README，完整文件树没有论文或图像。"
-          },
-          {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "作者仓库目前仅有待发布说明 README，完整文件树没有论文或图像。"
+            "url": "https://doi.org/10.1145/3767308.3835959",
+            "note": "正式出版页。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24"
       },
       "mapIcon": {
         "kind": "video",
@@ -7743,15 +7767,19 @@
       "takeaway": "音视频融合应同时处理时间错位与各模态的可靠性。",
       "limitation": "阅读关注：验证静音、背景噪声及缺失模态下的鲁棒性。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html"
+        "paper": "https://doi.org/10.1145/3767308.3836181"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp7135、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3836181",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [
         "xd-violence"
       ],
@@ -7768,8 +7796,8 @@
       },
       "citation": {
         "key": "deal-vad2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "DEAL: Deep Evidential Audio-Visual Learning for Weakly Supervised Video Anomaly Detection",
         "authors": [
           "Hao Zhou",
@@ -7779,29 +7807,31 @@
           "Ge Lin"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3836181",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp7135，核验完整作者顺序；正式论文集信息未发布。"
-          }
-        ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
-      },
-      "figurePending": {
-        "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。",
-        "sources": [
-          {
-            "url": "https://2026.acmmm.org/site/technical-programme.html",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://doi.org/10.1145/3767308.3836181",
+            "note": "正式出版元数据与作者顺序。"
           },
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://api.crossref.org/works/10.1145/3767308.3836181",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3836181",
+        "pages": "15861-15870"
+      },
+      "figurePending": {
+        "note": "正式出版书目已核实；可核验的公开原始方法图待补。",
+        "sources": [
+          {
+            "url": "https://doi.org/10.1145/3767308.3836181",
+            "note": "正式出版页。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
       },
       "mapIcon": {
         "kind": "video",
@@ -7828,16 +7858,28 @@
       "takeaway": "异常推理的工具调用顺序可通过中间步骤反馈优化。",
       "limitation": "阅读关注：分析工具调用成本及过程奖励与真实检测收益的一致性。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html",
+        "paper": "https://doi.org/10.1145/3767308.3836202",
         "code": "https://github.com/MICLAB-BUPT/VTO"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp7248、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3836202",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2608.08219",
+          "note": "作者预印本：工具与过程强化学习；作者名以出版元数据为准。"
+        },
+        {
+          "url": "https://github.com/MICLAB-BUPT/VTO",
+          "note": "已核查仓库含实现文件。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "tags": [
         "工具调用",
@@ -7853,8 +7895,8 @@
       },
       "citation": {
         "key": "vto2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "VTO: Visual Tool Orchestration for Video Anomaly Detection",
         "authors": [
           "Rui Wang",
@@ -7863,15 +7905,21 @@
           "Mengshi Qi"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3836202",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp7248，核验完整作者顺序；正式论文集信息未发布。"
+            "url": "https://doi.org/10.1145/3767308.3836202",
+            "note": "正式出版元数据与作者顺序。"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1145/3767308.3836202",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3836202",
+        "pages": "10469-10478"
       },
       "figure": {
         "src": "assets/papers/vto.png",
@@ -7907,15 +7955,19 @@
       "takeaway": "显式模块化提示有助于检查场景判据与事件证据的对应关系。",
       "limitation": "阅读关注：提示规则可能过拟合训练场景或依赖模型自身反馈。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html"
+        "paper": "https://doi.org/10.1145/3767308.3836475"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp8876、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3836475",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "timeline": {
         "month": 11,
@@ -7927,37 +7979,39 @@
       },
       "citation": {
         "key": "prime-vad2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "Rule-Guided Evolution of Hierarchical Reasoning for Explainable Video Anomaly Detection",
         "authors": [
           "Kaige Li",
           "Weimin Shi"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3836475",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp8876，核验完整作者顺序；正式论文集信息未发布。"
-          }
-        ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
-      },
-      "figurePending": {
-        "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。",
-        "sources": [
-          {
-            "url": "https://2026.acmmm.org/site/technical-programme.html",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://doi.org/10.1145/3767308.3836475",
+            "note": "正式出版元数据与作者顺序。"
           },
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://api.crossref.org/works/10.1145/3767308.3836475",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3836475",
+        "pages": "4846-4855"
+      },
+      "figurePending": {
+        "note": "正式出版书目已核实；可核验的公开原始方法图待补。",
+        "sources": [
+          {
+            "url": "https://doi.org/10.1145/3767308.3836475",
+            "note": "正式出版页。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
       }
     },
     {
@@ -7978,16 +8032,24 @@
       "takeaway": "先用廉价的运动证据触发，再对远景目标局部放大推理。",
       "limitation": "阅读关注：检查跟踪误差和触发阈值对漏检与延迟的影响。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html",
+        "paper": "https://doi.org/10.1145/3767308.3836554",
         "code": "https://github.com/maoxiaowei97/VIBES"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp9489、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3836554",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
+        },
+        {
+          "url": "https://github.com/maoxiaowei97/VIBES",
+          "note": "已核查仓库含实现文件。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "tags": [
         "交通监控",
@@ -8003,8 +8065,8 @@
       },
       "citation": {
         "key": "vibes2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "Zoom In, Reason Out: Efficient Far-field Anomaly Detection in Expressway Surveillance Videos via Focused VLM Reasoning Guided by Bayesian Inference",
         "authors": [
           "Xiaowei Mao",
@@ -8019,15 +8081,21 @@
           "Huaiyu Wan"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3836554",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp9489，核验完整作者顺序；正式论文集信息未发布。"
+            "url": "https://doi.org/10.1145/3767308.3836554",
+            "note": "正式出版元数据与作者顺序。"
+          },
+          {
+            "url": "https://api.crossref.org/works/10.1145/3767308.3836554",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3836554",
+        "pages": "7661-7669"
       },
       "figure": {
         "src": "assets/papers/vibes.png",
@@ -8062,15 +8130,23 @@
       "takeaway": "异常检索需要把动作目标和时间上下文同时纳入匹配。",
       "limitation": "阅读关注：查询措辞变化及与普通视频文本检索的差异需要验证。",
       "links": {
-        "paper": "https://2026.acmmm.org/site/technical-programme.html"
+        "paper": "https://doi.org/10.1145/3767308.3835094"
       },
       "sources": [
         {
           "url": "https://2026.acmmm.org/site/program-data.json",
           "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp1105、Main Track，摘要核验方法。"
+        },
+        {
+          "url": "https://doi.org/10.1145/3767308.3835094",
+          "note": "ACM MM 2026 正式论文集：DOI、页码与作者。"
+        },
+        {
+          "url": "https://developer.cloud.tencent.com/article/2708494?policyId=1003",
+          "note": "西电实验室论文介绍转载，原论文方法图。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "tags": [
         "异常检索"
@@ -8085,8 +8161,8 @@
       },
       "citation": {
         "key": "avar2026",
-        "type": "misc",
-        "version": "accepted",
+        "type": "inproceedings",
+        "version": "published",
         "title": "Advancing Video Anomaly Retrieval via Action-Focused Temporal Reasoning and Query-Adaptive Routing",
         "authors": [
           "Xinyi Wang",
@@ -8096,29 +8172,30 @@
           "Puhua Chen"
         ],
         "year": 2026,
-        "url": "https://2026.acmmm.org/site/program-data.json",
+        "url": "https://doi.org/10.1145/3767308.3835094",
         "sources": [
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "ACM MM 2026 官方录用名单/论文页面核验题名和录用身份。 官方日程论文编号 mfp1105，核验完整作者顺序；正式论文集信息未发布。"
-          }
-        ],
-        "verifiedAt": "2026-10-01",
-        "publication": "ACM Multimedia 2026"
-      },
-      "figurePending": {
-        "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。",
-        "sources": [
-          {
-            "url": "https://2026.acmmm.org/site/technical-programme.html",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://doi.org/10.1145/3767308.3835094",
+            "note": "正式出版元数据与作者顺序。"
           },
           {
-            "url": "https://2026.acmmm.org/site/program-data.json",
-            "note": "已检查 ACM MM 2026 官方节目数据，当前只有题名、作者与摘要，没有论文或原图链接；精确题名检索未找到可核验的作者公开图。"
+            "url": "https://api.crossref.org/works/10.1145/3767308.3835094",
+            "note": "Crossref 出版元数据核验。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3835094",
+        "pages": "10720-10729"
+      },
+      "figure": {
+        "src": "assets/papers/avar.png",
+        "alt": "AVAR 原论文框架：动作语义定位、双路异常推理与自适应查询路由。",
+        "caption": "AVAR 原论文框架：动作语义定位、双路异常推理与自适应查询路由。",
+        "sourceUrl": "https://developer.qcloudimg.com/http-save/yehe-1638669/bbf7f464c14901b05b828e2eca946c3c.png",
+        "sourcePageUrl": "https://developer.cloud.tencent.com/article/2708494?policyId=1003",
+        "credit": "Xinyi Wang et al. / AVAR；实验室介绍转载",
+        "verifiedAt": "2026-12-24"
       }
     },
     {
@@ -8137,7 +8214,8 @@
       "takeaway": "随输入变化的权重适配有助于处理跨域视频异常。",
       "limitation": "阅读关注：额外参数生成的开销及跨域收益需与固定适配对照。",
       "links": {
-        "paper": "https://arxiv.org/abs/2605.15325"
+        "paper": "https://arxiv.org/abs/2605.15325",
+        "code": "https://github.com/THE-MALT-LAB/COPRA"
       },
       "sources": [
         {
@@ -8151,9 +8229,21 @@
         {
           "url": "https://arxiv.org/abs/2605.15325",
           "note": "2026-10-04 作者摘要核验：冻结 VLM 的片段条件化参数适配，主任务为视频异常检测，并报告迁移至视频问答和密集字幕。"
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/poster/151176",
+          "note": "NeurIPS 2026 官方论文页；作者与录用身份。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.15325",
+          "note": "作者论文或公开论文摘要。"
+        },
+        {
+          "url": "https://github.com/THE-MALT-LAB/COPRA",
+          "note": "作者公开代码与模型权重。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "timeline": {
         "month": 12,
@@ -8166,7 +8256,7 @@
       "citation": {
         "key": "copra2026",
         "type": "misc",
-        "version": "preprint",
+        "version": "accepted",
         "title": "COPRA: Conditional Parameter Adaptation with Reinforcement Learning for Video Anomaly Detection",
         "authors": [
           "Darryl Cherian Jacob",
@@ -8175,23 +8265,15 @@
           "Pan He"
         ],
         "year": 2026,
-        "url": "https://arxiv.org/abs/2605.15325",
+        "url": "https://neurips.cc/virtual/2026/poster/151176",
         "sources": [
           {
-            "url": "https://neurips.cc/Downloads/2026",
-            "note": "NeurIPS 2026 官方录用名单/论文页面核验题名和录用身份。"
-          },
-          {
             "url": "https://neurips.cc/virtual/2026/poster/151176",
-            "note": "官方论文页面核验 NeurIPS 2026 身份；作者与引用格式采用 arXiv 预印本。"
-          },
-          {
-            "url": "https://arxiv.org/abs/2605.15325",
-            "note": "引用导出采用此预印本的题名、作者顺序和年份，会议录用身份另由官方名单确认。"
+            "note": "官方会议论文页与作者身份。"
           }
         ],
-        "verifiedAt": "2026-10-01",
-        "arxivId": "2605.15325"
+        "verifiedAt": "2026-12-24",
+        "publication": "NeurIPS 2026"
       },
       "figure": {
         "src": "assets/papers/copra.jpg",
@@ -8226,7 +8308,8 @@
       "takeaway": "几何归一化可为免训练异常评分提供另一种判别空间。",
       "limitation": "阅读关注：核查合成图像校准、场景变化与超参数对免训练设定的影响。",
       "links": {
-        "paper": "https://neurips.cc/virtual/2026/poster/152043"
+        "paper": "https://arxiv.org/abs/2605.08003",
+        "code": "https://github.com/S1inetzz/SphereVAD"
       },
       "sources": [
         {
@@ -8240,9 +8323,21 @@
         {
           "url": "https://arxiv.org/abs/2605.08003",
           "note": "2026-10-04 作者摘要核验：从预训练 MLLM 中间层读取特征，在超球面执行免训练零样本检测；少量合成图像用于校准。"
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/poster/152043",
+          "note": "NeurIPS 2026 官方论文页；作者与录用身份。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2605.08003",
+          "note": "作者论文或公开论文摘要。"
+        },
+        {
+          "url": "https://github.com/S1inetzz/SphereVAD",
+          "note": "作者公开实现。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "timeline": {
         "month": 12,
@@ -8255,11 +8350,11 @@
       "citation": {
         "key": "spherevad2026",
         "type": "misc",
-        "version": "preprint",
+        "version": "accepted",
         "title": "SphereVAD: Training-Free Video Anomaly Detection via Geodesic Inference on the Unit Hypersphere",
         "authors": [
           "Chao Huang",
-          "Penfei Wei",
+          "Pengfei Wei",
           "Wei Wang",
           "Jie Wen",
           "Zhihua Wang",
@@ -8268,23 +8363,15 @@
           "Xiaochun Cao"
         ],
         "year": 2026,
-        "url": "https://arxiv.org/abs/2605.08003",
+        "url": "https://neurips.cc/virtual/2026/poster/152043",
         "sources": [
           {
-            "url": "https://neurips.cc/Downloads/2026",
-            "note": "NeurIPS 2026 官方录用名单/论文页面核验题名和录用身份。"
-          },
-          {
             "url": "https://neurips.cc/virtual/2026/poster/152043",
-            "note": "官方论文页面核验 NeurIPS 2026 身份；作者与引用格式采用 arXiv 预印本。"
-          },
-          {
-            "url": "https://arxiv.org/abs/2605.08003",
-            "note": "引用导出采用此预印本的题名、作者顺序和年份，会议录用身份另由官方名单确认。"
+            "note": "官方会议论文页与作者身份。"
           }
         ],
-        "verifiedAt": "2026-10-01",
-        "arxivId": "2605.08003"
+        "verifiedAt": "2026-12-24",
+        "publication": "NeurIPS 2026"
       },
       "figure": {
         "src": "assets/papers/spherevad.png",
@@ -8337,9 +8424,13 @@
         {
           "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning",
           "note": "作者数据卡确认 TAR 与 TAR-Bench 的任务、规模，以及 NeurIPS 2026 Evaluations and Datasets 录用。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning",
+          "note": "数据卡已公开测试参考答案及本地评估脚本。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [
         "tar-data"
       ],
@@ -8417,30 +8508,35 @@
       "venue": "NeurIPS",
       "scope": "core",
       "cluster": "evidence",
-      "classification": {
-        "basis": "title",
-        "evidence": {
-          "url": "https://neurips.cc/Downloads/2026",
-          "note": "按题名暂定归类；方法细节、训练设置与实验结果待摘要或正文核验。"
-        }
-      },
       "tasks": [
-        "异常解释"
+        "异常解释",
+        "异常推理",
+        "异常定位",
+        "视频问答"
       ],
-      "summary": "依据题名，暂将其归为通过智能体搜索获取证据的视频异常理解方法。",
+      "summary": "通过扫描、搜索、验证与作答组织视频主动观察；以事件阶段（前兆、触发、后果）构建证据链，并以反事实删减评价证据充分性、紧凑性和触发证据必要性。",
       "mechanism": "智能体搜索与证据忠实性",
-      "takeaway": "待正文核验：搜索空间、证据忠实性的定义与验证方式。",
-      "limitation": "当前方法归类仅依据官方题名；作者、摘要与完整引用元数据待补。",
+      "takeaway": "将多轮取证与证据忠实性联合训练，而非只奖励最终答案。",
+      "limitation": "阅读关注：证据删减评价与实际边界定位收益是否一致，及重复观察的代价。",
       "links": {
-        "paper": "https://neurips.cc/virtual/2026/poster/152176"
+        "paper": "https://arxiv.org/abs/2611.04554",
+        "code": "https://github.com/MingheWang/SEEK-VAU"
       },
       "sources": [
         {
           "url": "https://neurips.cc/Downloads/2026",
           "note": "NeurIPS 2026 官方名单核验完整题名与录用身份，条目链接至 poster/152176。"
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/poster/152176",
+          "note": "NeurIPS 2026 官方论文页；作者与录用身份。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.04554",
+          "note": "作者论文或公开论文摘要。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "timeline": {
         "month": 12,
@@ -8451,36 +8547,40 @@
         }
       },
       "citation": {
-        "version": "pending",
+        "key": "seek-vau2026",
+        "type": "misc",
+        "version": "accepted",
         "title": "SEEK-VAU: Towards Evidence-Faithful Video Anomaly Understanding via Agentic Search",
+        "authors": [
+          "Minghe Wang",
+          "Weijun Zeng",
+          "Dapeng Luo",
+          "Xinyue Wang",
+          "Nong Sang"
+        ],
         "year": 2026,
         "url": "https://neurips.cc/virtual/2026/poster/152176",
-        "note": "官方名单已确认录用；完整作者顺序尚待核验，补齐后提供 BibTeX。",
         "sources": [
           {
-            "url": "https://neurips.cc/Downloads/2026",
-            "note": "NeurIPS 2026 官方名单核验完整题名与录用身份，条目链接至 poster/152176。"
+            "url": "https://neurips.cc/virtual/2026/poster/152176",
+            "note": "官方会议论文页与作者身份。"
           }
         ],
-        "verifiedAt": "2026-10-01"
+        "verifiedAt": "2026-12-24",
+        "publication": "NeurIPS 2026"
       },
       "tags": [
         "SeekVAU",
         "Agentic Search"
       ],
-      "figurePending": {
-        "note": "NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。",
-        "sources": [
-          {
-            "url": "https://neurips.cc/virtual/2026/poster/152176",
-            "note": "NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。"
-          },
-          {
-            "url": "https://neurips.cc/Downloads/2026",
-            "note": "NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。"
-          }
-        ],
-        "verifiedAt": "2026-10-03"
+      "figure": {
+        "src": "assets/papers/seek-vau.png",
+        "alt": "Figure 2：SEEK-VAU 主动搜索和证据忠实性框架。",
+        "caption": "Figure 2：SEEK-VAU 主动搜索和证据忠实性框架。",
+        "sourceUrl": "https://arxiv.org/html/2611.04554v1/fig2_main.png",
+        "sourcePageUrl": "https://arxiv.org/html/2611.04554v1",
+        "credit": "Minghe Wang et al. / SEEK-VAU",
+        "verifiedAt": "2026-12-24"
       }
     },
     {
@@ -8491,20 +8591,13 @@
       "venue": "NeurIPS",
       "scope": "core",
       "cluster": "explanation",
-      "classification": {
-        "basis": "title",
-        "evidence": {
-          "url": "https://neurips.cc/Downloads/2026",
-          "note": "按题名暂定归类；方法细节、训练设置与实验结果待摘要或正文核验。"
-        }
-      },
       "tasks": [
         "异常检测"
       ],
-      "summary": "依据题名，暂将其归为通过比较教导大模型判断视频异常的方法。",
+      "summary": "以生成的正常及异常文本参照进行比较，利用 Bradley–Terry 模型估计潜在异常程度，并按预期信息量选择比较，形成异常后验概率。",
       "mechanism": "比较驱动的异常判断",
-      "takeaway": "待正文核验：比较对象、监督方式与异常判断流程。",
-      "limitation": "当前方法归类仅依据官方题名；作者、摘要与完整引用元数据待补。",
+      "takeaway": "免训练设置下，将绝对异常评分转化为相对比较与不确定性估计。",
+      "limitation": "阅读关注：参照文本的适用性与自适应比较的推理成本；全文原图待核。",
       "links": {
         "paper": "https://neurips.cc/virtual/2026/poster/153516"
       },
@@ -8512,10 +8605,25 @@
         {
           "url": "https://neurips.cc/Downloads/2026",
           "note": "NeurIPS 2026 官方名单核验完整题名与录用身份，条目链接至 poster/153516。"
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/poster/153516",
+          "note": "NeurIPS 2026 官方论文页；作者与录用身份。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=Km1kogguK0",
+          "note": "作者论文或公开论文摘要。"
+        },
+        {
+          "url": "https://lacuna.tiptreesystems.com/work/ca-judge-teach-large-models-to-judge-anomalies",
+          "note": "公开论文摘要及方法信息；尚未取得官方公开正文。"
         }
       ],
-      "verifiedAt": "2026-10-01",
-      "datasetIds": [],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [
+        "ucf-crime",
+        "xd-violence"
+      ],
       "timeline": {
         "month": 12,
         "basis": "conference",
@@ -8525,32 +8633,37 @@
         }
       },
       "citation": {
-        "version": "pending",
+        "key": "ca-judge2026",
+        "type": "misc",
+        "version": "accepted",
         "title": "CA-Judge: Teach Large Models to Judge Anomalies via Comparison for Video Anomaly Detection",
+        "authors": [
+          "He Huang",
+          "Zixuan Hu",
+          "Dongxiao Li",
+          "Zhaoyi Li",
+          "Lingyu Duan"
+        ],
         "year": 2026,
         "url": "https://neurips.cc/virtual/2026/poster/153516",
-        "note": "官方名单已确认录用；完整作者顺序尚待核验，补齐后提供 BibTeX。",
-        "sources": [
-          {
-            "url": "https://neurips.cc/Downloads/2026",
-            "note": "NeurIPS 2026 官方名单核验完整题名与录用身份，条目链接至 poster/153516。"
-          }
-        ],
-        "verifiedAt": "2026-10-01"
-      },
-      "figurePending": {
-        "note": "NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。",
         "sources": [
           {
             "url": "https://neurips.cc/virtual/2026/poster/153516",
-            "note": "NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。"
-          },
-          {
-            "url": "https://neurips.cc/Downloads/2026",
-            "note": "NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。"
+            "note": "官方会议论文页与作者身份。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24",
+        "publication": "NeurIPS 2026"
+      },
+      "figurePending": {
+        "note": "官方录用身份与作者已核验；原始全文图待作者公开。",
+        "sources": [
+          {
+            "url": "https://neurips.cc/virtual/2026/poster/153516",
+            "note": "官方论文页。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
       },
       "mapIcon": {
         "kind": "video",
@@ -8563,25 +8676,18 @@
     {
       "id": "road",
       "shortTitle": "ROAD",
-      "title": "ROAD: Rule-Grounded Context-Aware Open-World Driver Anomaly Detection",
+      "title": "ROAD: Rule-Grounded Context-Aware Open-Vocabulary Driver Anomaly Detection",
       "year": 2026,
       "venue": "NeurIPS",
       "scope": "core",
       "cluster": "explanation",
-      "classification": {
-        "basis": "title",
-        "evidence": {
-          "url": "https://neurips.cc/Downloads/2026",
-          "note": "按题名暂定归类；方法细节、训练设置与实验结果待摘要或正文核验。"
-        }
-      },
       "tasks": [
         "异常检测"
       ],
-      "summary": "依据题名，暂将其归为规则约束、上下文感知的开放世界驾驶员异常检测。",
+      "summary": "将车内驾驶行为与车外道路情境对齐，通过安全规则编码和开放词汇行为表示进行结构化异常推理。",
       "mechanism": "规则约束与上下文判断",
-      "takeaway": "待正文核验：输入模态、规则来源与开放世界评测设置。",
-      "limitation": "当前方法归类仅依据官方题名；作者、摘要与完整引用元数据待补。",
+      "takeaway": "同一驾驶行为的异常性取决于道路情境与规则，而非动作外观本身。",
+      "limitation": "阅读关注：规则覆盖、车内外视角对齐及开放词汇泛化；全文原图待核。",
       "links": {
         "paper": "https://neurips.cc/virtual/2026/poster/154937"
       },
@@ -8589,9 +8695,21 @@
         {
           "url": "https://neurips.cc/Downloads/2026",
           "note": "NeurIPS 2026 官方名单核验完整题名与录用身份，条目链接至 poster/154937。"
+        },
+        {
+          "url": "https://neurips.cc/virtual/2026/poster/154937",
+          "note": "NeurIPS 2026 官方论文页；作者与录用身份。"
+        },
+        {
+          "url": "https://openreview.net/forum?id=9p9YEuoqnX",
+          "note": "作者论文或公开论文摘要。"
+        },
+        {
+          "url": "https://lacuna.tiptreesystems.com/work/road-rule-grounded-context-aware-open-vocabulary-driver",
+          "note": "公开论文摘要及方法信息；尚未取得官方公开正文。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-24",
       "datasetIds": [],
       "timeline": {
         "month": 12,
@@ -8602,32 +8720,40 @@
         }
       },
       "citation": {
-        "version": "pending",
-        "title": "ROAD: Rule-Grounded Context-Aware Open-World Driver Anomaly Detection",
+        "key": "road2026",
+        "type": "misc",
+        "version": "accepted",
+        "title": "ROAD: Rule-Grounded Context-Aware Open-Vocabulary Driver Anomaly Detection",
+        "authors": [
+          "Shuaibo Li",
+          "Yingjin Li",
+          "Wei Ma",
+          "Fuxiang Zhai",
+          "Sixiang Chen",
+          "Zhijie Qiu",
+          "Zhaolu Kang",
+          "Lei Zhu"
+        ],
         "year": 2026,
         "url": "https://neurips.cc/virtual/2026/poster/154937",
-        "note": "官方名单已确认录用；完整作者顺序尚待核验，补齐后提供 BibTeX。",
-        "sources": [
-          {
-            "url": "https://neurips.cc/Downloads/2026",
-            "note": "NeurIPS 2026 官方名单核验完整题名与录用身份，条目链接至 poster/154937。"
-          }
-        ],
-        "verifiedAt": "2026-10-01"
-      },
-      "figurePending": {
-        "note": "NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。",
         "sources": [
           {
             "url": "https://neurips.cc/virtual/2026/poster/154937",
-            "note": "NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。"
-          },
-          {
-            "url": "https://neurips.cc/Downloads/2026",
-            "note": "NeurIPS 2026 单篇页面返回 HTTP 403，正文提示虚拟会场尚未开放；精确题名检索未找到可核验的作者预印本或项目原图。"
+            "note": "官方会议论文页与作者身份。"
           }
         ],
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24",
+        "publication": "NeurIPS 2026"
+      },
+      "figurePending": {
+        "note": "官方录用身份与作者已核验；原始全文图待作者公开。",
+        "sources": [
+          {
+            "url": "https://neurips.cc/virtual/2026/poster/154937",
+            "note": "官方论文页。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
       },
       "mapIcon": {
         "kind": "road",
@@ -15003,6 +15129,248 @@
           "note": "主要研究任务为视频异常检测或异常定位；按任务而非题名中的模型术语归类。"
         }
       }
+    },
+    {
+      "id": "cmhkf",
+      "shortTitle": "CMHKF",
+      "title": "CMHKF: Cross-Modality Heterogeneous Knowledge Fusion for Weakly Supervised Video Anomaly Detection",
+      "year": 2025,
+      "venue": "ACL",
+      "scope": "core",
+      "cluster": "alignment",
+      "tasks": [
+        "异常检测",
+        "异常定位"
+      ],
+      "summary": "采用视觉文本知识匹配、音频显著性对齐及多模态知识融合，在视频级弱标签下进行粗细粒度异常检测。",
+      "mechanism": "视觉、音频和文本知识融合",
+      "takeaway": "音频可补充视觉难以观察的事件线索。",
+      "limitation": "阅读关注：音频干扰下的融合稳健性与异常定位。",
+      "links": {
+        "paper": "https://aclanthology.org/2025.acl-long.1524/"
+      },
+      "sources": [
+        {
+          "url": "https://aclanthology.org/2025.acl-long.1524/",
+          "note": "ACL Anthology 主会正式论文与引用。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [
+        "xd-violence"
+      ],
+      "timeline": {
+        "month": 7,
+        "basis": "conference",
+        "source": {
+          "url": "https://aclanthology.org/2025.acl-long.1524/",
+          "note": "ACL Anthology 主会正式论文与引用。"
+        }
+      },
+      "mapExclusion": {
+        "note": "顶会直接相关补充阅读，保留现有固定画幅及七条路线。"
+      },
+      "citation": {
+        "key": "cmhkf2025",
+        "type": "inproceedings",
+        "version": "published",
+        "title": "CMHKF: Cross-Modality Heterogeneous Knowledge Fusion for Weakly Supervised Video Anomaly Detection",
+        "authors": [
+          "Guohua Wang",
+          "Shengping Song",
+          "Wuchun He",
+          "Yongsen Zheng"
+        ],
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.acl-long.1524/",
+        "sources": [
+          {
+            "url": "https://aclanthology.org/2025.acl-long.1524/",
+            "note": "正式出版元数据与作者顺序。"
+          }
+        ],
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+        "doi": "10.18653/v1/2025.acl-long.1524",
+        "pages": "31594-31607"
+      },
+      "figure": {
+        "src": "assets/papers/cmhkf.png",
+        "alt": "Figure 1：CMHKF 音视频和语言知识融合框架。",
+        "caption": "Figure 1：CMHKF 音视频和语言知识融合框架。",
+        "sourceUrl": "https://aclanthology.org/2025.acl-long.1524.pdf#page=3",
+        "sourcePageUrl": "https://aclanthology.org/2025.acl-long.1524/",
+        "credit": "Guohua Wang et al. / CMHKF",
+        "verifiedAt": "2026-12-24"
+      }
+    },
+    {
+      "id": "a3bench",
+      "shortTitle": "A³Bench",
+      "title": "A³Bench: Compositional Reasoning over Aggressive Interactions in Videos",
+      "year": 2026,
+      "venue": "NeurIPS Evaluations and Datasets",
+      "scope": "core",
+      "cluster": "evaluation",
+      "tasks": [
+        "异常推理",
+        "视频问答",
+        "基准评测"
+      ],
+      "summary": "针对视频中的攻击性互动，评估模型对参与者角色、行为及其组合关系的理解。",
+      "mechanism": "攻击性互动组合推理基准",
+      "takeaway": "区分行为识别与人物角色、关系的组合推理能力。",
+      "limitation": "阅读关注：与通用开放异常及时间边界定位的任务差异。",
+      "links": {
+        "paper": "https://arxiv.org/abs/2611.24762",
+        "code": "https://github.com/austincbaker/A3Bench",
+        "project": "https://a3bench.github.io/a3bench/"
+      },
+      "sources": [
+        {
+          "url": "https://neurips.cc/virtual/2026/poster/139138",
+          "note": "NeurIPS 2026 Evaluations and Datasets 官方论文页。"
+        },
+        {
+          "url": "https://arxiv.org/abs/2611.24762",
+          "note": "作者全文及任务定义。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "timeline": {
+        "month": 12,
+        "basis": "conference",
+        "source": {
+          "url": "https://neurips.cc/virtual/2026/poster/139138",
+          "note": "NeurIPS 2026 Evaluations and Datasets 官方论文页。"
+        }
+      },
+      "mapExclusion": {
+        "note": "顶会直接相关补充阅读，保留现有固定画幅及七条路线。"
+      },
+      "citation": {
+        "key": "a3bench2026",
+        "type": "misc",
+        "version": "accepted",
+        "title": "A³Bench: Compositional Reasoning over Aggressive Interactions in Videos",
+        "authors": [
+          "Austin C Baker",
+          "Raiyaan Abdullah",
+          "Daniel Zeev Yoffe",
+          "Shruti Vyas",
+          "Yogesh S Rawat"
+        ],
+        "year": 2026,
+        "url": "https://neurips.cc/virtual/2026/poster/139138",
+        "sources": [
+          {
+            "url": "https://neurips.cc/virtual/2026/poster/139138",
+            "note": "官方会议论文页与作者身份。"
+          }
+        ],
+        "verifiedAt": "2026-12-24",
+        "publication": "NeurIPS 2026 Evaluations and Datasets"
+      },
+      "contribution": {
+        "kind": "resource",
+        "evidence": {
+          "url": "https://neurips.cc/virtual/2026/poster/139138",
+          "note": "主要贡献为组合推理评测基准。"
+        }
+      },
+      "figure": {
+        "src": "assets/papers/a3bench.png",
+        "alt": "Figure 1：攻击性互动视频的组合推理任务。",
+        "caption": "Figure 1：攻击性互动视频的组合推理任务。",
+        "sourceUrl": "https://arxiv.org/html/2611.24762v2/teaser.png",
+        "sourcePageUrl": "https://arxiv.org/html/2611.24762v2",
+        "credit": "Austin C Baker et al. / A³Bench",
+        "verifiedAt": "2026-12-24"
+      }
+    },
+    {
+      "id": "embodied-scene-world-model",
+      "shortTitle": "World Models for Embodied SAD",
+      "title": "World Models for Embodied Scene Anomaly Detection in Robotic Cleaning",
+      "year": 2026,
+      "venue": "ACM MM",
+      "scope": "core",
+      "cluster": "understanding",
+      "tasks": [
+        "异常检测",
+        "异常解释"
+      ],
+      "summary": "面向清洁机器人的场景异常，利用世界模型对正常物体状态与外观进行建模，以预测差异识别异常，并结合多模态模型和恢复策略。",
+      "mechanism": "世界模型预测与场景异常",
+      "takeaway": "异常定义从现成监控视频转向机器人执行任务时不符合预期的物体状态。",
+      "limitation": "阅读关注：机器人主动观测与异常识别的交互，以及人工构造场景向现实场景迁移。",
+      "links": {
+        "paper": "https://doi.org/10.1145/3767308.3835000"
+      },
+      "sources": [
+        {
+          "url": "https://doi.org/10.1145/3767308.3835000",
+          "note": "ACM MM 2026 正式论文集。"
+        },
+        {
+          "url": "https://2026.acmmm.org/site/program-data.json",
+          "note": "主会官方日程摘要。"
+        }
+      ],
+      "verifiedAt": "2026-12-24",
+      "datasetIds": [],
+      "timeline": {
+        "month": 11,
+        "basis": "conference",
+        "source": {
+          "url": "https://doi.org/10.1145/3767308.3835000",
+          "note": "ACM MM 2026 正式论文集。"
+        }
+      },
+      "mapExclusion": {
+        "note": "顶会直接相关补充阅读，保留现有固定画幅及七条路线。"
+      },
+      "citation": {
+        "key": "embodied-scene-world-model2026",
+        "type": "inproceedings",
+        "version": "published",
+        "title": "World Models for Embodied Scene Anomaly Detection in Robotic Cleaning",
+        "authors": [
+          "Yifan Wang",
+          "Yonghuan Li",
+          "Suiwu Zheng",
+          "Qianfan Zhao",
+          "Youze Zhao",
+          "Ruiqi Liu",
+          "Boyi Sun",
+          "Renrui Zhang",
+          "Kai Liu",
+          "Xu Yang"
+        ],
+        "year": 2026,
+        "url": "https://doi.org/10.1145/3767308.3835000",
+        "sources": [
+          {
+            "url": "https://doi.org/10.1145/3767308.3835000",
+            "note": "正式出版元数据与作者顺序。"
+          }
+        ],
+        "verifiedAt": "2026-12-24",
+        "publication": "Proceedings of the 34th ACM International Conference on Multimedia",
+        "doi": "10.1145/3767308.3835000",
+        "pages": "10857-10865"
+      },
+      "figurePending": {
+        "note": "已核验出版书目与官方摘要，公开原论文图待补。",
+        "sources": [
+          {
+            "url": "https://doi.org/10.1145/3767308.3835000",
+            "note": "正式出版页。"
+          }
+        ],
+        "verifiedAt": "2026-12-24"
+      }
     }
   ],
   "datasets": [
@@ -16082,7 +16450,7 @@
         "时序与因果推理",
         "训练答案与推理过程"
       ],
-      "protocol": "训练部分为 3,670 段视频的 44,040 条伪标注；官方测试为 80 段视频的 960 条人工标注。测试问题公开、答案隐藏，需通过官方评测服务评估；视频从原始来源单独获取。",
+      "protocol": "训练部分为 3,670 段视频的 44,040 条伪标注；官方测试为 80 段视频的 960 条人工标注。2026-12 数据卡已公开测试参考答案及本地评估脚本；视频从原始来源单独获取。",
       "links": {
         "website": "https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning",
         "paper": "https://arxiv.org/abs/2608.10317"
@@ -16094,7 +16462,7 @@
         },
         {
           "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning",
-          "note": "NVIDIA 官方数据卡和文件页：训练标注、测试问题及下载脚本公开，测试答案被隐藏。"
+          "note": "官方数据卡与文件：训练标注、测试参考答案及 test/evaluate.py 可用。"
         },
         {
           "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning#source-videos",
@@ -16116,14 +16484,14 @@
       },
       "availability": {
         "status": "partial",
-        "note": "训练标注与官方测试问题已公开；测试答案隐藏。仓库不重新分发原视频，提供从原始来源获取视频的脚本。",
+        "note": "训练标注、测试参考答案及本地评估脚本已公开；原视频需另行获取。",
         "evidence": {
           "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning",
-          "note": "训练标注与官方测试问题已公开；测试答案隐藏。仓库不重新分发原视频，提供从原始来源获取视频的脚本。"
+          "note": "数据卡与文件列表。"
         },
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-24"
       },
-      "usageNote": "测试答案隐藏，需使用官方评测服务；原视频按来源另行获取。",
+      "usageNote": "测试参考答案及本地评估脚本已公开，原视频按来源另行获取。",
       "thumbnail": {
         "src": "assets/papers/tar-bench.png",
         "alt": "Figure 1: TAR 与 TAR-Bench 交通异常多任务标注示意（作者预印本）",

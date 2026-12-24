@@ -15,9 +15,11 @@
 
 ## 最新更新
 
+**顶会补录（2026-12-24）** — 完整目录 145 篇、地图 97 站、数据资源 39 项；补齐十篇 ACM MM 正式书目与六篇 NeurIPS 内容，新增三篇论文。[检索范围和阅读重点](research/top-venues-supplement-2026-12-24.md) · [RSS / CoRL 具身异常相关阅读](research/robotic-anomaly-reading.md)。
+
 **2026-12-24** — 补录 AAAI 2027（7 篇）和 ICLR 2027（9 篇）研究：新增 15 篇，AnomalyCraft-700K 更新为 AAAI 2027（不重复计数）。完整目录 **142 篇**、地图 **97 站**、7 个方向和 39 项数据资源；保留此前 87 个站点，新增 10 个代表性站点，固定 **7400×2576** 画幅。详见[本轮检索范围与录用核验](research/aaai-iclr-2027-2026-12-24.md)及[更新记录](CHANGELOG.md)。
 
-其中 107 篇配有论文原图，详见[图片来源与待补记录](assets/papers/README.md)。
+其中 113 篇配有论文原图，详见[图片来源与待补记录](assets/papers/README.md)。
 
 ## 预印本
 

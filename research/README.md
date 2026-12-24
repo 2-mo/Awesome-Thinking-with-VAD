@@ -14,6 +14,9 @@
 
 ## 维护记录
 
+- [2026-12-24：ACM MM、NeurIPS、ACL 顶会补录与出版核验](top-venues-supplement-2026-12-24.md)
+- [具身异常与机器人失败检测：RSS / CoRL 相关阅读](robotic-anomaly-reading.md)
+
 - [2026-12-24：AAAI / ICLR 2027 录用检索与补录](aaai-iclr-2027-2026-12-24.md)
 
 - [2026-10-04：视觉异常理解主图精选与固定宽度排版](video-understanding-focus-2026-10-04.md)
