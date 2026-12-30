@@ -1,7 +1,7 @@
-import type { Box, PublicationLayout } from "./publication-layout";
+import type { Box, PublicationLayout } from "./publication-layout.ts";
 import { labelWidth, stationBounds } from "./publication-layout.ts";
 import { createMapRouteLabels, ROUTE_LABEL_SIZE } from "./map-route-labels.ts";
-import type { RouteLabel } from "./map-route-labels";
+import type { RouteLabel } from "./map-route-labels.ts";
 import { contributionLabels } from "../publication.ts";
 import { MAP_FONT_SIZE } from "./map-typography.ts";
 

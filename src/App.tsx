@@ -1,198 +1,159 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import rawCatalog from "../data/catalog.json";
-import type { Catalog, Paper } from "./types";
+import { lazy, Suspense, ViewTransition, useEffect, useMemo, useState } from "react";
+import { atlas, mapPapers, paperById, REPO, searchIndex, stationById } from "./atlas";
+import type { PaperIndex } from "./atlas";
+import { home, routeSearch } from "./location";
+import type { View } from "./location";
+import { searchPapers } from "./search";
+import { useReader, useSaved } from "./useReader";
+import type { Reader, Saved } from "./useReader";
+import { Icon } from "./components/Icons";
+import type { IconName } from "./components/Icons";
+import { Popover } from "./components/controls";
+import { FilterButton, FilterTags } from "./components/Filters";
+import GuideStrip, { MatchStrip } from "./components/GuideStrip";
+import { useEvolution } from "./components/Evolution";
 import ResearchMap from "./components/ResearchMap";
-import PaperFigure from "./components/PaperFigure";
-import PaperNavigation from "./components/PaperNavigation";
-import { MAP_CANVAS_WIDTH } from "./components/map-typography";
-import { createPublicationLayout } from "./components/publication-layout";
-import { clusterName, contributionLabels, isMapPaper, paperContribution, paperMethods, publicationVenue } from "./publication";
+import Library from "./components/Library";
+import LoadBoundary from "./components/LoadBoundary";
 
-const catalog = rawCatalog as Catalog;
-const mapPapers = catalog.papers.filter(isMapPaper);
-const paperById = new Map(mapPapers.map(paper => [paper.id, paper]));
-const mapLayout = createPublicationLayout(mapPapers, catalog.clusters, { width: MAP_CANVAS_WIDTH });
-const REPO = "https://github.com/2-mo/Awesome-Thinking-with-VAD";
-const initial = new URLSearchParams(window.location.search);
-const venues = [...new Set(mapPapers.map(p => publicationVenue(p.venue)))].sort();
-const years = [...new Set(mapPapers.map(p => String(p.year)))].sort().reverse();
-const tasks = [...new Set(mapPapers.flatMap(p => p.tasks))];
-const initialValue = (key: string, values: string[]) => {
-  const value = initial.get(key) || "";
-  return values.includes(value) ? value : "";
+const MapExport = lazy(() => import("./components/MapExport"));
+const Datasets = lazy(() => import("./components/Datasets"));
+const PaperReader = lazy(() => import("./components/PaperReader"));
+
+const shortName: Record<string, string> = {
+  alignment: "表征对齐", synthesis: "异常构造", understanding: "时序记忆", evidence: "主动观察",
+  evaluation: "任务评测", reasoning: "结构推理", explanation: "异常判据",
 };
-const comparisonLabels = {
-  outputs: "输出／评测对象", training: "训练与适配", inference: "运行设置",
-  futureFrames: "未来帧访问", evaluation: "验证方式",
-};
-const datasetKindLabels = { original: "原始数据", annotation: "派生标注", resplit: "重新划分", mixed: "混合来源" };
-const datasetAvailabilityLabels = { available: "已开放", partial: "部分开放", pending: "待发布", unverified: "待核验" };
 
-export default function App() {
-  const [query, setQuery] = useState(initial.get("q") || "");
-  const [cluster, setCluster] = useState(initialValue("cluster", catalog.clusters.map(c => c.id)));
-  const [venue, setVenue] = useState(() => {
-    const value = publicationVenue(initial.get("venue") || "");
-    return venues.includes(value) ? value : "";
-  });
-  const [year, setYear] = useState(initialValue("year", years));
-  const [task, setTask] = useState(initialValue("task", tasks));
-  const [selectedId, setSelectedId] = useState(initialValue("paper", mapPapers.map(p => p.id)));
-  const [readingLineId, setReadingLineId] = useState(cluster);
-  const dialog = useRef<HTMLDialogElement>(null);
-  const paperTitle = useRef<HTMLHeadingElement>(null);
-  const navigating = useRef(false);
-  const selected = mapPapers.find(p => p.id === selectedId);
-  const visiblePapers = useMemo(() => mapPapers.filter(p => {
-    const text = `${p.shortTitle} ${p.title} ${p.summary} ${p.mechanism} ${p.venue} ${p.tasks.join(" ")} ${(p.tags || []).join(" ")}`.toLowerCase();
-    return (!cluster || paperMethods(p).includes(cluster))
-      && (!venue || publicationVenue(p.venue) === venue)
-      && (!year || String(p.year) === year)
-      && (!task || p.tasks.includes(task))
-      && query.toLowerCase().trim().split(/\s+/).every(word => text.includes(word));
-  }), [query, cluster, venue, year, task]);
-
-  useEffect(() => {
-    const params = new URLSearchParams();
-    for (const [key, value] of Object.entries({ q: query, cluster, venue, year, task, paper: selectedId })) {
-      if (value) params.set(key, value);
-    }
-    window.history.replaceState(null, "", `${window.location.pathname}${params.size ? `?${params}` : ""}`);
-  }, [query, cluster, venue, year, task, selectedId]);
-
-  useEffect(() => {
-    if (selected && !dialog.current?.open) dialog.current?.showModal();
-    else if (!selected && dialog.current?.open) dialog.current.close();
-    if (selected && navigating.current) {
-      paperTitle.current?.focus({ preventScroll: true });
-      if (dialog.current) dialog.current.scrollTop = 0;
-      navigating.current = false;
-    }
-  }, [selected]);
-
-  const openPaper = (id: string) => {
-    setReadingLineId(cluster || paperById.get(id)!.cluster);
-    setSelectedId(id);
-  };
-  const navigatePaper = (id: string, lineId: string) => {
-    navigating.current = true;
-    setReadingLineId(lineId);
-    setSelectedId(id);
-  };
-
-  const resetFilters = () => {
-    setQuery(""); setCluster(""); setVenue(""); setYear(""); setTask("");
-  };
-
-  return (
-    <div className="map-page">
-      <a className="skip-link" href="#main">跳到线路图</a>
-      <header className="map-header">
-        <div>
-          <span className="eyebrow">THINKING WITH VAD</span>
-          <h1>异常理解 · 研究线路图</h1>
-        </div>
-        <nav aria-label="阅读资源">
-          <a href={`${REPO}#conference-papers`}>会议与期刊论文 ↗</a>
-          <a href={`${REPO}/blob/main/literature/references.bib`}>BibTeX ↗</a>
-        </nav>
-      </header>
-
-      <form className="map-filters" aria-label="筛选论文" onSubmit={event => event.preventDefault()}>
-        <label className="search-field"><span>搜索</span>
-          <input type="search" placeholder="论文、方法或关键词" value={query} onChange={event => setQuery(event.target.value)} />
-        </label>
-        <label><span>Direction</span><select value={cluster} onChange={event => setCluster(event.target.value)}>
-          <option value="">All directions</option>
-          {catalog.clusters.map(c => <option key={c.id} value={c.id}>{clusterName(c)}{c.branchOf ? " · Branch" : ""}</option>)}
-        </select></label>
-        <label><span>发表</span><select value={venue} onChange={event => setVenue(event.target.value)}>
-          <option value="">全部会议与期刊</option>
-          {venues.map(v => <option key={v}>{v}</option>)}
-        </select></label>
-        <label><span>年份</span><select value={year} onChange={event => setYear(event.target.value)}>
-          <option value="">全部年份</option>
-          {years.map(y => <option key={y}>{y}</option>)}
-        </select></label>
-        <label><span>任务</span><select value={task} onChange={event => setTask(event.target.value)}>
-          <option value="">全部任务</option>
-          {tasks.map(t => <option key={t}>{t}</option>)}
-        </select></label>
-        <button type="button" onClick={resetFilters} disabled={!(query || cluster || venue || year || task)}>清除筛选</button>
-      </form>
-
-      <main id="main" tabIndex={-1} className="map-frame">
-        <ResearchMap papers={visiblePapers} allPapers={mapPapers} clusters={catalog.clusters}
-          network={mapLayout} selectedId={selectedId || null} onSelect={openPaper} activeCluster={cluster || "all"} onReset={resetFilters} />
-      </main>
-      <footer className="map-footer">
-        <span>点击站点查看论文 · 拖动平移</span>
-        <span>更新 {catalog.updatedAt} · {mapPapers.length} 篇论文</span>
-      </footer>
-
-      <dialog ref={dialog} className="paper-dialog" aria-labelledby="paper-title" onClose={() => setSelectedId("")}
-        onClick={event => { if (event.target === event.currentTarget) dialog.current?.close(); }}>
-        {selected && <>
-          <div className="paper-heading">
-            <span>{contributionLabels[paperContribution(selected)]} · {selected.venue} · {selected.year}</span>
-            <button type="button" autoFocus aria-label="关闭论文详情" onClick={() => dialog.current?.close()}>关闭 ×</button>
-          </div>
-          <h2 id="paper-title" ref={paperTitle} tabIndex={-1}>{selected.shortTitle}</h2>
-          <p className="full-title">{selected.title}</p>
-          <div className="paper-links">
-            <a href={selected.links.paper} target="_blank" rel="noreferrer">论文 ↗</a>
-            {selected.links.code && <a href={selected.links.code} target="_blank" rel="noreferrer">代码 ↗</a>}
-            {selected.links.project && <a href={selected.links.project} target="_blank" rel="noreferrer">项目 ↗</a>}
-            <a href={`${REPO}/blob/main/literature/citations.md#cite-${selected.id}`}>引用信息 ↗</a>
-          </div>
-          <div className="method-tags">{paperMethods(selected).map(id => {
-            const method = catalog.clusters.find(c => c.id === id)!;
-            return <span key={id} style={{ borderColor: method.color }}>{clusterName(method)}</span>;
-          })}</div>
-          <PaperNavigation paper={selected} papers={paperById} lines={mapLayout.lines} lineId={readingLineId}
-            onLineChange={setReadingLineId} onNavigate={navigatePaper} />
-          {selected.classification?.basis === "title" && <p className="classification-note">
-            按题名暂定归类 · 方法细节待正文核验
-          </p>}
-          {selected.citation.version === "pending" && <p className="verification-date">{selected.citation.note}</p>}
-          <h3>{selected.mechanism}</h3>
-          <p>{selected.summary}</p>
-          {selected.figure && <PaperFigure key={selected.id} figure={selected.figure} />}
-          <p>{selected.takeaway}</p>
-          <PaperEvidence key={`evidence-${selected.id}`} paper={selected} />
-        </>}
-      </dialog>
-    </div>
-  );
+function Header({ reader, store }: { reader: Reader; store: Saved }) {
+  const item = (view: View, icon: IconName, label: string, count?: number) =>
+    <a className={`nav-${view}`} aria-current={reader.state.view === view ? "page" : undefined}
+      href={`./${routeSearch({ ...home, view })}`}
+      onClick={e => {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        reader.navigate({ ...home, view });
+      }}><Icon name={icon} /><span>{label}</span>{!!count && <small>{count}</small>}</a>;
+  return <header className="header">
+    <a className="brand" href="./" onClick={e => {
+      if (!e.metaKey && !e.ctrlKey && !e.shiftKey) { e.preventDefault(); reader.navigate(home); }
+    }}><img src="./favicon.svg" width={34} height={34} alt="" />Thinking with VAD</a>
+    <nav aria-label="主要导航">
+      {item("map", "map", "研究地图")}
+      {item("papers", "papers", "论文库", atlas.papers.length)}
+      {item("datasets", "data", "数据集", atlas.datasets.length)}
+      {item("saved", "saved", "收藏", store.saved.size)}
+    </nav>
+    <a className="github" target="_blank" rel="noreferrer" href={REPO} aria-label="GitHub 仓库">
+      <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+        <path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.25.8-.57v-2.26c-3.25.7-3.94-1.39-3.94-1.39-.53-1.36-1.3-1.72-1.3-1.72-1.07-.72.08-.71.08-.71 1.18.08 1.8 1.21 1.8 1.21 1.05 1.8 2.75 1.28 3.43.98.1-.76.41-1.28.75-1.57-2.6-.3-5.33-1.3-5.33-5.79 0-1.28.46-2.32 1.2-3.15-.12-.3-.52-1.49.12-3.1 0 0 .98-.32 3.22 1.2a11.2 11.2 0 0 1 5.85 0c2.24-1.52 3.22-1.2 3.22-1.2.64 1.61.24 2.8.12 3.1a4.56 4.56 0 0 1 1.2 3.15c0 4.5-2.74 5.49-5.35 5.78.42.36.8 1.08.8 2.18v3.3c0 .32.2.68.8.56A11.7 11.7 0 0 0 12 .6Z" />
+      </svg>GitHub <Icon name="external" size={14} />
+    </a>
+  </header>;
 }
 
-function PaperEvidence({ paper }: { paper: Paper }) {
-  const datasets = catalog.datasets.filter(d => paper.datasetIds.includes(d.id));
-  const sources = [...paper.sources, ...(paper.secondaryMethods || []).map(m => m.evidence),
-    ...catalog.clusters.filter(c => c.branchAt?.paperId === paper.id).map(c => c.branchAt!.evidence),
-    ...(paper.contribution ? [paper.contribution.evidence] : []),
-    ...(paper.classification ? [paper.classification.evidence] : [])];
-  return <>
-    {paper.comparison && <details><summary>方法设置与评测</summary>
-      <dl>{Object.entries(comparisonLabels).map(([key, label]) => {
-        const fact = paper.comparison?.[key as keyof typeof comparisonLabels];
-        return <div key={key}><dt>{label}</dt><dd>{fact
-          ? <a href={fact.evidence.url} title={fact.evidence.note} target="_blank" rel="noreferrer">{fact.values.join("；")}</a>
-          : "待核验"}</dd></div>;
-      })}</dl>
-    </details>}
-    {!!datasets.length && <details><summary>数据与评测资源</summary>
-      {datasets.map(d => <div key={d.id}>
-        <h4><a href={d.links.website} target="_blank" rel="noreferrer">{d.name} ↗</a></h4>
-        {d.composition && <p>数据性质：{datasetKindLabels[d.composition.kind]} · {d.composition.note}</p>}
-        {d.availability && <p>开放状态：<a href={d.availability.evidence.url} target="_blank" rel="noreferrer">{datasetAvailabilityLabels[d.availability.status]}</a> · {d.availability.note}</p>}
-        <p>{d.protocol}</p>
-      </div>)}
-    </details>}
-    <details><summary>阅读关注与来源</summary>
-      <p>{paper.limitation}</p>
-      <ul>{sources.map((source, i) => <li key={`${source.url}-${i}`}><a href={source.url} target="_blank" rel="noreferrer">{source.note}</a></li>)}</ul>
-      <p className="verification-date">核验日期 {paper.verifiedAt}</p>
-    </details>
-  </>;
+function MapPage({ reader, results }: { reader: Reader; results: PaperIndex[] }) {
+  const { state, update, navigate, openPaper } = reader;
+  const [expanded, setExpanded] = useState(false);
+  const [compact, setCompact] = useState(() => matchMedia("(max-width: 1023px)").matches);
+  useEffect(() => {
+    const viewport = matchMedia("(max-width: 1023px)");
+    const change = () => setCompact(viewport.matches);
+    viewport.addEventListener("change", change);
+    return () => viewport.removeEventListener("change", change);
+  }, []);
+  const guide = atlas.guides.find(g => g.id === state.guide);
+  const stations = useMemo(() => guide
+    ? guide.steps.map(s => paperById.get(s.paperId)!).filter(p => p.mapped)
+    : results.filter(p => p.mapped), [guide, results]);
+
+  const matches = useMemo(() => compact && !guide && stations.length && stations.length < mapPapers.length
+    ? [...stations].sort((a, b) => stationById.get(a.id)!.x - stationById.get(b.id)!.x) : null, [compact, guide, stations]);
+  const focus = matches && !matches.some(p => p.id === state.focus) ? matches[0].id : state.focus;
+  const timeline = useEvolution(stations.length === mapPapers.length && !state.focus && !guide, !!state.paper);
+  const band = timeline.band;
+  const select = (id: string) => openPaper(id, state.cluster, !!matches);
+  const count = band ? stations.filter(p => p.mapYear <= band.year).length : stations.length;
+  useEffect(() => {
+    if (!expanded || state.paper) return;
+    function onKey(e: KeyboardEvent) { if (e.key === "Escape") setExpanded(false); }
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [expanded, state.paper]);
+  const browse = () => navigate({ ...state, view: "papers", guide: "", focus: "" });
+  const reset = () => navigate(home, false);
+  return <section className={`map-page${expanded ? " expanded" : ""}${guide ? " guiding" : ""}`}>
+    <div className="map-heading">
+      <h1>视觉异常理解研究线路图</h1>
+      <span className="map-count" aria-live="polite">{count} 个站点</span>
+      <div className="current-tags"><FilterTags reader={reader} /></div>
+      <div className="tools">
+        {!guide && <FilterButton reader={reader} source={mapPapers} count={stations.length} />}
+        {!band && <Popover label="导出" name="export" disabled={!stations.length}>{close =>
+          <LoadBoundary dismiss={close}><Suspense fallback={<span>准备中…</span>}>
+            <MapExport papers={stations} cluster={state.cluster} onDone={close} />
+          </Suspense></LoadBoundary>}
+        </Popover>}
+        <button className="icon-button" onClick={() => setExpanded(!expanded)}
+          title={expanded ? "退出大图" : "展开地图"} aria-label={expanded ? "退出大图" : "展开地图"}>
+          <Icon name={expanded ? "shrink" : "expand"} />
+        </button>
+      </div>
+    </div>
+    <div className="map-frame">
+      <div className="directions" role="group" aria-label="按线路浏览">
+        <button type="button" aria-pressed={!state.cluster && !guide} onClick={() => { timeline.stop(); reset(); }}>全部</button>
+        {atlas.clusters.map(c => <button key={c.id} title={c.name} aria-label={c.name} aria-pressed={state.cluster === c.id}
+          onClick={() => update({ guide: "", cluster: state.cluster === c.id ? "" : c.id })}>
+          <svg width="23" height="12" viewBox="0 0 23 12" aria-hidden="true">
+            <path d={c.branchOf ? "M1 10h6l8-8h7" : "M1 6h21"} strokeLinecap="round" fill="none" stroke={c.color} strokeWidth="2.7" />
+            {!c.branchOf && <circle cx="11.5" cy="6" r="3.6" fill="white" stroke={c.color} strokeWidth="2.4" />}
+          </svg><span>{c.name}</span><span className="short-name">{shortName[c.id] ?? c.name}</span>
+        </button>)}
+      </div>
+      <ResearchMap timeline={timeline} papers={stations} onSelect={select}
+        guide={!!guide} cluster={state.cluster} focus={focus}
+        onBrowse={browse} otherCount={results.length - stations.length} onReset={reset} />
+    </div>
+    {!expanded && (matches
+      ? <MatchStrip reader={reader} matches={matches} focus={focus} total={results.length} browse={browse} />
+      : <GuideStrip reader={reader} guide={guide} />)}
+  </section>;
+}
+
+export default function App() {
+  const reader = useReader();
+  const store = useSaved();
+  const { state } = reader;
+  const { q, venue, year, cluster, task, dataset, code, sort, view } = state;
+  const savedOnly = view === "saved" ? store.saved : null;
+  const source = useMemo(() => savedOnly ? atlas.papers.filter(p => savedOnly.has(p.id)) : atlas.papers, [savedOnly]);
+  const results = useMemo(() => {
+    if (view === "datasets" || (view === "map" && !(q || venue || year || cluster || task || dataset || code))) return source;
+    return searchPapers(source, { q, venue, year, cluster, task, dataset, code }, searchIndex(q), sort);
+  }, [source, q, venue, year, cluster, task, dataset, code, sort, view]);
+  const selected = paperById.get(state.paper);
+  useEffect(() => {
+    const title = selected?.shortTitle ?? { map: "视觉异常理解研究线路图", papers: "论文库", saved: "收藏", datasets: "数据集" }[view];
+    document.title = `${title} · Thinking with VAD`;
+  }, [view, selected]);
+
+  return <div className={`app view-${view}`}>
+    <a className="skip-link" href="#main">跳到主要内容</a>
+    <Header reader={reader} store={store} />
+    <ViewTransition name="reading-view">
+    <main id="main" tabIndex={-1} key={view}>
+      {view === "map" ? <MapPage reader={reader} results={results} /> :
+        view === "datasets" ? <LoadBoundary><Suspense fallback={<p className="loading">正在打开数据集…</p>}>
+          <Datasets reader={reader} />
+        </Suspense></LoadBoundary> :
+        <Library reader={reader} source={source} results={results} store={store} />}
+    </main>
+    </ViewTransition>
+    {selected && <LoadBoundary dismiss={reader.closePaper}>
+      <Suspense fallback={<div role="status" className="loading">正在打开论文…</div>}>
+        <PaperReader reader={reader} paper={selected} store={store} />
+      </Suspense>
+    </LoadBoundary>}
+  </div>;
 }

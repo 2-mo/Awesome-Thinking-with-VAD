@@ -1,0 +1,12 @@
+import atlas from "virtual:vad-atlas";
+import { buildSearchIndex } from "./search";
+export { default as atlas } from "virtual:vad-atlas";
+export type { PaperIndex } from "./build-atlas";
+export const REPO = "https://github.com/2-mo/Awesome-Thinking-with-VAD";
+export const paperById = new Map(atlas.papers.map(paper => [paper.id, paper]));
+export const stationById = new Map(atlas.stations.map(station => [station.paperId, station]));
+export const clusterById = new Map(atlas.clusters.map(item => [item.id, item]));
+export const mapPapers = atlas.papers.filter(paper => paper.mapped);
+let index: ReturnType<typeof buildSearchIndex> | undefined;
+const empty = new Map<string, string>();
+export const searchIndex = (query: string) => query ? (index ??= buildSearchIndex(atlas)) : empty;

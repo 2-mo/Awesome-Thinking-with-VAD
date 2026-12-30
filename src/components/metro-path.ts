@@ -1,4 +1,4 @@
-import type { Box, Point } from "./publication-layout";
+import type { Box, Point } from "./publication-layout.ts";
 
 // Circular fillets have the same visible radius at both 45° and 90° turns.
 // Leave a straight run between neighboring fillets instead of making S-curves.

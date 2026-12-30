@@ -1,4 +1,4 @@
-import type { Box, Point, PublicationLayout } from "./publication-layout";
+import type { Box, Point, PublicationLayout } from "./publication-layout.ts";
 import { labelWidth, railLabelDistance, stationBounds } from "./publication-layout.ts";
 import { MAP_FONT_SIZE } from "./map-typography.ts";
 

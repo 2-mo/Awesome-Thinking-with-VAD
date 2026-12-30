@@ -13,13 +13,13 @@ A curated reading collection on **anomaly understanding**: what happened, why it
 
 [![Interactive map](https://img.shields.io/badge/Interactive_map-468FAF?style=flat)](https://2-mo.github.io/Awesome-Thinking-with-VAD/) [![Illustrated papers](https://img.shields.io/badge/Illustrated_papers-537A7A?style=flat)](llm4vad.md) [![BibTeX](https://img.shields.io/badge/BibTeX-8064A2?style=flat)](literature/references.bib)
 
+[97 stations](https://2-mo.github.io/Awesome-Thinking-with-VAD/) · [145 papers](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=papers) · [39 datasets](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=datasets) · [Long-video reading guide](https://2-mo.github.io/Awesome-Thinking-with-VAD/?guide=long-active)
+
 ## Latest update
 
-**Top-venue update (2026-12-24)** — 145 papers, 97 map stations, 39 data resources; updated ten ACM MM publications and six NeurIPS records, plus three new entries. [Coverage and reading priorities](research/top-venues-supplement-2026-12-24.md) · [Robotic anomaly reading (RSS / CoRL)](research/robotic-anomaly-reading.md).
+**2026-12-31** — Browse by question, play the timeline and export citations from your reading list. [Changelog](CHANGELOG.md)
 
-**2026-12-24** — Added research from AAAI 2027 (7 papers) and ICLR 2027 (9 papers): 15 new entries and one venue update for AnomalyCraft-700K, without duplication. The library now contains **142 papers**, **97 map stations**, seven directions and 39 data resources. All previous 87 stations remain, with 10 representative additions on a fixed **7400×2576** canvas. See the [coverage and acceptance audit](research/aaai-iclr-2027-2026-12-24.md) and [changelog](CHANGELOG.md).
-
-113 papers include original figures; see [image sources and pending figures](assets/papers/README.md).
+**2026-12-24** — [ACM MM, NeurIPS and other venues](research/top-venues-supplement-2026-12-24.md) · [AAAI and ICLR 2027](research/aaai-iclr-2027-2026-12-24.md) · [RSS and CoRL](research/robotic-anomaly-reading.md) · [Figure credits for 113 papers](assets/papers/README.md)
 
 ## Preprints
 

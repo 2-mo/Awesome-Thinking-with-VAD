@@ -13,13 +13,13 @@
 
 [![交互地图](https://img.shields.io/badge/%E4%BA%A4%E4%BA%92%E5%9C%B0%E5%9B%BE-468FAF?style=flat)](https://2-mo.github.io/Awesome-Thinking-with-VAD/) [![图文论文](https://img.shields.io/badge/%E5%9B%BE%E6%96%87%E8%AE%BA%E6%96%87-537A7A?style=flat)](llm4vad.md) [![BibTeX](https://img.shields.io/badge/BibTeX-8064A2?style=flat)](literature/references.bib)
 
+[地图 97 站](https://2-mo.github.io/Awesome-Thinking-with-VAD/) · [论文库 145 篇](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=papers) · [数据集 39 项](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=datasets) · [长视频该看哪里？](https://2-mo.github.io/Awesome-Thinking-with-VAD/?guide=long-active)
+
 ## 最新更新
 
-**顶会补录（2026-12-24）** — 完整目录 145 篇、地图 97 站、数据资源 39 项；补齐十篇 ACM MM 正式书目与六篇 NeurIPS 内容，新增三篇论文。[检索范围和阅读重点](research/top-venues-supplement-2026-12-24.md) · [RSS / CoRL 具身异常相关阅读](research/robotic-anomaly-reading.md)。
+**2026-12-31** — 新增主题导读、时间演进、收藏与按需导出引用。[更新记录](CHANGELOG.md)
 
-**2026-12-24** — 补录 AAAI 2027（7 篇）和 ICLR 2027（9 篇）研究：新增 15 篇，AnomalyCraft-700K 更新为 AAAI 2027（不重复计数）。完整目录 **142 篇**、地图 **97 站**、7 个方向和 39 项数据资源；保留此前 87 个站点，新增 10 个代表性站点，固定 **7400×2576** 画幅。详见[本轮检索范围与录用核验](research/aaai-iclr-2027-2026-12-24.md)及[更新记录](CHANGELOG.md)。
-
-其中 113 篇配有论文原图，详见[图片来源与待补记录](assets/papers/README.md)。
+**2026-12-24** — [ACM MM、NeurIPS 等补录](research/top-venues-supplement-2026-12-24.md) · [AAAI 与 ICLR 2027 录用核验](research/aaai-iclr-2027-2026-12-24.md) · [RSS 与 CoRL 相关阅读](research/robotic-anomaly-reading.md) · [113 篇原图出处](assets/papers/README.md)
 
 ## 预印本
 

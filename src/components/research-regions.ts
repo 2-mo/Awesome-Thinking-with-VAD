@@ -1,4 +1,4 @@
-import type { Box, Point, PublicationLayout } from "./publication-layout";
+import type { Box, Point, PublicationLayout } from "./publication-layout.ts";
 import { stationBounds } from "./publication-layout.ts";
 
 const overlaps = (a: Box, b: Box, gap = 0) =>

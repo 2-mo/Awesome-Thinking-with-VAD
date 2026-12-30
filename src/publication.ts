@@ -1,4 +1,4 @@
-import type { Cluster, Paper } from "./types";
+import type { Cluster, Paper } from "./types.ts";
 
 export type ContributionKind = "method" | "resource" | "hybrid";
 export const mapIconLabels = {

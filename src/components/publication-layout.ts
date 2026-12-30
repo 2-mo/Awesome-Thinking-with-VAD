@@ -1,4 +1,4 @@
-import type { Cluster, Paper } from "../types";
+import type { Cluster, Paper } from "../types.ts";
 import { clusterName, isMapPaper, paperMethods, publicationVenue, timelineYear } from "../publication.ts";
 import { MAP_FONT_SIZE, mapTextWidth } from "./map-typography.ts";
 
@@ -55,11 +55,11 @@ export const publicationLabel = (paper: Paper): string =>
   `${paper.venue === "NeurIPS Datasets and Benchmarks" ? "NeurIPS D&B" : paper.venue === "NeurIPS Evaluations and Datasets" ? "NeurIPS E&D" : paper.venue === "CVPR Workshops" ? "CVPRW" : paper.venue} · ${paper.year}`;
 // Combined benchmark/model titles keep their model name at the map station;
 // the complete title remains in the index, accessible name and detail panel.
-export const stationName = (paper: Paper): string => paper.shortTitle.split(" / ").at(-1)!;
+export const stationName = (paper: Pick<Paper, "shortTitle">): string => paper.shortTitle.split(" / ").at(-1)!;
 export const STATION_NAME_SIZE = MAP_FONT_SIZE.primary;
 export const STATION_ICON_SIZE = 22;
 export const stationNameWidth = (paper: Paper): number => labelWidth(stationName(paper), STATION_NAME_SIZE);
-export const stationVenue = (paper: Paper): string => publicationVenue(paper.venue);
+export const stationVenue = (paper: Pick<Paper, "venue">): string => publicationVenue(paper.venue);
 export const stationVenueSize = (): number => MAP_FONT_SIZE.secondary;
 // Reserve the same subtitle footprint across the catalog's venue styles, so
 // changing publication metadata does not move a paper's date coordinate.

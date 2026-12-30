@@ -1,6 +1,14 @@
 # Development
 
-## Current selection and topology · 2026-10-04
+## Interactive atlas · 2026-12-31
+
+The site opens on 97 stations from the 145-paper catalog. Vite computes the complete network and its compact label positions in `src/build-atlas.ts` once per build. The screen uses a pan-and-zoom SVG with a fixed year ruler. The separate SVG/PNG exporter uses the 7400 × 2576 publication layout. The catalog's placement years drive playback, while the year filter uses publication years.
+
+The four reading guides follow `catalog.guides`. Route navigation follows `paperRoutes` and only sourced `extends` records are labeled as extensions. The paper reader, evaluation resources and citation exports load on demand. Shared URLs preserve the page, filters and paper. Bookmarks stay in the current browser.
+
+Run `npm run check` and `npm run build`. Verify map gestures, keyboard navigation, guide steps, browser Back, figure previews, exports and dataset links against the production build under the GitHub Pages subpath.
+
+## Historical selection and topology · 2026-10-04
 
 The map centers **visual anomaly understanding**, with video work forming most of the collection. It displays **87 of 127 papers**. All **57 papers on the five lower understanding directions remain**, including title-provisional entries. Five blue-route papers (FedVAD, STPrompt, D²MIL, UPR-VAD and now TTHF at the user’s request) move to supplementary reading, alongside the preceding 11 exclusions. Bibliography, source figures, method assignments, dates and 39 data resources are preserved.
 

@@ -8,12 +8,18 @@ const figureUrls = import.meta.glob<string>("../../assets/papers/*.{png,jpg,jpeg
   import: "default",
 });
 
-export default function PaperFigure({ figure }: { figure: NonNullable<Paper["figure"]> }) {
+const readerUrls = import.meta.glob<string>("../../assets/previews/reader/*.webp", {
+  eager: true, query: "?url&no-inline", import: "default",
+});
+
+export default function PaperFigure({ id, figure }: { id: string; figure: NonNullable<Paper["figure"]> }) {
   const frame = useRef<HTMLDivElement>(null);
   const [nearViewport, setNearViewport] = useState(false);
   const [status, setStatus] = useState<"loading" | "loaded" | "error">("loading");
   const [attempt, setAttempt] = useState(0);
   const src = figureUrls[`../../${figure.src}`];
+  const reader = readerUrls[`../../assets/previews/reader/${id}.webp`];
+  const display = reader && !attempt ? reader : src;
 
   useEffect(() => {
     const element = frame.current;
@@ -37,9 +43,12 @@ export default function PaperFigure({ figure }: { figure: NonNullable<Paper["fig
     <div ref={frame} className="paper-figure-frame" aria-busy={nearViewport && !failed && status === "loading"}>
       {nearViewport && !failed && <a className="paper-figure-image" href={src} target="_blank" rel="noreferrer"
         aria-label="查看论文大图（新窗口）">
-        <img key={attempt} src={src} alt={figure.alt} loading="lazy" decoding="async" fetchPriority="low"
+        <img key={attempt} src={display} alt={figure.alt} loading="lazy" decoding="async" fetchPriority="low"
           className={status === "loaded" ? "is-loaded" : undefined}
-          onLoad={() => setStatus("loaded")} onError={() => setStatus("error")} />
+          onLoad={() => setStatus("loaded")} onError={() => {
+            if (display !== src) setAttempt(1);
+            else setStatus("error");
+          }} />
       </a>}
       {status !== "loaded" && <div className="paper-figure-placeholder" role="status">
         <span>{failed ? "图片暂时无法加载" : nearViewport ? "正在加载论文图…" : "论文原图"}</span>
