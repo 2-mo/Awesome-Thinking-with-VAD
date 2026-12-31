@@ -4,7 +4,7 @@
 
 ## Quick Navigation
 
-- 2024: [Joint-VAD](#-interleaving-one-class-and-weakly-supervised-models-with-adaptive-thresholding-for-unsupervised-video-anomaly-detection)（无监督融合）、 [AnomalyRuler](#-follow-the-rules-reasoning-for-video-anomaly-detection-with-large-language-models)（LLM推理）、 [AdaCLIP](#-adaclip-adapting-clip-with-hybrid-learnable-prompts-for-zero-shot-anomaly-detection)（CLIP零样本）、 [CDL](#-cross-domain-learning-for-video-anomaly-detection-with-limited-supervision)（跨域弱监督）、 [OLN-SSOS](#-towards-open-world-object-based-anomaly-detection-via-self-supervised-outlier-synthesis)（开放世界）、 [LANP](#-learning-anomalies-with-normality-prior-for-unsupervised-video-anomaly-detection)（正常性先验）、 [FedVAD](#-fedvad-enhancing-federated-video-anomaly-detection-with-gpt-driven-semantic-distillation)（联邦学习）
+- 2024: [Joint-VAD](#-joint-vad-interleaving-one-class-and-weakly-supervised-models-with-adaptive-thresholding)（无监督融合）、 [AnomalyRuler](#-anomalyruler-follow-the-rules-for-video-anomaly-detection-with-large-language-models)（LLM推理）、 [AdaCLIP](#-adaclip-adapting-clip-with-hybrid-learnable-prompts-for-zero-shot-anomaly-detection)（CLIP零样本）、 [CDL](#-cdl-cross-domain-learning-for-video-anomaly-detection-with-limited-supervision)（跨域弱监督）、 [OLN-SSOS](#-oln-ssos-towards-open-world-object-based-anomaly-detection-via-self-supervised-outlier-synthesis)（开放世界）、 [LANP](#-lanp-learning-anomalies-with-normality-prior-for-unsupervised-video-anomaly-detection)（正常性先验）、 [FedVAD](#-fedvad-enhancing-federated-video-anomaly-detection-with-gpt-driven-semantic-distillation)（联邦学习）
 
 ## 2024
 - Accepted papers: <https://eccv.ecva.net/virtual/2024/papers.html>

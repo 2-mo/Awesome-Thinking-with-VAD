@@ -13,11 +13,11 @@ A curated reading collection on **anomaly understanding**: what happened, why it
 
 [![Interactive map](https://img.shields.io/badge/Interactive_map-468FAF?style=flat)](https://2-mo.github.io/Awesome-Thinking-with-VAD/) [![Illustrated papers](https://img.shields.io/badge/Illustrated_papers-537A7A?style=flat)](llm4vad.md) [![BibTeX](https://img.shields.io/badge/BibTeX-8064A2?style=flat)](literature/references.bib)
 
-[97 stations](https://2-mo.github.io/Awesome-Thinking-with-VAD/) · [145 papers](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=papers) · [39 datasets](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=datasets) · [Long-video reading guide](https://2-mo.github.io/Awesome-Thinking-with-VAD/?guide=long-active)
+[97 stations](https://2-mo.github.io/Awesome-Thinking-with-VAD/) · [145 papers](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=papers) · [39 datasets](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=datasets) · [Evaluation metrics](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=datasets&metric=all) · [Long-video reading guide](https://2-mo.github.io/Awesome-Thinking-with-VAD/?guide=long-active)
 
 ## Latest update
 
-**2026-12-31** — Browse by question, play the timeline and export citations from your reading list. [Changelog](CHANGELOG.md)
+**2026-12-31** — Added a [metrics guide](literature/metrics.md) and direct dataset links alongside reading routes, timeline playback and citation export. [Changelog](CHANGELOG.md)
 
 **2026-12-24** — [ACM MM, NeurIPS and other venues](research/top-venues-supplement-2026-12-24.md) · [AAAI and ICLR 2027](research/aaai-iclr-2027-2026-12-24.md) · [RSS and CoRL](research/robotic-anomaly-reading.md) · [Figure credits for 113 papers](assets/papers/README.md)
 
@@ -64,11 +64,10 @@ Related papers from WACV, NAACL Findings and conference workshops are grouped he
 
 [![Datasets](https://img.shields.io/badge/Datasets-39-537A7A?style=flat)](literature/benchmarks.md) [![Detection](https://img.shields.io/badge/Detection-468FAF?style=flat)](literature/benchmarks.md#detection-data) [![Understanding](https://img.shields.io/badge/Understanding-8064A2?style=flat)](literature/benchmarks.md#understanding-data)
 
+- **Evaluation metrics** · [ROC-AUC and AP](literature/metrics.md#auc-ap) · [Localization and tracking](literature/metrics.md#metrics-2) · [Text and reasoning](literature/metrics.md#metrics-3) · [Retrieval and generation](literature/metrics.md#metrics-4)
 - **Detection benchmarks**: [UCSD Ped1 / Ped2](literature/benchmarks.md#dataset-ucsd-ped1-ped2) · [Avenue](literature/benchmarks.md#dataset-cuhk-avenue) · [ShanghaiTech](literature/benchmarks.md#dataset-shanghaitech) · [UCF-Crime](literature/benchmarks.md#dataset-ucf-crime) · [XD-Violence](literature/benchmarks.md#dataset-xd-violence) · [TAD](literature/benchmarks.md#dataset-tad) · [UBnormal](literature/benchmarks.md#dataset-ubnormal) · [NWPU Campus](literature/benchmarks.md#dataset-nwpu-campus) · [MSAD](literature/benchmarks.md#dataset-msad)
-- **Language and reasoning**: [UCA](literature/benchmarks.md#dataset-uca) · [HIVAU-70k](literature/benchmarks.md#dataset-hivau-70k) · [FineW3](literature/benchmarks.md#dataset-finew3) · [CueBench](literature/benchmarks.md#dataset-cuebench-data) · [Vad-Reasoning-Plus](literature/benchmarks.md#dataset-vad-reasoning-plus) · [TAR / TAR-Bench](literature/benchmarks.md#dataset-tar-data)
-- [Full dataset cards](literature/benchmarks.md) — Summaries, annotation examples and access links; [historical dataset notes](archive/dataset.md)
-
-Cards keep essential version and access notes, with splits and related work available in expandable sections.
+- **Language and reasoning**: [UCA](literature/benchmarks.md#dataset-uca) · [A2Seek](literature/benchmarks.md#dataset-a2seek-data) · [HIVAU-70k](literature/benchmarks.md#dataset-hivau-70k) · [FineW3](literature/benchmarks.md#dataset-finew3) · [CueBench](literature/benchmarks.md#dataset-cuebench-data) · [Vad-Reasoning-Plus](literature/benchmarks.md#dataset-vad-reasoning-plus) · [TAR / TAR-Bench](literature/benchmarks.md#dataset-tar-data)
+- [Dataset cards and sources](literature/benchmarks.md) · [Historical dataset notes](archive/dataset.md)
 
 ## Reading and citations
 
@@ -76,7 +75,7 @@ Detailed reading notes are available in Chinese.
 
 - [Method comparison](literature/comparison.md) — Outputs, training, runtime and evaluation
 - [Authors, DOI and BibTeX](literature/citations.md) · [Download bibliography](https://raw.githubusercontent.com/2-mo/Awesome-Thinking-with-VAD/main/literature/references.bib)
-- [Surveys and research notes](research/README.md)
+- [Surveys and research notes](research/README.md) · [Machine-readable catalog (JSON)](data/catalog.json)
 
 Paper entries link to their sources. Publication metadata, version relationships and verification dates are recorded in the [citation index](literature/citations.md).
 

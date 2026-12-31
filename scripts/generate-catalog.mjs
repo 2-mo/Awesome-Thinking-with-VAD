@@ -8,6 +8,7 @@ const outputPath = name => fileURLToPath(new URL(`../${name}`, import.meta.url))
 const escape = value => value.replace(/[\\`*_{}\[\]<>|]/g, '\\$&').replace(/\s+/g, ' ').trim();
 const link = (label, url) => `[${label}](<${url}>)`;
 const displayVenue = venue => venue === 'NeurIPS Datasets and Benchmarks' || venue === 'NeurIPS Evaluations and Datasets' ? 'NeurIPS' : venue;
+const lastCheck = (records, fallback) => records.map(r => r?.verifiedAt).filter(Boolean).sort().at(-1) ?? fallback;
 const venueId = venue => venue.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 const venues = catalog => [...new Set(catalog.papers.map(paper => displayVenue(paper.venue)))].sort((a, b) => (a === 'arXiv') - (b === 'arXiv') || a.localeCompare(b));
 const years = catalog => [...new Set(catalog.papers.map(paper => paper.year))].sort((a, b) => b - a);
@@ -43,7 +44,7 @@ export function renderPaperCard(paper) {
 export function renderLiterature(catalog) {
   const lines = [
     '# 异常理解 · 论文年表', '',
-    '[按创新思路阅读](literature/catalog.md) · [方法比较](literature/comparison.md) · [数据集与评测](literature/benchmarks.md) · [阅读路线](literature/reading-guide.md) · [按会议查找](literature/venues.md) · [研究地图](https://2-mo.github.io/Awesome-Thinking-with-VAD/)', '',
+    '[按创新思路阅读](literature/catalog.md) · [方法比较](literature/comparison.md) · [数据集与评测](literature/benchmarks.md) · [评估指标](literature/metrics.md) · [阅读路线](literature/reading-guide.md) · [按会议查找](literature/venues.md) · [研究地图](https://2-mo.github.io/Awesome-Thinking-with-VAD/)', '',
     `更新：${catalog.updatedAt} · ${catalog.papers.length} 篇论文 · ${catalog.clusters.length} 个方法方向。`, '',
     '聚焦异常解释、推理、证据定位与理解评估，以及直接支撑这些目标的语义表征方法。会议与年份采用已核验的正式发表信息；未确认录用的论文保留 arXiv。', '',
     `已配原论文图片 ${catalog.papers.filter(p => p.figure).length} / ${catalog.papers.length} 篇；点击图片查看大图。[图片来源与待补记录](assets/papers/README.md)。完整阅读关注见 [研究目录](literature/catalog.md)，作者、DOI 与 BibTeX 见 [引用导出](literature/citations.md)。`, '',
@@ -69,7 +70,7 @@ export function renderFigureSources(catalog) {
   const illustrated = catalog.papers.filter(p => p.figure);
   const missing = catalog.papers.filter(p => !p.figure);
   const lines = ['# 论文配图来源', '',
-    `核验：${catalog.updatedAt} · 已配图 ${illustrated.length} / ${catalog.papers.length} 篇。由 data/catalog.json 自动生成。`, '',
+    `核验：${lastCheck(illustrated.map(p => p.figure), catalog.updatedAt)} · 已配图 ${illustrated.length} / ${catalog.papers.length} 篇。由 data/catalog.json 自动生成。`, '',
     '图片用于原论文导读，版权归原作者／出版方；不纳入本仓库文字与代码的许可。优先保留作者原图；PDF 图区仅作原图渲染，不重绘、补造或更改科研内容。这里的预印本／作者图版本可能早于正式发表版本，发表信息与图片来源分别记录。', '',
     '[返回论文年表](../../llm4vad.md)', '', '| 论文 | 本地图 | 内容 | 原始文件 | 论文／作者页面 | 署名 | 核验日期 |', '| --- | --- | --- | --- | --- | --- | --- |'];
   for (const p of illustrated) {
@@ -87,7 +88,7 @@ export function renderFigureSources(catalog) {
 
 export function renderVenueIndex(catalog) {
   const legacy = { AAAI: 'aaai', CVPR: 'cvpr', ICCV: 'iccv', ECCV: 'eccv', NeurIPS: 'neurips', ICML: 'icml', ICLR: 'iclr', 'ACM MM': 'acmmm', IJCAI: 'ijcai' };
-  const journals = { TPAMI: 'tpami', IJCV: 'ijcv', TIP: 'tip', TNNLS: 'tnnls', TCSVT: 'tcsvt' };
+  const journals = { TPAMI: 'tpami', IJCV: 'ijcv', TIP: 'tip', TNNLS: 'tnnls', TCYB: 'tcyb', TIFS: 'tifs' };
   // Editorial influence priority for count ties in this research area.
   const influenceOrder = ['TPAMI', 'IJCV', 'CVPR', 'ICCV', 'NeurIPS', 'ICML', 'ICLR', 'ECCV', 'TIP', 'ACL', 'AAAI', 'IJCAI', 'ACM MM', 'TNNLS', 'TCSVT', 'NAACL Findings', 'WACV', 'arXiv'];
   const influenceRank = venue => {
@@ -140,9 +141,9 @@ export function renderCatalog(catalog) {
     }
     for (const paper of papers) lines.push(...paperLines(paper));
   }
-  lines.push('## Datasets / 数据资源', '', '完整协议与关联论文见 [数据集索引](benchmarks.md)。数据登记不要求图片，也不代表资源已开放下载。已有图片保留作者署名。', '');
+  lines.push('## Datasets / 数据资源', '', '[数据集索引](benchmarks.md) · [评估指标](metrics.md)', '');
   for (const dataset of catalog.datasets) {
-    lines.push(`### ${escape(dataset.name)}`, '', `**${dataset.year} · ${escape(dataset.venue)}** · ${link('来源入口', dataset.links.website)}`, '', escape(dataset.description), '', `- 评估协议：${escape(dataset.protocol)}`, ...(dataset.thumbnail ? [`- 图片：${link(escape(dataset.thumbnail.alt), dataset.thumbnail.sourceUrl)}；署名：${escape(dataset.thumbnail.credit)}`] : []), `- 核验：${dataset.sources.map((source, i) => link(`来源 ${i + 1}`, source.url)).join(' · ')}`, '');
+    lines.push(`### ${escape(dataset.name)}`, '', `**${dataset.year} · ${escape(dataset.venue)}** · ${[link('来源入口', dataset.links.website), ...accessLinks(dataset), link('评测与获取', `benchmarks.md#dataset-${dataset.id}`)].join(' · ')}`, '', escape(dataset.description), '', `- 评估协议：${escape(dataset.protocol)}`, ...(dataset.thumbnail ? [`- 图片：${link(escape(dataset.thumbnail.alt), dataset.thumbnail.sourceUrl)}；署名：${escape(dataset.thumbnail.credit)}`] : []), `- 核验：${dataset.sources.map((source, i) => link(`来源 ${i + 1}`, source.url)).join(' · ')}`, '');
   }
   return `${lines.join('\n').trimEnd()}\n`;
 }
@@ -151,15 +152,15 @@ const generatedNote = '[引用导出](citations.md) · [更新记录](../CHANGEL
 const paperRef = paper => link(escape(paper.shortTitle), `catalog.md#paper-${paper.id}`);
 
 export function renderComparison(catalog) {
-  const lines = ['# 异常理解 · 方法比较', '', '[论文年表](../llm4vad.md) · [数据集与评测](benchmarks.md) · [阅读路线](reading-guide.md)', '', generatedNote, '',
-    '按方法方向比较输出、训练与适配、运行设置和验证方式。每个已填写单元格链接到证据；待核验表示尚未完成该维度核对，不代表论文没有该能力。基准论文记录其评测对象。', '',
-    '冻结主模型不等于整个流程无需训练；提示搜索、轻量模块训练和权重微调分别记录。在线／流式标签不能单独证明不访问未来帧。不同数据划分、输入模态与评测协议下的数值不作统一排名。', ''];
+  const lines = ['# 异常理解 · 方法比较', '', '[论文年表](../llm4vad.md) · [数据集与评测](benchmarks.md) · [评估指标](metrics.md) · [阅读路线](reading-guide.md)', '', generatedNote, '',
+    '点击单元格查看原文依据。横线表示待核验。', '',
+    '比较时核对训练范围、可见帧和数据划分。基准论文按任务记录。', ''];
   for (const cluster of catalog.clusters) {
     lines.push(`## ${escape(cluster.name)}`, '', `| 论文 | ${Object.values(comparisonFields).join(' | ')} |`, `| --- | ${Object.keys(comparisonFields).map(() => '---').join(' | ')} |`);
     for (const paper of catalog.papers.filter(p => p.cluster === cluster.id)) {
       const cells = Object.keys(comparisonFields).map(key => {
         const fact = paper.comparison?.[key];
-        return fact ? link(escape(fact.values.join('；')), fact.evidence.url) : '待核验';
+        return fact ? link(escape(fact.values.join('；')), fact.evidence.url) : '—';
       });
       lines.push(`| ${paperRef(paper)} | ${cells.join(' | ')} |`);
     }
@@ -168,7 +169,61 @@ export function renderComparison(catalog) {
   return `${lines.join('\n').trimEnd()}\n`;
 }
 
+
+const metricTitle = metric => `${escape(metric.name)} ${metric.direction === 'higher' ? '↑' : '↓'}`;
+const accessLinks = d => (d.availability?.resources ?? []).map(r => link(escape(r.label), r.url));
+const datasetRef = d => link(escape(d.name), `benchmarks.md#dataset-${d.id}`);
+
+export function renderMetrics(catalog) {
+  const metrics = catalog.metrics ?? [];
+  const groups = [...new Set(metrics.map(m => m.group))];
+  const lines = ['# 异常理解 · 评估指标', '',
+    '[网页示例](https://2-mo.github.io/Awesome-Thinking-with-VAD/?view=datasets&metric=all) · [数据集与评测](benchmarks.md) · [方法比较](comparison.md) · [结构化数据](../data/catalog.json)', '',
+    groups.map((g, i) => link(escape(g), `#metrics-${i + 1}`)).join(' · '), '',
+    '<a id="auc-ap"></a>', '', '## 相同的 AUC，不同的 AP', '',
+    '10 帧按异常分数从高到低排列，无并列。2 帧异常与 8 帧正常共有 16 个配对。', '',
+    '| 异常帧排名 | 排对的配对 | [ROC-AUC](#metric-auc) | [非插值 AP](#metric-ap) |', '| --- | ---: | ---: | ---: |',
+    '| 第 1、6 位 | 12 / 16 | 75% | (1/1 + 2/6) / 2 = **66.7%** |',
+    '| 第 3、4 位 | 12 / 16 | 75% | (1/3 + 2/4) / 2 = **41.7%** |', '',
+    '两组排对的配对数相同。AP 取每个异常帧所在名次的精确率均值，第一组把异常帧排在首位，得分更高。', '',
+    '## 常见评测口径', '',
+    '| 数据集 | 指标 | 计分口径 |', '| --- | --- | --- |'];
+  for (const id of ['ucf-crime', 'xd-violence', 'hivau-70k', 'a2seek-data', 'mmad-data']) {
+    const d = catalog.datasets.find(d => d.id === id);
+    if (!d?.evaluation?.rows) continue;
+    const row = d.evaluation.rows.find(r => r.metrics.includes('ap') || r.metrics.includes('a2-apc')) ?? d.evaluation.rows[0];
+    const names = row.metrics.map(id => metricTitle(metrics.find(m => m.id === id))).join(' · ');
+    const ref = id === 'a2seek-data' ? d.evaluation.sources.at(-1) : d.evaluation.sources[0];
+    lines.push(`| ${datasetRef(d)} | ${names} | ${link(escape(row.note), ref.url)} |`);
+  }
+  lines.push('', '↑ 越高越好　↓ 越低越好。比较数值前，先对齐数据划分、可见帧、输入模态与统计单位。', '');
+  groups.forEach((group, i) => {
+    lines.push(`<a id="metrics-${i + 1}"></a>`, '', `## ${escape(group)}`, '',
+      '| 指标 | 测什么 | 比较时看什么 | 相关数据集 |', '| --- | --- | --- | --- |');
+    for (const m of metrics.filter(m => m.group === group)) {
+      const related = catalog.datasets.filter(d => d.evaluation?.rows?.some(r => r.metrics.includes(m.id)));
+      lines.push(`| <a id="metric-${m.id}"></a>${link(metricTitle(m), m.evidence.url)} | ${escape(m.meaning)} | ${escape(m.caveat)} | ${related.map(datasetRef).join(' · ')} |`);
+    }
+    lines.push('');
+  });
+  return `${lines.join('\n').trimEnd()}\n`;
+}
+
+function evaluationLines(d, definitions) {
+  const e = d.evaluation;
+  if (!e) return [];
+  const refs = e.sources.map(s => link(escape(s.note), s.url)).join(' · ');
+  if (e.role) return [`**资源用途** · ${escape(e.role)} ${refs}`, ''];
+  const lines = [`**评估指标** · ${refs}`, '', '| 指标 | 计分口径 |', '| --- | --- |'];
+  for (const row of e.rows) {
+    const names = row.metrics.map(id => link(metricTitle(definitions.get(id)), `metrics.md#metric-${id}`));
+    lines.push(`| ${names.join(' · ')} | ${escape(row.note)} |`);
+  }
+  return [...lines, ''];
+}
+
 export function renderBenchmarks(catalog) {
+  const definitions = new Map((catalog.metrics ?? []).map(m => [m.id, m]));
   const isRetrieval = d => d.tasks.includes('异常检索');
   const isUnderstanding = d => !isRetrieval(d) && d.tasks.some(task => ['异常解释', '异常推理', '视频问答', '基准评测'].includes(task));
   const groups = [
@@ -176,8 +231,8 @@ export function renderBenchmarks(catalog) {
     { id: 'understanding-data', title: '理解与推理', matches: isUnderstanding },
     { id: 'retrieval-data', title: '异常检索', matches: isRetrieval },
   ].map(group => ({ ...group, datasets: catalog.datasets.filter(group.matches).sort((a, b) => a.year - b.year || a.name.localeCompare(b.name)) })).filter(group => group.datasets.length);
-  const lines = ['# 异常理解 · 数据集与评测', '', '[论文年表](../llm4vad.md) · [方法比较](comparison.md) · [阅读路线](reading-guide.md)', '',
-    `${catalog.datasets.length} 个数据集与评测资源，按任务浏览。点击徽章进入论文或作者发布页。`, '',
+  const lines = ['# 异常理解 · 数据集与评测', '', '[论文年表](../llm4vad.md) · [方法比较](comparison.md) · [评估指标](metrics.md) · [阅读路线](reading-guide.md)', '',
+    `${catalog.datasets.length} 项资源 · ↑ 越高越好　↓ 越低越好`, '',
     groups.map(group => link(group.title, `#${group.id}`)).join(' · '), '',
     '<details>', '<summary>快速跳转</summary>', '',
     ...groups.map(group => `- **${group.title}**：${group.datasets.map(d => link(escape(d.name), `#dataset-${d.id}`)).join(' · ')}`), '', '</details>', ''];
@@ -192,12 +247,13 @@ export function renderBenchmarks(catalog) {
         : badge(venue, d.year, venueColors[venue] ?? '537A7A', paperUrl);
       const a = d.availability;
       const resource = {
-        available: ['下载', '537A7A'], partial: ['部分开放', 'A87938'], pending: ['待发布', '8A8A8A'], unverified: ['项目入口', '537A7A'],
+        available: ['下载', '537A7A'], partial: ['部分开放', 'A87938'], gated: ['需授权', '61638C'], pending: ['待发布', '8A8A8A'], unverified: ['项目入口', '537A7A'],
       }[a?.status ?? 'unverified'];
       lines.push(`<a id="dataset-${d.id}"></a>`, '', `### ${escape(d.name)}`, '',
-        `${publication} ${badge('Data', resource[0], resource[1], a?.evidence.url ?? d.links.website)}`, '',
+        `${publication} ${[badge('Data', resource[0], resource[1], a?.resources?.[0]?.url ?? a?.evidence.url ?? d.links.website), ...accessLinks(d)].join(' · ')}`, '',
         `> ${escape(d.description)}`, '',
         `**标注** · ${d.annotations.map(escape).join(' · ')}`, '');
+      lines.push(...evaluationLines(d, definitions));
       if (d.usageNote) lines.push(`**使用说明** · ${escape(d.usageNote)}`, '');
       if (d.thumbnail) {
         const f = d.thumbnail;
@@ -206,7 +262,7 @@ export function renderBenchmarks(catalog) {
           `*${f.caption ? `${escape(f.caption)} ` : ''}${escape(f.credit)} · ${link('图片来源', f.sourceUrl)}*`, '');
       }
       lines.push('<details>', '<summary>划分与相关工作</summary>', '', escape(d.protocol), '');
-      if (a?.note) lines.push(`获取：${escape(a.note)}`, '');
+      if (a?.note) lines.push(`获取 · ${escape(a.note)} ${link(a.verifiedAt + ' 核验', a.evidence.url)}`, '');
       if (d.composition?.baseDatasetIds?.length) lines.push(`基础数据：${d.composition.baseDatasetIds.map(id => link(escape(catalog.datasets.find(base => base.id === id).name), `#dataset-${id}`)).join(' · ')}`, '');
       if (papers.length) lines.push(`相关工作：${papers.map(paperRef).join(' · ')}`, '');
       const sources = [...new Set(d.sources.map(s => s.url))];
@@ -253,7 +309,7 @@ export function renderBibEntry(paper) {
 }
 
 export function renderBibliography(catalog) {
-  return `% Paper citations for Awesome Thinking with VAD. Verified ${catalog.updatedAt}.\n% Cite the original papers; see citations.md for version and source details.\n\n${catalog.papers.map(renderBibEntry).filter(Boolean).join('\n\n')}\n`;
+  return `% Paper citations for Awesome Thinking with VAD. Verified ${lastCheck(catalog.papers.map(p => p.citation), catalog.updatedAt)}.\n% Cite the original papers; see citations.md for version and source details.\n\n${catalog.papers.map(renderBibEntry).filter(Boolean).join('\n\n')}\n`;
 }
 
 export function renderCitations(catalog) {
@@ -264,7 +320,7 @@ export function renderCitations(catalog) {
     : p.citation.version === 'accepted' ? `${escape(p.citation.publication)} · 已录用`
     : p.citation.version === 'pending' ? `${escape(p.venue)} · 已录用，书目待补` : 'arXiv 预印本';
   const lines = ['# 论文引用 / Citations', '', '[论文年表](../llm4vad.md) · [更新记录](../CHANGELOG.md) · [查看完整 BibTeX](references.bib) · [下载 references.bib](https://raw.githubusercontent.com/2-mo/Awesome-Thinking-with-VAD/main/literature/references.bib)', '',
-    `${catalog.papers.length} 篇论文，${catalog.papers.length - pending} 条完整引用；其中 ${published} 条引用正式发表版本，${accepted} 条为会议已录用记录，${catalog.papers.length - published - accepted - pending} 条引用预印本。${pending ? `另有 ${pending} 篇已录用论文待补书目，暂不导出 BibTeX。` : ''}核验日期：${catalog.updatedAt}。`, '',
+    `${catalog.papers.length} 篇论文，${catalog.papers.length - pending} 条完整引用；其中 ${published} 条引用正式发表版本，${accepted} 条为会议已录用记录，${catalog.papers.length - published - accepted - pending} 条引用预印本。${pending ? `另有 ${pending} 篇已录用论文待补书目，暂不导出 BibTeX。` : ''}核验日期：${lastCheck(catalog.papers.map(p => p.citation), catalog.updatedAt)}。`, '',
     '复制下方单篇 BibTeX，或下载整库加入文献管理器。优先引用正式版本；尚未取得完整正式书目信息时，区分已录用记录与预印本。DOI 未核验时不填写；arXiv DOI 仅用于预印本，不代替会议／期刊 DOI。引用的是原始论文，不是本仓库。', '',
     '| 论文 | 引用版本 | DOI |', '| --- | --- | --- |'];
   for (const p of catalog.papers) {
@@ -300,6 +356,7 @@ if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.me
       ['literature/venues.md', renderVenueIndex(catalog)],
       ['literature/comparison.md', renderComparison(catalog)],
       ['literature/benchmarks.md', renderBenchmarks(catalog)],
+      ['literature/metrics.md', renderMetrics(catalog)],
       ['literature/reading-guide.md', renderGuides(catalog)],
       ['literature/citations.md', renderCitations(catalog)],
       ['literature/references.bib', renderBibliography(catalog)],

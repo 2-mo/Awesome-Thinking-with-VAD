@@ -134,9 +134,9 @@ export default function App() {
   }, [source, q, venue, year, cluster, task, dataset, code, sort, view]);
   const selected = paperById.get(state.paper);
   useEffect(() => {
-    const title = selected?.shortTitle ?? { map: "视觉异常理解研究线路图", papers: "论文库", saved: "收藏", datasets: "数据集" }[view];
+    const title = selected?.shortTitle ?? { map: "视觉异常理解研究线路图", papers: "论文库", saved: "收藏", datasets: state.metric ? "评估指标" : "数据集" }[view];
     document.title = `${title} · Thinking with VAD`;
-  }, [view, selected]);
+  }, [view, selected, state.metric]);
 
   return <div className={`app view-${view}`}>
     <a className="skip-link" href="#main">跳到主要内容</a>

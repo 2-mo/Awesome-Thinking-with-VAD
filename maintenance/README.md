@@ -32,9 +32,11 @@ The validator checks structure, URLs and semantic references locally. It does no
 
 ## Tasks, comparisons and datasets
 
-Use the controlled task vocabulary in `scripts/catalog.mjs`; method, training and scene labels belong in optional `tags`. Comparison dimensions are `outputs`, `training`, `inference`, `futureFrames` and `evaluation`. Each populated fact is `{ values: ["..."], evidence: { url, note } }`. Omit unverified dimensions; the generated table displays them as unverified. Do not infer training-free operation from a frozen backbone or future-frame restrictions from the word “online”.
+Use the controlled task vocabulary in `scripts/catalog.mjs`; method, training and scene labels belong in optional `tags`. Comparison dimensions are `outputs`, `training`, `inference`, `futureFrames` and `evaluation`. Each populated fact is `{ values: ["..."], evidence: { url, note } }`. Omit unverified dimensions. The table uses a dash for missing evidence and the reader hides those rows. Do not infer training-free operation from a frozen backbone or future-frame restrictions from the word “online”.
 
 Dataset records can omit `thumbnail`. If an image is supplied, local path, alt text, provenance and credit are all required. Register annotations and a source-grounded protocol independently of artwork; explicitly distinguish a paper/project entry from a verified data download. Record paper associations only when their source supports them.
+
+Use `availability.resources` for named file destinations and `gated` for resources that require authorization. Document the metric definition in `metrics` and the dataset-specific scoring rules in `evaluation.rows`. Use `evaluation.role` for a training set or knowledge source. Link the protocol or implementation and record the check date. See the [data schema](../data/README.md#评估指标).
 
 ## Preserve the research map
 
@@ -62,7 +64,7 @@ npm run check
 
 Use `npm install` when initially adding or deliberately updating dependencies; commit the lockfile. Use `npm ci` to reproduce the checked-in dependency set. `npm run dev` opens the development workflow, and `npm run preview` serves the production build locally.
 
-Do not hand-edit `literature/catalog.md`, `llm4vad.md`, `literature/venues.md`, `literature/comparison.md`, `literature/benchmarks.md`, `literature/reading-guide.md`, `literature/citations.md`, `literature/references.bib` or `docs/`. The build regenerates the seven Markdown indexes and the BibTeX library from the data and writes the Vite application to `docs/`. Include all generated outputs in your change. CI verifies the generated catalog, tests, TypeScript and production build, then rejects differences in the committed generated outputs.
+Do not hand-edit `literature/catalog.md`, `llm4vad.md`, `literature/venues.md`, `literature/comparison.md`, `literature/benchmarks.md`, `literature/metrics.md`, `literature/reading-guide.md`, `literature/citations.md`, `literature/references.bib` or `docs/`. The build regenerates the Markdown indexes and the BibTeX library from the data and writes the Vite application to `docs/`. Include all generated outputs in your change. CI verifies the generated catalog, tests, TypeScript and production build, then rejects differences in the committed generated outputs.
 
 In a pull request, state which research claims changed, link their evidence, explain uncertainty, and report validation. Keep existing GitHub Pages deployment from the committed `docs/` folder; this contribution workflow does not change repository Pages settings or add a publishing workflow.
 

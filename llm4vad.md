@@ -1,8 +1,8 @@
 # 异常理解 · 论文年表
 
-[按创新思路阅读](literature/catalog.md) · [方法比较](literature/comparison.md) · [数据集与评测](literature/benchmarks.md) · [阅读路线](literature/reading-guide.md) · [按会议查找](literature/venues.md) · [研究地图](https://2-mo.github.io/Awesome-Thinking-with-VAD/)
+[按创新思路阅读](literature/catalog.md) · [方法比较](literature/comparison.md) · [数据集与评测](literature/benchmarks.md) · [评估指标](literature/metrics.md) · [阅读路线](literature/reading-guide.md) · [按会议查找](literature/venues.md) · [研究地图](https://2-mo.github.io/Awesome-Thinking-with-VAD/)
 
-更新：2026-12-24 · 145 篇论文 · 7 个方法方向。
+更新：2026-12-31 · 145 篇论文 · 7 个方法方向。
 
 聚焦异常解释、推理、证据定位与理解评估，以及直接支撑这些目标的语义表征方法。会议与年份采用已核验的正式发表信息；未确认录用的论文保留 arXiv。
 
@@ -372,6 +372,7 @@
 #### IAD-R1: Reinforcing Consistent Reasoning in Industrial Anomaly Detection
 
 [![AAAI](https://img.shields.io/badge/AAAI-2026-000080)](<https://ojs.aaai.org/index.php/AAAI/article/view/37588>)
+[![Code](https://img.shields.io/github/stars/Yanhui-Lee/IAD-R1?style=social&label=Code&logo=github)](<https://github.com/Yanhui-Lee/IAD-R1>)
 
 [论文](<https://ojs.aaai.org/index.php/AAAI/article/view/37588>) · [阅读笔记](<literature/catalog.md#paper-iad-r1>) · [引用 / BibTeX](<literature/citations.md#cite-iad-r1>)
 
@@ -1855,6 +1856,7 @@ Evaluations and Datasets · [论文](<https://neurips.cc/virtual/2026/poster/139
 #### A2Seek: Towards Reasoning-Centric Benchmark for Aerial Anomaly Understanding
 
 [![NeurIPS](https://img.shields.io/badge/NeurIPS-2025-2DB55D)](<https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html>)
+[![Code](https://img.shields.io/github/stars/2-mo/A2Seek?style=social&label=Code&logo=github)](<https://github.com/2-mo/A2Seek>)
 [![Project](https://img.shields.io/badge/Project-Website-537A7A)](<https://2-mo.github.io/A2Seek/>)
 
 Datasets and Benchmarks · [论文](<https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html>) · [阅读笔记](<literature/catalog.md#paper-a2seek>) · [引用 / BibTeX](<literature/citations.md#cite-a2seek>)
@@ -2199,6 +2201,7 @@ Datasets and Benchmarks · [论文](<https://proceedings.neurips.cc/paper_files/
 #### Abductive Ego-View Accident Video Understanding for Safe Driving Perception
 
 [![CVPR](https://img.shields.io/badge/CVPR-2024-1E90FF)](<https://doi.org/10.1109/cvpr52733.2024.02080>)
+[![Project](https://img.shields.io/badge/Project-Website-537A7A)](<https://github.com/aminKMT/MM-AU-Accident-Video>)
 
 [论文](<https://doi.org/10.1109/cvpr52733.2024.02080>) · [阅读笔记](<literature/catalog.md#paper-adversa-sd>) · [引用 / BibTeX](<literature/citations.md#cite-adversa-sd>)
 

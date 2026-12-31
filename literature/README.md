@@ -1,6 +1,6 @@
 # 文献阅读 / Literature
 
-[会议与期刊论文](../README.zh-CN.md#会议论文) · [研究线路图](https://2-mo.github.io/Awesome-Thinking-with-VAD/) · [方法比较](comparison.md) · [数据集与评测](benchmarks.md) · [引用导出](citations.md) · [BibTeX](references.bib)
+[会议与期刊论文](../README.zh-CN.md#会议论文) · [研究线路图](https://2-mo.github.io/Awesome-Thinking-with-VAD/) · [方法比较](comparison.md) · [数据集与评测](benchmarks.md) · [评估指标](metrics.md) · [引用导出](citations.md) · [BibTeX](references.bib)
 
 [背景综述](../research/README.md#背景综述)提供 TNNLS 视频异常检测综述及领域演进阅读入口。
 

@@ -38,8 +38,21 @@ export function useReader() {
     if (push) {
       const scrollTop = document.querySelector(".scroll-list")?.scrollTop;
       const back = parent ? location.pathname + routeSearch(parent) : previous;
-      if (scrollTop !== undefined || back !== current) history.replaceState({ ...history.state, scrollTop }, "", back);
-      history.pushState({ openedPaper: !!next.paper, scrollTop: next.paper ? scrollTop : 0 }, "", url);
+      // A dataset or metric can be opened from deep inside an expanded paper.
+      const dialog = state.paper && document.querySelector<HTMLDialogElement>("dialog.paper-dialog[open]");
+      const reading = dialog ? {
+        id: state.paper, top: dialog.scrollTop, link: routeSearch(next),
+        expanded: Array.from(dialog.querySelectorAll("details"), section => section.open),
+      } : undefined;
+      if (reading || scrollTop !== undefined || back !== current) {
+        history.replaceState({ ...history.state, scrollTop, reading }, "", back);
+      }
+      const fromList = state.view === "datasets" && !state.metric;
+      const origin = reading ? "paper" : fromList ? "datasets" : null;
+      history.pushState({
+        openedPaper: !!next.paper, scrollTop: next.paper ? scrollTop : 0,
+        metricOrigin: next.metric ? origin : null,
+      }, "", url);
     } else {
       const commit = () => {
         history.replaceState(next.paper ? history.state : { scrollTop: 0 }, "", url);

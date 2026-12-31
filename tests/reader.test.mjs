@@ -93,8 +93,15 @@ test('old links and new reading states round trip and ignore invalid IDs', () =>
     { q: 'Anom-π', cluster: 'evidence', paper: 'anom-pi', line: 'reasoning', year: '2026', venue: 'ICML' },
     { view: 'papers', dataset: 'ucf-crime', sort: 'oldest', code: true },
     { view: 'datasets', task: '异常检测', resource: 'ucf-crime', availability: 'available' },
+    { view: 'datasets', availability: 'gated', resource: 'expert-ad' },
+    { view: 'datasets', metric: 'all' },
+    ...catalog.metrics.map(m => ({ view: 'datasets', metric: m.id })),
     { view: 'saved', sort: 'name' }, { focus: 'vadclip' },
   ]) assert.deepEqual(parse(routeSearch({ ...home, ...state })), { ...home, ...state });
+  assert.equal(parse('?view=datasets&metric=invalid&resource=a2seek-data').resource, 'a2seek-data');
+  assert.equal(parse('?view=datasets&metric=invalid').metric, '');
+  assert.equal(parse('?view=datasets&metric=ap&resource=a2seek-data').resource, '');
+  assert.equal(parse('?view=papers&metric=ap').metric, '');
   assert.equal(resumeReading(parse('?paper=anom-pi'), 'anom-pi', atlas).focus, 'anom-pi');
   assert.equal(resumeReading(parse('?paper=anom-pi&cluster=evidence'), 'anom-pi', atlas).focus, '');
 });

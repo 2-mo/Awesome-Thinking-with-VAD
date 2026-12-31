@@ -1,6 +1,6 @@
 # 视觉异常理解：数据维护
 
-`catalog.json` 是网页、[创新目录](../literature/catalog.md)、[论文年表](../llm4vad.md)、[发表索引](../literature/venues.md)、[方法比较](../literature/comparison.md)、[数据集与评测](../literature/benchmarks.md)、[阅读路线](../literature/reading-guide.md)和[引用导出](../literature/citations.md)的共同数据源，类型定义见 `src/types.ts`。当前数量与更新时间由生成的年表展示。
+`catalog.json` 是网页、[创新目录](../literature/catalog.md)、[论文年表](../llm4vad.md)、[发表索引](../literature/venues.md)、[方法比较](../literature/comparison.md)、[数据集与评测](../literature/benchmarks.md)、[评估指标](../literature/metrics.md)、[阅读路线](../literature/reading-guide.md)和[引用导出](../literature/citations.md)的共同数据源，类型定义见 `src/types.ts`。当前数量与更新时间由生成的年表展示。
 
 ## 收录范围
 
@@ -35,7 +35,7 @@ WACV、Findings 与 workshop 论文在 README 的“其他论文”分类展示�
 
 道路事故预测／提前预警按论文实际任务使用 `异常预判`，并核对预测时点、可见帧范围与预测目标。工业图像问答按实际贡献使用异常解释、异常推理等任务及具体场景标签，不标为 `视频问答`；扩展受控任务词表时同步修改类型、校验器和生成器。
 
-可选 `comparison` 分为 `outputs`（输出／评测对象）、`training`（训练与适配）、`inference`（运行设置）、`futureFrames`（未来帧访问）、`evaluation`（验证方式）。每项格式为 `{ values: ["内容"], evidence: { url, note } }`，须有针对该维度的一手依据。未核验就省略该项，生成表显示“待核验”。基准论文可记录其评测对象，不假装它是统一输出模型；冻结主模型不等于全流程无需训练，流式标签不自动证明严格无未来帧访问。
+可选 `comparison` 分为 `outputs`（输出／评测对象）、`training`（训练与适配）、`inference`（运行设置）、`futureFrames`（未来帧访问）、`evaluation`（验证方式）。每项格式为 `{ values: ["内容"], evidence: { url, note } }`，须有针对该维度的一手依据。未核验就省略该项，生成表以横线表示，网页隐藏缺项。基准论文可记录其评测对象，不假装它是统一输出模型；冻结主模型不等于全流程无需训练，流式标签不自动证明严格无未来帧访问。
 
 `limitation` 暂保留兼容字段名，统一展示为“阅读关注”，不冒充实验确认的缺陷。
 
@@ -76,12 +76,19 @@ WACV、Findings、workshop 及编辑移出主图的论文保留在文献索引�
 
 论文可用 `contribution: { kind, evidence: { url, note } }` 标注贡献类型：`resource` 表示以数据集、benchmark 或评测协议为主，`hybrid` 表示同时提出方法与数据／基准；省略时按方法显示。此标注依据论文实际贡献，与研究线路、发表分轨分别维护，不能由 `datasetIds` 非空、使用了某个数据集或题名含 Bench 自动推断。基准中用于比较的常规基线不单独算作方法贡献。线路图以圆形、空心方形、方框内圆点分别表示三类，详情保留判定来源。
 
-数据集的性质与开放情况可分别记录，旧条目允许暂时省略；未确认开放时，卡片只提供“项目入口”：
+数据集的性质与开放情况可分别记录，旧条目允许暂时省略；未确认开放时只链接项目或原论文。
 
 - `composition: { kind, note, evidence, baseDatasetIds? }`：`kind` 为 `original`（原始数据）、`annotation`（扩展标注）、`resplit`（重新划分）或 `mixed`（混合数据）。`note` 说明组成与新增内容，`evidence: { url, note }` 提供依据；可选 `baseDatasetIds` 只引用目录内其他数据集，不得引用自身。
-- `availability: { status, note, evidence, verifiedAt }`：`status` 为 `available`（已开放）、`partial`（部分开放）、`pending`（待发布）或 `unverified`（待核验）。说明具体可用资源与限制，附作者来源及有效 `YYYY-MM-DD` 核验日期；论文发表或项目页面存在不自动等于数据已开放。
+- `availability: { status, note, evidence, verifiedAt }`：`status` 为 `available`（已开放）、`partial`（部分开放）、`gated`（需授权）、`pending`（待发布）或 `unverified`（待核验）。说明具体可用资源与限制，附作者来源及有效 `YYYY-MM-DD` 核验日期；论文发表或项目页面存在不自动等于数据已开放。
 
-生成的数据集索引沿用论文卡片的标题、徽章、摘要和原图结构，按异常检测、理解与推理、异常检索分组。正文只展示简介、精简标注、可用原图与必要的 `usageNote`；该可选短句用于说明实际影响获取或复现的限制。协议、基础数据、相关论文与来源入口收在折叠区，完整核验记录仍维护在 JSON 中。期刊徽章只显示刊名，年份另列。
+可在 `availability.resources` 填写作者发布的具名入口 `[{ label, url }]`，例如标注库和独立视频库。仅已开放、部分开放或需授权的资源可填写。项目首页仍保留在 `links.website`。标注开放但视频需另取时写明范围。`usageNote` 仅记录影响复现的版本或访问限制。
+
+### 评估指标
+
+- `metrics[]` 维护稳定的 `id`、展示名 `name`、分组 `group`、方向 `direction`（`higher` / `lower`）、定义 `meaning`、比较条件 `caveat` 与原始依据 `evidence`。同名异义的指标分配独立 ID。
+- `datasets[].evaluation.rows[]` 以 `metrics` 数组引用指标 ID，用 `note` 标明评测对象、阈值、可见范围或聚合方式。仅作训练或知识来源时改填 `evaluation.role`。两种记录都附 `sources` 与 `verifiedAt`。
+- 数据集的评测示例只描述所引协议。单篇论文实际报告的结果口径另写入 `papers[].comparison.evaluation`，用该论文或评测代码举证。实现与符号易混时固定代码版本，例如 A2Seek 的 `a2-apc`。
+- `npm run generate` 同步 [指标文档](../literature/metrics.md) 和 [数据集卡片](../literature/benchmarks.md)。`npm run check` 验证指标引用、访问状态及文档内链。
 
 数据集可先登记文字记录，再补图片。可选 `thumbnail` 一旦提供，就需要本地 `/datasets/` 或已有 `assets/papers/` 路径、替代文本、原图来源和作者署名；使用作者的数据样例、标注示意或基准概览，避免纯方法框架图。卡片使用 `../public/datasets/` 或 `../assets/papers/` 相对路径，兼容 GitHub Markdown；可选 `caption` 简短说明图意。新增图像遵循 [图片来源记录](../public/datasets/README.md)。
 

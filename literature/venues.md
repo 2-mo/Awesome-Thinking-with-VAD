@@ -1,6 +1,6 @@
 # 异常理解 · 发表索引
 
-更新：2026-12-24。从 [结构化目录](../data/catalog.json) 自动生成；年份链接进入当前核验年表。
+更新：2026-12-31。从 [结构化目录](../data/catalog.json) 自动生成；年份链接进入当前核验年表。
 
 | 发表场所 | 篇数 | 年份 | 历史笔记 |
 | --- | ---: | --- | --- |
@@ -15,7 +15,7 @@
 | ICML | 6 | [2026](../llm4vad.md#year-2026-icml) · [2025](../llm4vad.md#year-2025-icml) | [旧笔记](../archive/venues/icml.md) |
 | ICCV | 4 | [2025](../llm4vad.md#year-2025-iccv) · [2023](../llm4vad.md#year-2023-iccv) | [旧笔记](../archive/venues/iccv.md) |
 | TIP | 4 | [2025](../llm4vad.md#year-2025-tip) · [2024](../llm4vad.md#year-2024-tip) | [期刊笔记](../archive/journals/tip.md) |
-| TCSVT | 3 | [2026](../llm4vad.md#year-2026-tcsvt) · [2024](../llm4vad.md#year-2024-tcsvt) | [期刊笔记](../archive/journals/tcsvt.md) |
+| TCSVT | 3 | [2026](../llm4vad.md#year-2026-tcsvt) · [2024](../llm4vad.md#year-2024-tcsvt) | — |
 | ACL | 2 | [2026](../llm4vad.md#year-2026-acl) · [2025](../llm4vad.md#year-2025-acl) | — |
 | IJCV | 1 | [2026](../llm4vad.md#year-2026-ijcv) | [期刊笔记](../archive/journals/ijcv.md) |
 | IJCAI | 1 | [2026](../llm4vad.md#year-2026-ijcai) | [旧笔记](../archive/venues/ijcai.md) |

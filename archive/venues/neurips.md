@@ -4,7 +4,7 @@
 
 ## Quick Navigation
 
-- 2025: [A2Seek](#-a2seek-towards-reasoning-centric-benchmark-for-aerial-anomaly-understanding)（无人机推理）、 [FrameShield](#-frameshield-adversarially-robust-video-anomaly-detection)（对抗鲁棒）、 [Single-Frame Supervision](#-generalizing-single-frame-supervision-to-event-level-understanding-for-video-anomaly-detection)（单帧监督）、 [VADTree](#-vadtree-explainable-training-free-video-anomaly-detection-via-hierarchical-granularity-aware-tree)（层次感知）、 [PANDA](#-panda-towards-generalist-video-anomaly-detection-via-detective-like-agent)（Agent工具调用）、 [Interactive Anomaly Detection](#-interactive-anomaly-detection-for-articulated-objects-via-motion-anticipation)（交互式检测）、 [MoniTor](#-monitor-exploiting-large-language-models-with-instruction-for-online-video-anomaly-detection)（LLM在线检测）
+- 2025: [A2Seek](#-a2seek-towards-reasoning-centric-benchmark-for-aerial-anomaly-understanding)（无人机推理）、 [FrameShield](#%EF%B8%8F-frameshield-adversarially-robust-video-anomaly-detection)（对抗鲁棒）、 [Single-Frame Supervision](#-generalizing-single-frame-supervision-to-event-level-understanding-for-video-anomaly-detection)（单帧监督）、 [VADTree](#-vadtree-explainable-training-free-video-anomaly-detection-via-hierarchical-granularity-aware-tree)（层次感知）、 [PANDA](#-panda-towards-generalist-video-anomaly-detection-via-detective-like-agent)（Agent工具调用）、 [Interactive Anomaly Detection](#-interactive-anomaly-detection-for-articulated-objects-via-motion-anticipation)（交互式检测）、 [MoniTor](#-monitor-exploiting-large-language-models-with-instruction-for-online-video-anomaly-detection)（LLM在线检测）
 - 2024: [MSAD](#-msad-advancing-video-anomaly-detection---a-concise-review-and-a-new-dataset)（数据集+综述）、 [HAWK](#-hawk-learning-to-understand-open-world-video-anomalies)（VLM+运动模态）、 [MDVAD](#-mdvad-towards-multi-domain-learning-for-generalizable-video-anomaly-detection)（多域泛化）、 [Dual-Space](#-beyond-euclidean-dual-space-representation-learning-for-weakly-supervised-video-violence-detection)（双曲空间）
 - 2023: _TBD_
 
@@ -18,7 +18,7 @@
 ### 基于大模型
 
 #### 🚁 A2Seek: Towards Reasoning-Centric Benchmark for Aerial Anomaly Understanding
-Chongqing University of Posts and Telecommunications | `UAV` `Reasoning Benchmark` `LLM` | [[ArXiv]](https://arxiv.org/pdf/2505.21962) [[Project]](https://hayneyday.github.io/A2Seek/)
+Chongqing University of Posts and Telecommunications | `UAV` `Reasoning Benchmark` `LLM` | [[ArXiv]](https://arxiv.org/pdf/2505.21962) [[Project]](https://2-mo.github.io/A2Seek/) [[Code]](https://github.com/2-mo/A2Seek) [[Hugging Face]](https://huggingface.co/datasets/tiu2mo/A2Seek) [[Videos]](https://huggingface.co/datasets/tiu2mo/A2Seek-Videos) [[评估指标]](../../literature/benchmarks.md#dataset-a2seek-data)
 
 > 面向无人机视角的推理中心型异常理解基准，利用大模型进行空中场景的复杂推理与异常判别，为 UAV 视频异常检测提供标准化评测。
 

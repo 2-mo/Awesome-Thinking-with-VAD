@@ -12,6 +12,7 @@ import PaperFigure from "./PaperFigure";
 import PaperNavigation from "./PaperNavigation";
 import { CopyButton, SaveButton } from "./controls";
 import { Icon } from "./Icons";
+import { AccessLinks, DatasetEvaluation, DatasetLink } from "./DatasetEvaluation";
 
 const comparisonLabels = {
   outputs: "输出与评测对象", training: "训练与适配", inference: "运行设置",
@@ -20,20 +21,22 @@ const comparisonLabels = {
 const contribution = { method: "方法", resource: "数据或基准", hybrid: "方法与数据" };
 const versions = { published: "正式发表", accepted: "已录用", pending: "已录用，书目待补", preprint: "预印本" };
 
-function Evidence({ paper }: { paper: (typeof notes.papers)[number] }) {
+function Evidence({ paper, reader }: { paper: (typeof notes.papers)[number]; reader: Reader }) {
   const datasets = resources.filter(d => paper.datasetIds.includes(d.id));
   return <>
     {paper.comparison && <details><summary>方法设置与评测</summary>
       <dl className="facts">{Object.entries(comparisonLabels).map(([key, label]) => {
         const fact = paper.comparison?.[key as keyof typeof comparisonLabels];
-        return <div key={key}><dt>{label}</dt><dd>{fact
-          ? <a href={fact.evidence.url} title={fact.evidence.note} target="_blank" rel="noreferrer">{fact.values.join("；")}</a>
-          : "待核验"}</dd></div>;
+        return fact && <div key={key}><dt>{label}</dt><dd>
+          <a href={fact.evidence.url} title={fact.evidence.note} target="_blank" rel="noreferrer">{fact.values.join(" · ")}</a>
+        </dd></div>;
       })}</dl>
     </details>}
     {!!datasets.length && <details><summary>数据与评测资源 · {datasets.length}</summary>
       {datasets.map(d => <div key={d.id}>
-        <h4><a href={d.links.website} target="_blank" rel="noreferrer">{d.name} ↗</a></h4>
+        <h4><DatasetLink reader={reader} resource={d.id}>{d.name} →</DatasetLink></h4>
+        <div className="dataset-quick"><AccessLinks data={d} includeProject /></div>
+        <DatasetEvaluation data={d} reader={reader} />
         {d.composition && <p>{datasetKinds[d.composition.kind]} · {d.composition.note}</p>}
         {d.availability && <p><a href={d.availability.evidence.url} target="_blank" rel="noreferrer">{availability[d.availability.status]}</a> · {d.availability.note}</p>}
         <p>{d.protocol}</p>
@@ -63,6 +66,16 @@ export default function PaperReader({ reader, store, paper }: { reader: Reader; 
   }, []);
   useLayoutEffect(() => {
     const el = dialog.current!;
+    const saved = history.state?.reading;
+    if (saved?.id === paper.id) {
+      el.querySelectorAll("details").forEach((section, i) => { section.open = !!saved.expanded?.[i]; });
+      el.scrollTop = saved.top;
+      const link = Array.from(el.querySelectorAll("a")).find(a => a.getAttribute("href") === saved.link);
+      if (link) {
+        link.focus({ preventScroll: true });
+        return;
+      }
+    }
     el.scrollTop = 0;
     el.querySelector("h2")?.focus({ preventScroll: true });
   }, [paper]);
@@ -118,7 +131,7 @@ export default function PaperReader({ reader, store, paper }: { reader: Reader; 
           </>}
           <a target="_blank" rel="noreferrer" href={`${REPO}/blob/main/literature/citations.md#cite-${paper.id}`}>引用记录与版本来源 ↗</a>
         </details>
-        <Evidence paper={content} />
+        <Evidence paper={content} reader={reader} />
       </article>
     </div>
   </dialog>;

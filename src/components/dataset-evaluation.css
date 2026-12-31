@@ -1,0 +1,19 @@
+.evaluation { padding: 12px 0 10px; border-bottom: 1px solid var(--line); line-height: 1.65; font-size: 14px; }
+.evaluation-head, .evaluation-links, .evaluation-row dt { display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 12px; }
+.evaluation-head { justify-content: space-between; margin-bottom: 6px; }
+.evaluation-links { font-size: 12px; color: var(--sub); }
+.evaluation a { display: inline-block; padding: 2px 0; min-height: 25px; text-decoration: none; }
+.evaluation a:hover { text-decoration: underline; }
+.evaluation-row { display: grid; grid-template-columns: minmax(148px, 27%) 1fr; gap: 0 18px; padding: 4px 0; }
+.evaluation-row dd { padding-top: 2px; }
+.evaluation-row dt { color: var(--accent); font-size: 13px; font-weight: 620; }
+.evaluation-row dt a { white-space: nowrap; }
+.reader-text .evaluation { padding: 10px 14px; margin: 12px 0; border: none; border-radius: 8px; background: var(--soft); }
+.reader-text .evaluation-row { display: block; }
+.reader-text .evaluation-links a { color: var(--sub); }
+.reader-text .dataset-quick { gap: 2px 15px; }
+@media (max-width: 760px) {
+  .evaluation-row { display: block; }
+  .evaluation-links { gap: 0 9px; }
+  .evaluation-head strong { margin-right: 8px; }
+}

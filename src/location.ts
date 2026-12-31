@@ -7,13 +7,13 @@ export const views = ["map", "papers", "datasets", "saved"] as const;
 export type View = typeof views[number];
 export type PageState = Filters & {
   view: View; paper: string; focus: string; sort: SortOrder; line: string; guide: string;
-  resource: string; availability: string;
+  resource: string; availability: string; metric: string;
 };
 export const home: PageState = {
   ...clearFilters, view: "map", paper: "", focus: "", sort: "recent", line: "", guide: "",
-  resource: "", availability: "",
+  resource: "", availability: "", metric: "",
 };
-export function readLocation(search: string, atlas: Pick<Atlas, "datasets" | "guides" | "clusters" | "papers">): PageState {
+export function readLocation(search: string, atlas: Pick<Atlas, "datasets" | "guides" | "clusters" | "papers" | "metricIds">): PageState {
   const params = new URLSearchParams(search);
   const get = (key: string) => params.get(key) || "";
   const view = views.find(v => v === get("view")) ?? "map";
@@ -31,9 +31,11 @@ export function readLocation(search: string, atlas: Pick<Atlas, "datasets" | "gu
     return route;
   }
   if (view === "datasets") {
+    const metric = get("metric");
+    if (metric === "all" || atlas.metricIds.includes(metric)) return { ...route, metric };
     if (["异常检测", "理解与推理", "异常检索"].includes(get("task"))) route.task = get("task");
     route.resource = datasets.find(d => d.id === get("resource"))?.id ?? "";
-    if (["available", "partial", "pending", "unverified"].includes(get("availability"))) {
+    if (["available", "partial", "gated", "pending", "unverified"].includes(get("availability"))) {
       route.availability = get("availability");
     }
     return route;

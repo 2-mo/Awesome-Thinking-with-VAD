@@ -75,7 +75,24 @@ export interface Paper {
   };
   figurePending?: { note: string; sources: Source[]; verifiedAt: string };
 }
+export interface Metric {
+  id: string;
+  name: string;
+  group: string;
+  direction: "higher" | "lower";
+  meaning: string;
+  caveat: string;
+  evidence: Source;
+}
+export type Evaluation = {
+  sources: Source[];
+  verifiedAt: string;
+} & (
+  | { rows: { metrics: string[]; note: string }[]; role?: never }
+  | { role: string; rows?: never }
+);
 export interface Dataset {
+  evaluation?: Evaluation;
   composition?: {
     kind: "original" | "annotation" | "resplit" | "mixed";
     note: string;
@@ -83,7 +100,8 @@ export interface Dataset {
     baseDatasetIds?: string[];
   };
   availability?: {
-    status: "available" | "partial" | "pending" | "unverified";
+    status: "available" | "partial" | "gated" | "pending" | "unverified";
+    resources?: { label: string; url: string }[];
     note: string;
     evidence: Source;
     verifiedAt: string;
@@ -140,6 +158,7 @@ export interface Catalog {
   clusters: Cluster[];
   papers: Paper[];
   datasets: Dataset[];
+  metrics: Metric[];
   relations: Relation[];
   guides: Guide[];
 }

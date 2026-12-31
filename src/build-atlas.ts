@@ -54,6 +54,7 @@ export function buildAtlas(catalog: Catalog) {
   return {
     width, height, years, plotBounds, routeLabels, legend, mountains, lines, stations: stops, levels,
     updatedAt: catalog.updatedAt, papers,
+    metricIds: catalog.metrics.map(m => m.id),
     clusters: catalog.clusters.map(({ id, name, nameEn, color, question, branchOf }) =>
       ({ id, name, nameEn, color, question, branchOf })),
     datasets: catalog.datasets.map(({ id, name }) => ({ id, name })),
@@ -62,6 +63,11 @@ export function buildAtlas(catalog: Catalog) {
 }
 export type Atlas = ReturnType<typeof buildAtlas>;
 
+
+// Reader cards need the verified links, not the full editorial archive or artwork.
+export function buildDatasets(catalog: Catalog) {
+  return catalog.datasets.map(({ sources, thumbnail, ...item }) => item);
+}
 
 export function buildNotes(catalog: Catalog) {
   const papers = catalog.papers.map(p => {

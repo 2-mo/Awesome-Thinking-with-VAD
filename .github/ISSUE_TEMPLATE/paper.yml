@@ -1,29 +1,21 @@
 name: Recommend a paper / 推荐论文
-description: Suggest directly relevant anomaly understanding research.
+description: Suggest work on visual anomaly understanding.
 title: "[Paper] "
 body:
   - type: input
-    id: title
-    attributes:
-      label: Paper title / 论文题名
-    validations:
-      required: true
-  - type: textarea
     id: sources
     attributes:
-      label: Primary sources and publication status / 一手来源与发表状态
-      description: Link the paper and official proceedings or author page. Separate confirmed publication from submission.
+      label: Paper URL / 论文链接
+      placeholder: https://arxiv.org/abs/...
     validations:
       required: true
-  - type: textarea
+  - type: input
     id: relevance
     attributes:
-      label: Relevance and contribution / 收录理由与创新
-      description: Explain how the work supports anomaly understanding, explanation, reasoning, evidence localization or evaluation.
+      label: Why include it? / 一句话推荐理由
     validations:
       required: true
   - type: textarea
     id: versions
     attributes:
-      label: Related versions and resources / 相关版本与资源
-      description: Mention existing entries, extensions, code or data. Distinguish released resources from placeholders.
+      label: Related versions, code or data / 其他版本、代码或数据

@@ -2,7 +2,7 @@
 
 这是从结构化数据生成的精选核验目录，并非完整文献综述。原仓库的会议笔记作为额外资料保留，尚未全面复核，不应视作本目录的核验条目。
 
-数据更新时间：2026-12-24 · 145 篇论文。另见 [按年份阅读](../llm4vad.md)、[发表索引](venues.md)、[阅读路线](reading-guide.md)与[引用导出](citations.md)。
+数据更新时间：2026-12-31 · 145 篇论文。另见 [按年份阅读](../llm4vad.md)、[发表索引](venues.md)、[阅读路线](reading-guide.md)与[引用导出](citations.md)。
 
 ## Core research / 核心研究
 
@@ -55,7 +55,7 @@
 - 任务：异常解释、视频问答
 - 核心启示：异常理解不仅需要外观，也需要动作变化与交互。
 - 阅读关注：开放场景能力如何随数据来源和问题类型变化？
-- 核验：2026-09-29；[来源 1](<https://arxiv.org/abs/2405.16886>) · [来源 2](<https://github.com/jqtangust/hawk/blob/main/README.md>)
+- 核验：2026-12-31；[来源 1](<https://arxiv.org/abs/2405.16886>) · [来源 2](<https://github.com/jqtangust/hawk/blob/main/README.md>)
 
 <a id="paper-anomize"></a>
 
@@ -226,7 +226,7 @@
 - 方法与场景标签：视频文本检索、视频音频检索、异常采样
 - 核心启示：详细文本或同步音频能将异常分析扩展到具体事件的检索。
 - 阅读关注：检索目标是完整未裁剪视频，查询相关片段的占比如何影响匹配？
-- 核验：2026-10-01；[来源 1](<https://arxiv.org/html/2307.12545v2>) · [来源 2](<https://github.com/Roc-Ng/VAR>) · [来源 3](<https://api.crossref.org/works/10.1109/tip.2024.3374070>)
+- 核验：2026-12-31；[来源 1](<https://arxiv.org/html/2307.12545v2>) · [来源 2](<https://github.com/Roc-Ng/VAR>) · [来源 3](<https://api.crossref.org/works/10.1109/tip.2024.3374070>)
 
 <a id="paper-ewad"></a>
 
@@ -914,7 +914,7 @@
 - 任务：异常检测、异常解释、视频问答
 - 核心启示：长视频 VAU 要同时处理采样与多粒度语义。
 - 阅读关注：聚焦异常的采样是否保留充分的前因后果？
-- 核验：2026-09-29；[来源 1](<https://arxiv.org/abs/2412.06171>) · [来源 2](<https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Holmes-VAU_Towards_Long-term_Video_Anomaly_Understanding_at_Any_Granularity_CVPR_2025_paper.pdf>)
+- 核验：2026-12-31；[来源 1](<https://arxiv.org/abs/2412.06171>) · [来源 2](<https://openaccess.thecvf.com/content/CVPR2025/papers/Zhang_Holmes-VAU_Towards_Long-term_Video_Anomaly_Understanding_at_Any_Granularity_CVPR_2025_paper.pdf>)
 
 <a id="paper-eventvad"></a>
 
@@ -974,7 +974,7 @@
 - 任务：异常检测、异常定位、异常解释
 - 核心启示：监控理解需要把事件语义和发生时间一起标注。
 - 阅读关注：通用视频语言模型迁移至长监控视频时，哪些任务最受背景和时长影响？
-- 核验：2026-09-29；[来源 1](<https://openaccess.thecvf.com/content/CVPR2024/html/Yuan_Towards_Surveillance_Video-and-Language_Understanding_New_Dataset_Baselines_and_Challenges_CVPR_2024_paper.html>) · [来源 2](<https://xuange923.github.io/Surveillance-Video-Understanding>)
+- 核验：2026-12-31；[来源 1](<https://openaccess.thecvf.com/content/CVPR2024/html/Yuan_Towards_Surveillance_Video-and-Language_Understanding_New_Dataset_Baselines_and_Challenges_CVPR_2024_paper.html>) · [来源 2](<https://xuange923.github.io/Surveillance-Video-Understanding>)
 
 <a id="paper-vadtree"></a>
 
@@ -1100,7 +1100,7 @@
 - 方法与场景标签：场景依赖异常、前后向预测
 - 核心启示：同一种行为的异常性取决于场景；预测未来异常需要结合事件动态与场景条件。
 - 阅读关注：检测与预判以预测误差为依据，尚不输出自然语言原因解释。
-- 核验：2026-10-04；[来源 1](<https://openaccess.thecvf.com/content/CVPR2023/papers/Cao_A_New_Comprehensive_Benchmark_for_Semi-Supervised_Video_Anomaly_Detection_and_CVPR_2023_paper.pdf>) · [来源 2](<https://campusvad.github.io/>)
+- 核验：2026-12-31；[来源 1](<https://openaccess.thecvf.com/content/CVPR2023/papers/Cao_A_New_Comprehensive_Benchmark_for_Semi-Supervised_Video_Anomaly_Detection_and_CVPR_2023_paper.pdf>) · [来源 2](<https://campusvad.github.io/>)
 
 <a id="paper-scene-dependent-vaa"></a>
 
@@ -1236,7 +1236,7 @@
 - 任务：异常检测、异常定位、空间定位、基准评测
 - 核心启示：把道路异常从单一分数推进到“何时、何处、什么事件”，为后续事故理解提供细粒度证据。
 - 阅读关注：DoTA 的时空和类别标注不等同于原因解释；预测式检测也不等同于发生前预警。正式 TPAMI 卷期为 2023 年 1 月。
-- 核验：2026-10-04；[来源 1](<https://vision.soic.indiana.edu/papers/dota2022pami.pdf>) · [来源 2](<https://api.crossref.org/works/10.1109/tpami.2022.3150763>) · [来源 3](<https://github.com/MoonBlvd/Detection-of-Traffic-Anomaly>)
+- 核验：2026-12-31；[来源 1](<https://vision.soic.indiana.edu/papers/dota2022pami.pdf>) · [来源 2](<https://api.crossref.org/works/10.1109/tpami.2022.3150763>) · [来源 3](<https://github.com/MoonBlvd/Detection-of-Traffic-Anomaly>)
 
 <a id="paper-where-what"></a>
 
@@ -1358,7 +1358,7 @@
 
 ### A2Seek: Towards Reasoning-Centric Benchmark for Aerial Anomaly Understanding
 
-**2025 · NeurIPS Datasets and Benchmarks** · [paper](<https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html>) · [project](<https://2-mo.github.io/A2Seek/>) · [引用 / BibTeX](<citations.md#cite-a2seek>)
+**2025 · NeurIPS Datasets and Benchmarks** · [paper](<https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html>) · [project](<https://2-mo.github.io/A2Seek/>) · [code](<https://github.com/2-mo/A2Seek>) · [引用 / BibTeX](<citations.md#cite-a2seek>)
 
 **创新：图式推理与主动区域观察**
 
@@ -1369,7 +1369,7 @@
 - 兼属方法：结构化推理与验证；[归类依据](<https://2-mo.github.io/A2Seek/>) — 编辑归类：A2Seek-R1 结合区域 seeking、图式思维监督及 A-GRPO；兼属主动观察与结构化推理。
 - 核心启示：异常理解不仅要说明原因，也要在动态航拍视角下找到支撑判断的局部区域。
 - 阅读关注：面向航拍视角与区域级证据的设计，迁移到固定监控或其他场景时仍需验证。
-- 核验：2026-09-29；[来源 1](<https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html>)
+- 核验：2026-12-31；[来源 1](<https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html>) · [来源 2](<https://github.com/2-mo/A2Seek>)
 
 <a id="paper-agenticvau"></a>
 
@@ -1562,7 +1562,7 @@
 - 方法与场景标签：上下文异常理解
 - 核心启示：同一行为是否异常取决于安全条件与上下文，基准应显式检验这种条件依赖。
 - 阅读关注：结果受所定义的事件、场景和属性覆盖范围约束；不能将基准表现直接等同于所有真实场景可靠性。
-- 核验：2026-09-29；[来源 1](<https://ojs.aaai.org/index.php/AAAI/article/view/38209>)
+- 核验：2026-12-31；[来源 1](<https://ojs.aaai.org/index.php/AAAI/article/view/38209>)
 
 <a id="paper-tau-bench"></a>
 
@@ -1608,7 +1608,7 @@
 - 任务：异常检测、异常解释、异常推理、基准评测
 - 核心启示：可控合成可补充长尾事件与语义标注覆盖。
 - 阅读关注：合成视频表现需要与真实场景泛化、生成伪影和标注可靠性分开分析。
-- 核验：2026-09-30；[来源 1](<https://arxiv.org/abs/2511.19474>) · [来源 2](<https://arxiv.org/html/2511.19474v6>)
+- 核验：2026-12-31；[来源 1](<https://arxiv.org/abs/2511.19474>) · [来源 2](<https://arxiv.org/html/2511.19474v6>)
 
 <a id="paper-vane-bench"></a>
 
@@ -1623,7 +1623,7 @@
 - 任务：异常检测、异常定位、视频问答、基准评测
 - 核心启示：问答基准能暴露视频大模型对细微异常与不一致性的识别不足。
 - 阅读关注：区分生成视频的物理不一致与真实监控异常，避免将两类结果解释为同一种能力。
-- 核验：2026-09-30；[来源 1](<https://aclanthology.org/2025.findings-naacl.171/>)
+- 核验：2026-12-31；[来源 1](<https://aclanthology.org/2025.findings-naacl.171/>)
 
 <a id="paper-tar-bench"></a>
 
@@ -1639,7 +1639,7 @@
 - 方法与场景标签：交通异常、评测基准
 - 核心启示：问答正确率不能替代事件定位与原因推理的联合评测。
 - 阅读关注：核查来自不同交通视频数据源的分布偏差和推理标注质量。
-- 核验：2026-12-24；[来源 1](<https://neurips.cc/virtual/2026/poster/139099>) · [来源 2](<https://arxiv.org/abs/2608.10317>) · [来源 3](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>) · [来源 4](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>)
+- 核验：2026-12-31；[来源 1](<https://neurips.cc/virtual/2026/poster/139099>) · [来源 2](<https://arxiv.org/abs/2608.10317>) · [来源 3](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>) · [来源 4](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>)
 
 <a id="paper-ecva-anomshield"></a>
 
@@ -1655,7 +1655,7 @@
 - 方法与场景标签：因果理解、思维链、人类对齐评估、AnomEval
 - 核心启示：将事件、原因和后果分别评估，并结合关键证据片段检查解释是否有视频依据。
 - 阅读关注：区分基准因果标注与可验证的因果推断；比较 AnomEval 的人工一致性和模型偏好。与 CUVA 的扩展关系单独记录。
-- 核验：2026-10-03；[来源 1](<https://link.springer.com/article/10.1007/s11263-026-02983-0>) · [来源 2](<https://arxiv.org/html/2412.07183v1#S2>)
+- 核验：2026-12-31；[来源 1](<https://link.springer.com/article/10.1007/s11263-026-02983-0>) · [来源 2](<https://arxiv.org/html/2412.07183v1#S2>)
 
 <a id="paper-phys-ad"></a>
 
@@ -1718,7 +1718,7 @@
 - 方法与场景标签：意外事件、溯因推理、可撤销推理、证据更新
 - 核心启示：异常理解不仅要给出解释，还应能根据新增观察撤销或修正原有假设。
 - 阅读关注：短视频意外事件问答不同于长监控视频中的帧级异常检测，预测、溯因与修正任务须分别比较。
-- 核验：2026-10-04；[来源 1](<https://openaccess.thecvf.com/content/CVPR2025/html/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.html>) · [来源 2](<https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf>)
+- 核验：2026-12-31；[来源 1](<https://openaccess.thecvf.com/content/CVPR2025/html/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.html>) · [来源 2](<https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf>)
 
 <a id="paper-homeace"></a>
 
@@ -1832,7 +1832,7 @@
 - 兼属方法：评测与任务拓展；[归类依据](<https://papers.nips.cc/paper_files/paper/2025/hash/abccc325c84dedf23dbe8de3f686c733-Abstract-Conference.html>) — Vad-R1 同时提出 P2C-CoT 感知认知推理链、自验证强化学习 AVA-GRPO 与 Vad-Reasoning 数据；据此连接结构化推理与任务评测两个阅读方向，支线首站为 Cue-R1。线路表示方法与任务贡献的阅读关联，不表示后续论文直接继承 Vad-R1。
 - 核心启示：把“看到了什么”与“为何异常”分步组织，再让训练奖励约束推理与结论。
 - 阅读关注：结构化文本与自验证是训练机制；解释是否忠实于实际视觉证据仍需单独检查。
-- 核验：2026-10-01；[来源 1](<https://papers.nips.cc/paper_files/paper/2025/hash/abccc325c84dedf23dbe8de3f686c733-Abstract-Conference.html>)
+- 核验：2026-12-31；[来源 1](<https://papers.nips.cc/paper_files/paper/2025/hash/abccc325c84dedf23dbe8de3f686c733-Abstract-Conference.html>)
 
 <a id="paper-targetvau"></a>
 
@@ -1881,7 +1881,7 @@
 - 兼属方法：评测与任务拓展；[归类依据](<https://arxiv.org/html/2601.10165v1#S1>) — 引言与方法 III-A 同时提出 Vad-Reasoning-Plus 数据集、与感知/认知/行动对应的分阶段问题，以及自适应推理模型；用于系统评估多阶段异常推理。据此保留推理主归属，添加任务与评测的次级归属，作为局部评测支线回接点。连线为编辑阅读关联，不声明 Cue-R1 或 FineVAU 被该工作继承。
 - 核心启示：异常理解可以进一步评估风险解释和决策建议所需的推理深度。
 - 阅读关注：风险判断和行动建议是否有可见证据支持，弱监督奖励如何约束可靠性？
-- 核验：2026-10-02；[来源 1](<https://arxiv.org/abs/2601.10165>) · [来源 2](<https://github.com/wbfwonderful/Vad-R1-Plus>) · [来源 3](<https://arxiv.org/html/2601.10165v1#S1>)
+- 核验：2026-12-31；[来源 1](<https://arxiv.org/abs/2601.10165>) · [来源 2](<https://github.com/wbfwonderful/Vad-R1-Plus>) · [来源 3](<https://arxiv.org/html/2601.10165v1#S1>)
 
 <a id="paper-vau-r1"></a>
 
@@ -2072,7 +2072,7 @@
 
 ### Abductive Ego-View Accident Video Understanding for Safe Driving Perception
 
-**2024 · CVPR** · [paper](<https://doi.org/10.1109/cvpr52733.2024.02080>) · [引用 / BibTeX](<citations.md#cite-adversa-sd>)
+**2024 · CVPR** · [paper](<https://doi.org/10.1109/cvpr52733.2024.02080>) · [project](<https://github.com/aminKMT/MM-AU-Accident-Video>) · [引用 / BibTeX](<citations.md#cite-adversa-sd>)
 
 **创新：事故原因预防文本对与对象扩散**
 
@@ -2081,13 +2081,13 @@
 - 任务：异常解释、异常推理
 - 核心启示：把事故类别识别延伸到原因、预防与情景生成，是道路异常理解的重要早期节点。
 - 阅读关注：与 TPAMI ADVersa 保留独立引用；未核实直接扩展声明前，不登记两篇之间的继承关系。
-- 核验：2026-10-04；[来源 1](<https://openaccess.thecvf.com/content/CVPR2024/papers/Fang_Abductive_Ego-View_Accident_Video_Understanding_for_Safe_Driving_Perception_CVPR_2024_paper.pdf>) · [来源 2](<https://api.crossref.org/works/10.1109/cvpr52733.2024.02080>)
+- 核验：2026-12-31；[来源 1](<https://openaccess.thecvf.com/content/CVPR2024/papers/Fang_Abductive_Ego-View_Accident_Video_Understanding_for_Safe_Driving_Perception_CVPR_2024_paper.pdf>) · [来源 2](<https://api.crossref.org/works/10.1109/cvpr52733.2024.02080>) · [来源 3](<https://github.com/aminKMT/MM-AU-Accident-Video>)
 
 <a id="paper-iad-r1"></a>
 
 ### IAD-R1: Reinforcing Consistent Reasoning in Industrial Anomaly Detection
 
-**2026 · AAAI** · [paper](<https://ojs.aaai.org/index.php/AAAI/article/view/37588>) · [引用 / BibTeX](<citations.md#cite-iad-r1>)
+**2026 · AAAI** · [paper](<https://ojs.aaai.org/index.php/AAAI/article/view/37588>) · [code](<https://github.com/Yanhui-Lee/IAD-R1>) · [引用 / BibTeX](<citations.md#cite-iad-r1>)
 
 **创新：感知推理一致性微调与强化学习**
 
@@ -2097,7 +2097,7 @@
 - 方法与场景标签：工业图像、思维链、监督微调、强化学习、一致性奖励
 - 核心启示：把异常是否存在、缺陷类型和位置同时纳入训练反馈，减少推理内容与最终答案之间的脱节。
 - 阅读关注：类型、位置和一致性奖励主要依赖结构化答案匹配，尚不能等同于自由解释的因果正确性。
-- 核验：2026-10-04；[来源 1](<https://ojs.aaai.org/index.php/AAAI/article/view/37588>) · [来源 2](<https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550>)
+- 核验：2026-12-31；[来源 1](<https://ojs.aaai.org/index.php/AAAI/article/view/37588>) · [来源 2](<https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550>) · [来源 3](<https://github.com/Yanhui-Lee/IAD-R1>)
 
 <a id="paper-dimo-vad"></a>
 
@@ -2307,11 +2307,11 @@
 
 ## Datasets / 数据资源
 
-完整协议与关联论文见 [数据集索引](benchmarks.md)。数据登记不要求图片，也不代表资源已开放下载。已有图片保留作者署名。
+[数据集索引](benchmarks.md) · [评估指标](metrics.md)
 
 ### UCF-Crime
 
-**2018 · CVPR** · [来源入口](<https://www.crcv.ucf.edu/research/real-world-anomaly-detection-in-surveillance-videos/>)
+**2018 · CVPR** · [来源入口](<https://www.crcv.ucf.edu/research/real-world-anomaly-detection-in-surveillance-videos/>) · [评测与获取](<benchmarks.md#dataset-ucf-crime>)
 
 真实监控长视频异常检测基准，提供视频级训练标签与测试时序标注，也是多项异常描述和推理数据的视觉来源。
 
@@ -2320,7 +2320,7 @@
 
 ### XD-Violence
 
-**2020 · ECCV** · [来源入口](<https://roc-ng.github.io/XD-Violence/>)
+**2020 · ECCV** · [来源入口](<https://roc-ng.github.io/XD-Violence/>) · [评测与获取](<benchmarks.md#dataset-xd-violence>)
 
 结合视频与音频的多场景暴力检测基准，以视频级多标签训练，并通过测试时序标注评估异常定位。
 
@@ -2330,17 +2330,17 @@
 
 ### CUVA
 
-**2024 · CVPR** · [来源入口](<https://github.com/fesvhtr/CUVA>)
+**2024 · CVPR** · [来源入口](<https://github.com/fesvhtr/CUVA>) · [Hugging Face](<https://huggingface.co/datasets/fesvhtr/CUVA>) · [评测与获取](<benchmarks.md#dataset-cuva-dataset>)
 
 围绕异常事件的经过、原因与后果构建因果理解任务，以人工语言标注连接事件定位、描述和解释。
 
 - 评估协议：按原论文任务与 MMEval 协议评估；定位、描述和因果解释分别报告。
 - 图片：[CUVA 论文中的异常视频及因果标注示例](<https://arxiv.org/html/2405.00181v3/dataset_4.png>)；署名：Hang Du et al. / CUVA
-- 核验：[来源 1](<https://openaccess.thecvf.com/content/CVPR2024/html/Du_Uncovering_What_Why_and_How_A_Comprehensive_Benchmark_for_Causation_CVPR_2024_paper.html>) · [来源 2](<https://github.com/fesvhtr/CUVA>) · [来源 3](<https://github.com/fesvhtr/CUVA>) · [来源 4](<https://arxiv.org/html/2405.00181v3#S3.SS2>)
+- 核验：[来源 1](<https://openaccess.thecvf.com/content/CVPR2024/html/Du_Uncovering_What_Why_and_How_A_Comprehensive_Benchmark_for_Causation_CVPR_2024_paper.html>) · [来源 2](<https://github.com/fesvhtr/CUVA>) · [来源 3](<https://github.com/fesvhtr/CUVA>) · [来源 4](<https://arxiv.org/html/2405.00181v3#S3.SS2>) · [来源 5](<https://huggingface.co/datasets/fesvhtr/CUVA>)
 
 ### HIVAU-70k
 
-**2025 · CVPR** · [来源入口](<https://github.com/pipixin321/HolmesVAU>)
+**2025 · CVPR** · [来源入口](<https://github.com/pipixin321/HolmesVAU>) · [评测与获取](<benchmarks.md#dataset-hivau-70k>)
 
 在 UCF-Crime 与 XD-Violence 上构建片段、事件、视频三级异常指令，覆盖局部描述、事件分析和全局总结。
 
@@ -2350,27 +2350,27 @@
 
 ### HAWK
 
-**2024 · NeurIPS** · [来源入口](<https://github.com/jqtangust/hawk>)
+**2024 · NeurIPS** · [来源入口](<https://github.com/jqtangust/hawk>) · [Hugging Face](<https://huggingface.co/datasets/Jiaqi-hkust/hawk>) · [评测与获取](<benchmarks.md#dataset-hawk-dataset>)
 
 面向开放场景的视频异常理解资源，提供异常视频语言描述与相关问答，支持描述生成和交互式理解。
 
 - 评估协议：遵循作者数据划分，分别检查描述生成与问答表现。
 - 图片：[Hawk 作者发布的开放场景异常理解与问答示例](<https://raw.githubusercontent.com/jqtangust/hawk/main/figs/motivation1.png>)；署名：Jiaqi Tang et al. / Hawk
-- 核验：[来源 1](<https://proceedings.neurips.cc/paper_files/paper/2024/hash/fca83589e85cb061631b7ebc5db5d6bd-Abstract-Conference.html>) · [来源 2](<https://github.com/jqtangust/hawk>)
+- 核验：[来源 1](<https://proceedings.neurips.cc/paper_files/paper/2024/hash/fca83589e85cb061631b7ebc5db5d6bd-Abstract-Conference.html>) · [来源 2](<https://github.com/jqtangust/hawk>) · [来源 3](<https://huggingface.co/datasets/Jiaqi-hkust/hawk>)
 
 ### FineW3
 
-**2026 · AAAI** · [来源入口](<https://finevau.github.io/>)
+**2026 · AAAI** · [来源入口](<https://finevau.github.io/>) · [Hugging Face 标注](<https://huggingface.co/datasets/joao-cardeira/FineW3>) · [评测与获取](<benchmarks.md#dataset-finew3>)
 
 围绕 What、Who、Where 增强异常事件、参与实体和位置事实，用于评估异常描述是否与关键视觉证据一致。
 
-- 评估协议：使用 FVScore 检查关键视觉元素，结合人类一致性分析；不能只比较语言流畅度。原论文描述基于 UCA 的 1,544 段视频；当前公开文件另含 ECVA 来源记录，复现时须记录发布版本，不能将当前行数直接当作论文视频数。
+- 评估协议：按事件、参与者、位置核对视觉事实，同时报告与人工评价的一致性。
 - 图片：[FineVAU 论文中的细粒度异常描述和视觉要素对照](<https://arxiv.org/html/2601.17258v2/figs/Teaser.png>)；署名：João Pereira et al. / FineVAU
 - 核验：[来源 1](<https://ojs.aaai.org/index.php/AAAI/article/download/37790/41752>) · [来源 2](<https://finevau.github.io/>) · [来源 3](<https://arxiv.org/html/2601.17258v2>) · [来源 4](<https://huggingface.co/datasets/joao-cardeira/FineW3>)
 
 ### UCA
 
-**2024 · CVPR** · [来源入口](<https://github.com/jia-wang-11/Surveillance-Video-Understanding-dataSet>)
+**2024 · CVPR** · [来源入口](<https://github.com/jia-wang-11/Surveillance-Video-Understanding-dataSet>) · [评测与获取](<benchmarks.md#dataset-uca>)
 
 为 UCF-Crime 中的 1,854 段视频补充事件语句与时间边界，支持语言时序定位、视频描述和密集描述。
 
@@ -2380,7 +2380,7 @@
 
 ### ECVA
 
-**2026 · IJCV** · [来源入口](<https://github.com/Dulpy/ECVA>)
+**2026 · IJCV** · [来源入口](<https://github.com/Dulpy/ECVA>) · [评测与获取](<benchmarks.md#dataset-ecva>)
 
 扩展 CUVA 的异常因果理解体系，以事件描述、原因、后果和关键证据重要性曲线支持更细致的解释评估。
 
@@ -2390,7 +2390,7 @@
 
 ### Vad-Reasoning
 
-**2025 · NeurIPS** · [来源入口](<https://github.com/wbfwonderful/Vad-R1>)
+**2025 · NeurIPS** · [来源入口](<https://github.com/wbfwonderful/Vad-R1>) · [Hugging Face](<https://huggingface.co/datasets/wbfwonderful/Vad-R1>) · [评测与获取](<benchmarks.md#dataset-vad-reasoning>)
 
 为既有异常视频增加从感知到认知的结构化推理，分别提供用于监督微调的推理文本与强化学习的弱标签。
 
@@ -2400,7 +2400,7 @@
 
 ### CueBench
 
-**2026 · AAAI** · [来源入口](<https://huggingface.co/datasets/CueBench/CueBench>)
+**2026 · AAAI** · [来源入口](<https://huggingface.co/datasets/CueBench/CueBench>) · [评测与获取](<benchmarks.md#dataset-cuebench-data>)
 
 以场景与属性组织条件性和绝对异常，检验同一行为在不同上下文中的正常性，并覆盖识别、定位、检测与预判。
 
@@ -2410,66 +2410,66 @@
 
 ### VAGU
 
-**2026 · AAAI** · [来源入口](<https://ojs.aaai.org/index.php/AAAI/article/view/42412>)
+**2026 · AAAI** · [来源入口](<https://ojs.aaai.org/index.php/AAAI/article/view/42412>) · [评测与获取](<benchmarks.md#dataset-vagu-data>)
 
 联合视频异常时间定位与语义理解，提供异常问答、解释和时间边界，用于检验模型能否同时定位并说明异常。
 
-- 评估协议：使用原版 VAGU 的问答与 JeAUG 联合评价，联合分数之外保留定位和理解单项结果；不混入扩展稿 VAGU-T。当前未核验数据下载状态。
+- 评估协议：原版 VAGU 分报定位、问答和 JeAUG 联合分数，扩展版 VAGU-T 单列。
 - 核验：[来源 1](<https://arxiv.org/abs/2507.21507>)
 
 ### VALU
 
-**2026 · ACL** · [来源入口](<https://github.com/Mr-xiu/VALU#data>)
+**2026 · ACL** · [来源入口](<https://github.com/Mr-xiu/VALU#data>) · [Hugging Face 视频](<https://huggingface.co/datasets/NIRCVAD/VALU>) · [评测与获取](<benchmarks.md#dataset-valu-data>)
 
 以五个语义层级组织异常事件的时间边界与细粒度文本，支持时序定位、异常定位及描述细节辨析。
 
 - 评估协议：按语义层级分别评估 temporal grounding、anomaly localization and description 及 anomaly description choice；作者公开 TDG、ALD、ADC 三组 Parquet 标注，UCF-Crime 与 ECVA 的掩码处理视频由 Hugging Face 提供，MSAD 视频需向原作者申请。
 - 图片：[VALU：多层级异常标注示例原论文图](<https://aclanthology.org/2026.acl-long.56.pdf>)；署名：Yixiao He et al. / VALU
-- 核验：[来源 1](<https://aclanthology.org/2026.acl-long.56/>) · [来源 2](<https://github.com/Mr-xiu/VALU#data>) · [来源 3](<https://huggingface.co/datasets/NIRCVAD/VALU/tree/main>)
+- 核验：[来源 1](<https://aclanthology.org/2026.acl-long.56/>) · [来源 2](<https://github.com/Mr-xiu/VALU#data>) · [来源 3](<https://huggingface.co/datasets/NIRCVAD/VALU/tree/main>) · [来源 4](<https://huggingface.co/datasets/NIRCVAD/VALU>)
 
 ### A2Seek
 
-**2025 · NeurIPS Datasets and Benchmarks** · [来源入口](<https://2-mo.github.io/A2Seek/>)
+**2025 · NeurIPS Datasets and Benchmarks** · [来源入口](<https://2-mo.github.io/A2Seek/>) · [Hugging Face](<https://huggingface.co/datasets/tiu2mo/A2Seek>) · [视频](<https://huggingface.co/datasets/tiu2mo/A2Seek-Videos>) · [评测与获取](<benchmarks.md#dataset-a2seek-data>)
 
-面向动态航拍视角，将异常类别、帧级时间戳和区域框与自然语言解释关联，支持时空证据定位与因果理解。
+航拍异常理解，含异常类别、帧级时间戳、区域框和自然语言解释。
 
-- 评估协议：区分异常判断、区域定位和解释；遵循作者场景与分布外设置，不与固定监控结果直接混排。当前未核验下载状态。
+- 评估协议：验证集用于分布内评测（ID），测试集用于分布外评测（OOD）。分类和定位使用的划分不同。
 - 图片：[A2Seek / A2Seek-R1：航拍异常理解基准的任务、场景与标注概览。](<https://2-mo.github.io/A2Seek/static/images/carousel1.png>)；署名：Mo, Mengjingcheng et al. / A2Seek / A2Seek-R1
-- 核验：[来源 1](<https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html>)
+- 核验：[来源 1](<https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html>) · [来源 2](<https://2-mo.github.io/A2Seek/>) · [来源 3](<https://huggingface.co/datasets/tiu2mo/A2Seek>) · [来源 4](<https://huggingface.co/datasets/tiu2mo/A2Seek-Videos>) · [来源 5](<https://github.com/2-mo/A2Seek>)
 
 ### TAU-Bench
 
-**2026 · arXiv** · [来源入口](<https://yarkupa.github.io/tau-bench.github.io/>)
+**2026 · arXiv** · [来源入口](<https://yarkupa.github.io/tau-bench.github.io/>) · [评测与获取](<benchmarks.md#dataset-tau-bench-data>)
 
 将异常实例轨迹和像素掩码与实例、事件、场景三级语义绑定，评估模型能否跟踪正确对象并解释其异常。
 
-- 评估协议：联合检查实例跟踪和细粒度语义，不能以描述流畅度替代轨迹正确性；本次未确认数据／模型有效下载入口。
+- 评估协议：在同一异常实例上分别检查轨迹和语义，区分实例、事件与场景层级。
 - 图片：[TAU-Bench：图 1：关联异常实例轨迹与细粒度语义理解的基准概览。](<https://yarkupa.github.io/tau-bench.github.io/assets/overview.png>)；署名：Yang, Kepeng et al. / TAU-Bench
-- 核验：[来源 1](<https://arxiv.org/abs/2608.05699>)
+- 核验：[来源 1](<https://arxiv.org/abs/2608.05699>) · [来源 2](<https://yarkupa.github.io/tau-bench.github.io/>)
 
 ### Pistachio
 
-**2026 · ECCV** · [来源入口](<https://pistachio-video.github.io>)
+**2026 · ECCV** · [来源入口](<https://pistachio-video.github.io>) · [Hugging Face](<https://huggingface.co/datasets/lizirulestheworld/Pistachio>) · [评测与获取](<benchmarks.md#dataset-pistachio-data>)
 
 面向检测与理解的可控合成视频基准，分为 Pistachio-VAD 和 Pistachio-VAU，提供帧级标签及事件、视频级描述。
 
-- 评估协议：分别报告 VAD 与 VAU 协议；关注合成到真实的域差异及多事件子集。数据下载未在本次逐文件验证。
+- 评估协议：分别报告 VAD 与 VAU 结果，区分合成、真实和多事件子集。
 - 图片：[Pistachio：图 2：从场景和故事线生成异常视频及事件摘要。](<https://arxiv.org/html/2511.19474v6/3.png>)；署名：Li, Jie et al. / Pistachio
-- 核验：[来源 1](<https://arxiv.org/abs/2511.19474>) · [来源 2](<https://arxiv.org/html/2511.19474v6>)
+- 核验：[来源 1](<https://arxiv.org/abs/2511.19474>) · [来源 2](<https://arxiv.org/html/2511.19474v6>) · [来源 3](<https://pistachio-video.github.io>) · [来源 4](<https://huggingface.co/datasets/lizirulestheworld/Pistachio>)
 
 ### VANE-Bench
 
-**2025 · NAACL Findings** · [来源入口](<https://github.com/rohit901/VANE-Bench>)
+**2025 · NAACL Findings** · [来源入口](<https://github.com/rohit901/VANE-Bench>) · [Hugging Face](<https://huggingface.co/datasets/rohit901/VANE-Bench>) · [评测与获取](<benchmarks.md#dataset-vane-bench-data>)
 
 通过异常问答评测合成视频的不一致性与真实视频异常，将不同视频来源纳入检测和定位任务。
 
-- 评估协议：分别检查合成与真实视频子集；问答正确率不直接等价于逐帧检测 AUC。作者提供代码和数据入口，本次未逐文件验证下载。
+- 评估协议：合成与真实视频子集分别统计。答题正确率与逐帧检测分数衡量不同任务。
 - 图片：[VANE-Bench：VANE-Bench 的视频异常评测与问答构建流程。](<https://github.com/rohit901/VANE-Bench/raw/main/assets/Main_VANE-Bench%20Flow_v7.png?raw=true>)；署名：Gani, Hanan et al. / VANE-Bench
-- 核验：[来源 1](<https://aclanthology.org/2025.findings-naacl.171/>)
+- 核验：[来源 1](<https://aclanthology.org/2025.findings-naacl.171/>) · [来源 2](<https://github.com/rohit901/VANE-Bench>) · [来源 3](<https://huggingface.co/datasets/rohit901/VANE-Bench>)
 
 ### UCFCrime-AR
 
-**2024 · TIP** · [来源入口](<https://github.com/Roc-Ng/VAR>)
+**2024 · TIP** · [来源入口](<https://github.com/Roc-Ng/VAR>) · [评测与获取](<benchmarks.md#dataset-ucfcrime-ar>)
 
 在 UCF-Crime 长视频上增加事件文本与视频配对，支持以自然语言查询检索未裁剪的异常视频。
 
@@ -2478,7 +2478,7 @@
 
 ### XDViolence-AR
 
-**2024 · TIP** · [来源入口](<https://github.com/Roc-Ng/VAR>)
+**2024 · TIP** · [来源入口](<https://github.com/Roc-Ng/VAR>) · [评测与获取](<benchmarks.md#dataset-xdviolence-ar>)
 
 将 XD-Violence 的同步音视频组织为异常检索基准，以音频作为查询，从长视频候选库中寻找匹配内容。
 
@@ -2487,16 +2487,16 @@
 
 ### MM-AU
 
-**2024 · CVPR** · [来源入口](<https://openaccess.thecvf.com/content/CVPR2024/html/Fang_Abductive_Ego-View_Accident_Video_Understanding_for_Safe_Driving_Perception_CVPR_2024_paper.html>)
+**2024 · CVPR** · [来源入口](<https://github.com/aminKMT/MM-AU-Accident-Video>) · [Hugging Face](<https://huggingface.co/datasets/JeffreyChou/MM-AU>) · [评测与获取](<benchmarks.md#dataset-mm-au>)
 
 面向驾驶事故理解的多模态基准，包含 11,727 段事故视频及对齐文本、对象框和事故原因问答。
 
-- 评估协议：分别评估对象检测、事故原因回答、近事故场景恢复与预测等任务；按对应论文任务设置比较。此处提供论文入口，未核验数据下载可用性。
-- 核验：[来源 1](<https://openaccess.thecvf.com/content/CVPR2024/html/Fang_Abductive_Ego-View_Accident_Video_Understanding_for_Safe_Driving_Perception_CVPR_2024_paper.html>) · [来源 2](<https://engagedscholarship.csuohio.edu/enece_facpub/533/>)
+- 评估协议：按任务区分对象检测、事故原因问答、近事故场景恢复与预测。
+- 核验：[来源 1](<https://openaccess.thecvf.com/content/CVPR2024/html/Fang_Abductive_Ego-View_Accident_Video_Understanding_for_Safe_Driving_Perception_CVPR_2024_paper.html>) · [来源 2](<https://engagedscholarship.csuohio.edu/enece_facpub/533/>) · [来源 3](<https://github.com/aminKMT/MM-AU-Accident-Video>) · [来源 4](<https://huggingface.co/datasets/JeffreyChou/MM-AU>)
 
 ### TAR / TAR-Bench
 
-**2026 · NeurIPS Evaluations and Datasets** · [来源入口](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>)
+**2026 · NeurIPS Evaluations and Datasets** · [来源入口](<https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning>) · [评测与获取](<benchmarks.md#dataset-tar-data>)
 
 交通异常多任务推理资源，TAR 提供 44,040 条训练伪标注，TAR-Bench 以 960 条人工标注组成官方测试。
 
@@ -2506,7 +2506,7 @@
 
 ### Vad-Reasoning-Plus
 
-**2026 · arXiv** · [来源入口](<https://github.com/wbfwonderful/Vad-R1-Plus>)
+**2026 · arXiv** · [来源入口](<https://github.com/wbfwonderful/Vad-R1-Plus>) · [评测与获取](<benchmarks.md#dataset-vad-reasoning-plus>)
 
 扩展 Vad-Reasoning，以感知、认知、行动三级开放式问答和推理链，连接异常理解、风险判断与行动建议。
 
@@ -2515,7 +2515,7 @@
 
 ### UCSD Ped1 / Ped2
 
-**2010 · CVPR** · [来源入口](<http://www.svcl.ucsd.edu/projects/anomaly/dataset.htm>)
+**2010 · CVPR** · [来源入口](<http://www.svcl.ucsd.edu/projects/anomaly/dataset.htm>) · [评测与获取](<benchmarks.md#dataset-ucsd-ped1-ped2>)
 
 两处固定摄像机人行道基准，异常自然发生；Ped1 包含明显透视变化，Ped2 的行人运动大致平行于成像平面。
 
@@ -2524,7 +2524,7 @@
 
 ### ShanghaiTech Campus
 
-**2017 · ICCV** · [来源入口](<https://svip-lab.github.io/dataset/campus_dataset.html>)
+**2017 · ICCV** · [来源入口](<https://svip-lab.github.io/dataset/campus_dataset.html>) · [评测与获取](<benchmarks.md#dataset-shanghaitech>)
 
 覆盖 13 个校园场景的异常检测基准，包含复杂光照与视角，以及追逐、打斗等突发运动异常。
 
@@ -2533,7 +2533,7 @@
 
 ### TAD (Traffic Anomaly Dataset)
 
-**2021 · TIP** · [来源入口](<https://github.com/ktr-hubrt/WSAL>)
+**2021 · TIP** · [来源入口](<https://github.com/ktr-hubrt/WSAL>) · [评测与获取](<benchmarks.md#dataset-tad>)
 
 包含 500 段交通视频的弱监督异常检测基准，正常与异常各 250 段，覆盖 7 类交通异常。
 
@@ -2542,7 +2542,7 @@
 
 ### UBnormal
 
-**2022 · CVPR** · [来源入口](<https://github.com/lilygeorgescu/UBnormal>)
+**2022 · CVPR** · [来源入口](<https://github.com/lilygeorgescu/UBnormal>) · [评测与获取](<benchmarks.md#dataset-ubnormal>)
 
 以多个虚拟场景构建合成异常视频，训练时提供异常像素标注，并用不相交的训练、测试异常类别检验开放集泛化。
 
@@ -2551,7 +2551,7 @@
 
 ### MSAD
 
-**2024 · NeurIPS Datasets and Benchmarks** · [来源入口](<https://msad-dataset.github.io/>)
+**2024 · NeurIPS Datasets and Benchmarks** · [来源入口](<https://msad-dataset.github.io/>) · [评测与获取](<benchmarks.md#dataset-msad>)
 
 720 段 RGB 视频覆盖 14 类真实监控场景，包含人体与非人体异常及天气、光照变化，用于评估多场景检测。
 
@@ -2560,7 +2560,7 @@
 
 ### NWPU Campus
 
-**2023 · CVPR** · [来源入口](<https://campusvad.github.io/>)
+**2023 · CVPR** · [来源入口](<https://campusvad.github.io/>) · [评测与获取](<benchmarks.md#dataset-nwpu-campus>)
 
 547 段校园视频覆盖 43 场景与 28 类异常，突出同一行为随场景改变正常性的情况，同时支持异常检测与预判。
 
@@ -2569,7 +2569,7 @@
 
 ### CUHK Avenue
 
-**2013 · ICCV** · [来源入口](<https://www.cse.cuhk.edu.hk/leojia/projects/detectabnormal/dataset.html>)
+**2013 · ICCV** · [来源入口](<https://www.cse.cuhk.edu.hk/leojia/projects/detectabnormal/dataset.html>) · [评测与获取](<benchmarks.md#dataset-cuhk-avenue>)
 
 固定校园通道的经典异常检测基准，包含 16 段训练、21 段测试视频及异常空间矩形标注，用于检测与定位。
 
@@ -2578,7 +2578,7 @@
 
 ### Phys-AD
 
-**2025 · CVPR** · [来源入口](<https://huggingface.co/datasets/guoliz/Phys-AD>)
+**2025 · CVPR** · [来源入口](<https://huggingface.co/datasets/guoliz/Phys-AD>) · [评测与获取](<benchmarks.md#dataset-phys-ad-data>)
 
 以机械臂与电机和 22 类真实物体交互的视频检验物理异常判断、现象描述与原因解释。
 
@@ -2588,7 +2588,7 @@
 
 ### MMAD
 
-**2025 · ICLR** · [来源入口](<https://huggingface.co/datasets/jiang-cc/MMAD>)
+**2025 · ICLR** · [来源入口](<https://huggingface.co/datasets/jiang-cc/MMAD>) · [评测与获取](<benchmarks.md#dataset-mmad-data>)
 
 在 8,366 张工业图像上构建 39,672 个问题，覆盖异常判别、缺陷分类／定位／描述／分析与物体分类／分析七项任务。
 
@@ -2598,7 +2598,7 @@
 
 ### Anomaly-Instruct-125k
 
-**2025 · CVPR** · [来源入口](<https://xujiacong.github.io/Anomaly-OV/>)
+**2025 · CVPR** · [来源入口](<https://xujiacong.github.io/Anomaly-OV/>) · [评测与获取](<benchmarks.md#dataset-anomaly-instruct-125k>)
 
 Anomaly-OV 的视觉异常指令数据，包含异常描述、可能原因与改进建议，整合现有视觉数据和 WebAD 图像。
 
@@ -2607,7 +2607,7 @@ Anomaly-OV 的视觉异常指令数据，包含异常描述、可能原因与改
 
 ### VisA-D&R
 
-**2025 · CVPR** · [来源入口](<https://xujiacong.github.io/Anomaly-OV/>)
+**2025 · CVPR** · [来源入口](<https://xujiacong.github.io/Anomaly-OV/>) · [评测与获取](<benchmarks.md#dataset-visa-dr>)
 
 由 VisA 的 10 类物体构建检测与推理评测，包含 761 个正常样本和 1,000 个异常样本及人工复核的异常问答。
 
@@ -2616,7 +2616,7 @@ Anomaly-OV 的视觉异常指令数据，包含异常描述、可能原因与改
 
 ### AV-TAU
 
-**2025 · CVPR** · [来源入口](<https://huggingface.co/datasets/harryhsing/AV-TAU>)
+**2025 · CVPR** · [来源入口](<https://huggingface.co/datasets/harryhsing/AV-TAU>) · [评测与获取](<benchmarks.md#dataset-av-tau>)
 
 29,865 段音视频交通异常片段与 149,325 组问答，覆盖事件描述、原因、异常时段、预防和响应。
 
@@ -2625,7 +2625,7 @@ Anomaly-OV 的视觉异常指令数据，包含异常描述、可能原因与改
 
 ### DoTA
 
-**2023 · TPAMI** · [来源入口](<https://github.com/MoonBlvd/Detection-of-Traffic-Anomaly>)
+**2023 · TPAMI** · [来源入口](<https://github.com/MoonBlvd/Detection-of-Traffic-Anomaly>) · [评测与获取](<benchmarks.md#dataset-dota>)
 
 4,677 段第一视角驾驶视频，提供异常起止时间、异常对象框及事件类别，支持何时、何处、何种异常的分析。
 
@@ -2635,7 +2635,7 @@ Anomaly-OV 的视觉异常指令数据，包含异常描述、可能原因与改
 
 ### SUTD-TrafficQA
 
-**2021 · CVPR** · [来源入口](<https://github.com/sutdcv/SUTD-TrafficQA>)
+**2021 · CVPR** · [来源入口](<https://github.com/sutdcv/SUTD-TrafficQA>) · [评测与获取](<benchmarks.md#dataset-sutd-trafficqa>)
 
 10,080 段交通视频与 62,535 组问答，覆盖基本理解、归因、反事实、预测等六类交通推理任务。
 
@@ -2644,25 +2644,25 @@ Anomaly-OV 的视觉异常指令数据，包含异常描述、可能原因与改
 
 ### BlackSwanSuite
 
-**2025 · CVPR** · [来源入口](<https://blackswan.cs.ubc.ca/>)
+**2025 · CVPR** · [来源入口](<https://blackswan.cs.ubc.ca/>) · [Hugging Face](<https://huggingface.co/collections/UBC-ViL/black-swan-abductive-and-defeasible-reasoning>) · [评测与获取](<benchmarks.md#dataset-black-swan-suite>)
 
 包含 1,655 段意外事件视频，构建预测、缺失事件溯因与新证据下假设修正任务。
 
 - 评估协议：Forecaster 仅见事件前，Detective 见前后片段，Reporter 见完整视频；分别报告各任务和问题格式表现。
-- 核验：[来源 1](<https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf>)
+- 核验：[来源 1](<https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf>) · [来源 2](<https://blackswan.cs.ubc.ca/>) · [来源 3](<https://huggingface.co/collections/UBC-ViL/black-swan-abductive-and-defeasible-reasoning>) · [来源 4](<https://huggingface.co/datasets/UBC-ViL/BlackSwanSuite-MCQ>) · [来源 5](<https://huggingface.co/datasets/UBC-ViL/BlackSwanSuite-YN>) · [来源 6](<https://huggingface.co/datasets/UBC-ViL/BlackSwanSuite-Gen>)
 
 ### MulA
 
-**2026 · CVPR** · [来源入口](<https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.html>)
+**2026 · CVPR** · [来源入口](<https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.html>) · [评测与获取](<benchmarks.md#dataset-mula>)
 
 面向多类型图像异常的缺陷数据，覆盖不同物体类别和缺陷类型，用于检验类型级异常特征。
 
-- 评估协议：按论文的零样本和缺陷类型设置评测，不将类别与缺陷类型混为同一统计口径。
+- 评估协议：区分物体类别和缺陷类型。比较零样本检测时核对训练来源与目标测试集。
 - 核验：[来源 1](<https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.pdf>)
 
 ### SEEK-M&V
 
-**2026 · CVPR** · [来源入口](<https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.html>)
+**2026 · CVPR** · [来源入口](<https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.html>) · [评测与获取](<benchmarks.md#dataset-seek-mv>)
 
 将 MVTec 和 VisA 场景的领域描述组织成图像—文档知识对，支撑异常知识检索与推理。
 
@@ -2671,9 +2671,9 @@ Anomaly-OV 的视觉异常指令数据，包含异常描述、可能原因与改
 
 ### Expert-AD
 
-**2026 · AAAI** · [来源入口](<https://ojs.aaai.org/index.php/AAAI/article/view/37588>)
+**2026 · AAAI** · [来源入口](<https://github.com/Yanhui-Lee/IAD-R1>) · [Hugging Face](<https://huggingface.co/datasets/yanhui01/Expert-AD>) · [评测与获取](<benchmarks.md#dataset-expert-ad>)
 
 从工业异常图像构建带正常性、缺陷类型、位置和推理内容的训练数据，用于感知激活微调。
 
 - 评估协议：作为 PA-SFT 训练数据；训练和跨数据集测试分别统计，不把结构化匹配奖励视作独立因果解释评分。
-- 核验：[来源 1](<https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550>)
+- 核验：[来源 1](<https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550>) · [来源 2](<https://github.com/Yanhui-Lee/IAD-R1>) · [来源 3](<https://huggingface.co/datasets/yanhui01/Expert-AD>)

@@ -68,6 +68,19 @@ export function validateCatalog(catalog) {
   if (!object(catalog)) return ['catalog: must be an object'];
   if (!Number.isInteger(catalog.version) || catalog.version < 1) fail('version', 'must be a positive integer');
   date(catalog.updatedAt, 'updatedAt');
+  const metricIds = new Set();
+  if (catalog.metrics !== undefined && !Array.isArray(catalog.metrics)) fail('metrics', 'must be an array');
+  if (Array.isArray(catalog.metrics)) catalog.metrics.forEach((metric, i) => {
+    const at = `metrics[${i}]`;
+    if (!object(metric)) return fail(at, 'must be a metric');
+    if (typeof metric.id !== 'string' || !/^[a-z][a-z0-9-]*$/.test(metric.id) || metric.id === 'all') {
+      fail(`${at}.id`, 'must be a valid metric slug other than all');
+    } else if (metricIds.has(metric.id)) fail(`${at}.id`, 'duplicate metric id');
+    else metricIds.add(metric.id);
+    for (const key of ['name', 'group', 'meaning', 'caveat']) text(metric[key], `${at}.${key}`);
+    if (!['higher', 'lower'].includes(metric.direction)) fail(`${at}.direction`, 'must be higher or lower');
+    source(metric.evidence, `${at}.evidence`);
+  });
   const collections = {};
   const ids = new Map();
   for (const name of ['clusters', 'papers', 'datasets', 'relations', 'guides']) {
@@ -321,12 +334,51 @@ export function validateCatalog(catalog) {
         }
       }
     }
+    if (dataset.evaluation !== undefined) {
+      const e = dataset.evaluation;
+      const at = `${path}.evaluation`;
+      if (!object(e)) fail(at, 'must include metric rows or a resource role');
+      else {
+        sources(e.sources, `${at}.sources`);
+        date(e.verifiedAt, `${at}.verifiedAt`);
+        if (e.role !== undefined) {
+          text(e.role, `${at}.role`);
+          if (e.rows !== undefined) fail(at, 'role cannot accompany evaluation rows');
+        } else if (!Array.isArray(e.rows) || !e.rows.length) {
+          fail(`${at}.rows`, 'must be a non-empty array');
+        } else e.rows.forEach((row, j) => {
+          const pos = `${at}.rows[${j}]`;
+          if (!object(row)) return fail(pos, 'must include metrics and note');
+          text(row.note, `${pos}.note`);
+          strings(row.metrics, `${pos}.metrics`);
+          if (Array.isArray(row.metrics)) row.metrics.forEach((id, k) => {
+            if (!metricIds.has(id)) fail(`${pos}.metrics[${k}]`, `unknown metric ${id}`);
+            if (row.metrics.indexOf(id) !== k) fail(`${pos}.metrics[${k}]`, 'duplicate metric');
+          });
+        });
+      }
+    }
     if (dataset.availability !== undefined) {
       const a = dataset.availability;
       const at = `${path}.availability`;
       if (!object(a)) fail(at, 'must include status, note, evidence and verifiedAt');
       else {
-        if (!['available', 'partial', 'pending', 'unverified'].includes(a.status)) fail(`${at}.status`, 'must be available, partial, pending or unverified');
+        if (!['available', 'partial', 'gated', 'pending', 'unverified'].includes(a.status)) fail(`${at}.status`, 'must be available, partial, gated, pending or unverified');
+        if (a.resources !== undefined) {
+          if (!['available', 'partial', 'gated'].includes(a.status)) fail(`${at}.resources`, 'requires a confirmed access status');
+          if (!Array.isArray(a.resources) || !a.resources.length) fail(`${at}.resources`, 'must be a non-empty array');
+          else {
+            const seen = new Set();
+            a.resources.forEach((entry, j) => {
+              const pos = `${at}.resources[${j}]`;
+              if (!object(entry)) return fail(pos, 'must include a label and URL');
+              text(entry.label, `${pos}.label`);
+              url(entry.url, `${pos}.url`);
+              if (seen.has(entry.url)) fail(pos, 'duplicate resource URL');
+              seen.add(entry.url);
+            });
+          }
+        }
         text(a.note, `${at}.note`);
         source(a.evidence, `${at}.evidence`);
         date(a.verifiedAt, `${at}.verifiedAt`);

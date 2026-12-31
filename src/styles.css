@@ -125,6 +125,7 @@ main:focus { outline: none; }
 .row-meta span, .row-meta small { font-size: 12px; }
 .row-meta small { background: var(--soft); padding: 2px 6px; border-radius: 4px; font-weight: 550; }
 .row-meta .access-available { color: var(--accent); background: var(--tint); }
+.row-meta .access-gated { color: #525780; background: #eef0fb; }
 .row-meta .access-partial { color: #86571d; background: #fff4df; }
 .row-meta svg { color: var(--accent); }
 .dataset-groups button { padding: 8px 14px; border-radius: 7px; color: var(--sub); font-size: 13px; }
@@ -132,7 +133,7 @@ main:focus { outline: none; }
 .dataset-row .row-main { padding-bottom: 0; }
 .dataset-row .row-meta svg { margin-left: auto; transition: transform .18s; }
 .dataset-row [aria-expanded=true] svg { transform: rotate(180deg); }
-.dataset-quick { display: flex; align-items: center; gap: 22px; }
+.dataset-quick { display: flex; align-items: center; flex-wrap: wrap; gap: 0 22px; }
 .dataset-row > .dataset-quick { padding: 0 22px 10px; }
 .dataset-details { margin: 0 22px 16px; padding: 8px 18px; background: var(--soft); border-radius: 9px; font-size: 14px; }
 .facts > div { display: grid; grid-template-columns: 102px 1fr; gap: 7px; margin: 12px 0; line-height: 1.65; }
@@ -182,6 +183,8 @@ main:focus { outline: none; }
   .row-meta strong { font-size: 16px; }
   .row-meta small { font-size: 11px; }
   .dataset-row > .dataset-quick { padding: 0 12px 8px; }
+  .dataset-quick { gap: 0 14px; }
+  .dataset-quick a, .dataset-quick button { gap: 4px; }
   .dataset-details { margin: 0 12px 12px; padding: 6px 10px; }
   .facts > div { display: block; }
   .facts dd { margin-top: 3px; }
@@ -210,6 +213,8 @@ main:focus { outline: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  ::view-transition-old(*) { display: none; }
 }
 
 .figure-preview { display: block; object-fit: contain; background: white; }

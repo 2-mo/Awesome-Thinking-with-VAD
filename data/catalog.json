@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-31",
   "clusters": [
     {
       "id": "alignment",
@@ -1029,7 +1029,7 @@
           "note": "作者官方仓库确认 NeurIPS 2024 与数据发布入口。"
         }
       ],
-      "verifiedAt": "2026-09-29",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "hawk-dataset"
       ],
@@ -1060,6 +1060,16 @@
           "evidence": {
             "url": "https://arxiv.org/abs/2405.16886",
             "note": "基于既有核验记录：显式引入运动信息，并用异常视频描述与问答数据训练开放场景理解能力。 本字段摘录：异常描述与问答监督训练。其余设置未据此推断。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "描述和问答的 BLEU-1 至 BLEU-4",
+            "GPT 评价合理性、细节与一致性"
+          ],
+          "evidence": {
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/fca83589e85cb061631b7ebc5db5d6bd-Paper-Conference.pdf#page=8",
+            "note": "HAWK · 表 1。描述和问答的 BLEU-1 至 BLEU-4，GPT 评价合理性、细节与一致性。"
           }
         }
       },
@@ -1145,7 +1155,7 @@
           "note": "CVF 正式论文确认 CVPR 2025；第 3 节介绍 HIVAU-70k。"
         }
       ],
-      "verifiedAt": "2026-09-29",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "hivau-70k"
       ],
@@ -1166,6 +1176,16 @@
           "evidence": {
             "url": "https://arxiv.org/abs/2412.06171",
             "note": "基于既有核验记录：构建多粒度异常指令数据，并用异常聚焦采样连接片段、事件和整段视频的理解。 本字段摘录：片段／事件／视频级理解。其余设置未据此推断。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "视频级 AUC 或 AP",
+            "片段、事件、视频三级文本评估"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2412.06171#page=6",
+            "note": "Holmes-VAU · 表 1–2。视频级 AUC 或 AP，片段、事件、视频三级文本评估。"
           }
         }
       },
@@ -2287,7 +2307,7 @@
           "note": "论文首页脚注明确指向数据项目。"
         }
       ],
-      "verifiedAt": "2026-09-29",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "ucf-crime",
         "uca"
@@ -2309,6 +2329,17 @@
           "evidence": {
             "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Yuan_Towards_Surveillance_Video-and-Language_Understanding_New_Dataset_Baselines_and_Challenges_CVPR_2024_paper.html",
             "note": "基于既有核验记录：为 UCF-Crime 添加句子级事件描述与时间标注，建立监控视频定位、描述等语言理解任务基线。 本字段摘录：事件描述；句子时间边界（标注与评测）。其余设置未据此推断。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "R@K 与 IoU 门槛",
+            "描述指标",
+            "多模态检测 Micro AUC"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2309.13925#page=7",
+            "note": "UCA · 定位与描述、多模态检测。R@K 与 IoU 门槛，描述指标，多模态检测 Micro AUC。"
           }
         }
       },
@@ -2890,7 +2921,7 @@
           "note": "正式论文集确认题名、会议年份与方法摘要。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "vad-reasoning"
       ],
@@ -2923,6 +2954,16 @@
           "evidence": {
             "url": "https://papers.nips.cc/paper_files/paper/2025/hash/abccc325c84dedf23dbe8de3f686c733-Abstract-Conference.html",
             "note": "基于既有核验记录：把视频异常推理独立为任务，构建从感知到认知的结构化推理链及 Vad-Reasoning 数据，并以带自验证的 AVA-GRPO 训练模型。 本字段摘录：强化学习（AVA-GRPO）。其余设置未据此推断。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "异常分类、时序 mIoU 与召回",
+            "推理文本与模型评分"
+          ],
+          "evidence": {
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/abccc325c84dedf23dbe8de3f686c733-Paper-Conference.pdf#page=7",
+            "note": "Vad-R1 · 表 3。异常分类、时序 mIoU 与召回，推理文本与模型评分。"
           }
         }
       },
@@ -3119,7 +3160,7 @@
           "note": "正式论文集确认题名、会议年份与方法摘要。"
         }
       ],
-      "verifiedAt": "2026-09-29",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "cuebench-data"
       ],
@@ -3160,6 +3201,15 @@
           "evidence": {
             "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38209",
             "note": "基于既有核验记录：以条件性与绝对异常为核心组织场景、属性和事件层级，统一评估识别、定位、检测与预判，并训练具有分层可验证奖励的 Cue-R1。 本字段摘录：识别／时序定位／检测／预判分任务评估。其余设置未据此推断。"
+          }
+        },
+        "futureFrames": {
+          "values": [
+            "预判子任务基于已观察片段推断后续情境"
+          ],
+          "evidence": {
+            "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38209/42171#page=4",
+            "note": "图 2 与 What If 任务定义，仅指预判子任务。"
           }
         }
       },
@@ -3669,15 +3719,20 @@
       "limitation": "面向航拍视角与区域级证据的设计，迁移到固定监控或其他场景时仍需验证。",
       "links": {
         "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html",
-        "project": "https://2-mo.github.io/A2Seek/"
+        "project": "https://2-mo.github.io/A2Seek/",
+        "code": "https://github.com/2-mo/A2Seek"
       },
       "sources": [
         {
           "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html",
           "note": "正式论文集确认题名、会议年份与方法摘要。"
+        },
+        {
+          "url": "https://github.com/2-mo/A2Seek",
+          "note": "作者仓库提供训练、推理、评测代码和两处数据集链接。"
         }
       ],
-      "verifiedAt": "2026-09-29",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "a2seek-data"
       ],
@@ -3721,6 +3776,16 @@
           "evidence": {
             "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html",
             "note": "基于既有核验记录：构建含事件类别、时间戳、区域框和语言解释的真实航拍异常基准，以图式推理监督、A-GRPO 与区域 seeking 机制训练 A2Seek-R1。 本字段摘录：推理监督；强化学习（A-GRPO）。其余设置未据此推断。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "表 3 APc 为场景等权首类准确率",
+            "ID 首框 mIoU 和 IoU 达标率"
+          ],
+          "evidence": {
+            "url": "https://github.com/2-mo/A2Seek/blob/17a6378ba323ffd1d02dc853ad9cb361be184429/README.md#5-reproduce-table-3",
+            "note": "A2Seek · 表 3、评测代码、划分与计分。表 3 APc 为场景等权首类准确率，ID 首框 mIoU 和 IoU 达标率。"
           }
         }
       },
@@ -4108,7 +4173,7 @@
           "note": "引言明确说明本文扩展前作 Vad-R1，并列出数据规模、Action 阶段、风险与推理深度奖励及更完整实验等扩展。两版论文保留独立发表记录与地图节点。"
         }
       ],
-      "verifiedAt": "2026-10-02",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "vad-reasoning-plus"
       ],
@@ -4139,6 +4204,16 @@
           "evidence": {
             "url": "https://arxiv.org/abs/2601.10165",
             "note": "基于既有核验记录：用感知、认知与行动三级思维链组织异常推理，并以异常感知的组相对策略优化训练支持不同推理深度和风险判断的模型。 本字段摘录：强化学习。其余设置未据此推断。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "选项准确率",
+            "开放回答和中间推理分别评测"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2601.10165#page=9",
+            "note": "Vad-R1-Plus · `4.1.2。选项准确率，开放回答和中间推理分别评测。"
           }
         }
       },
@@ -5915,7 +5990,7 @@
           "note": "第 3 节区分 Pistachio-VAD 与 Pistachio-VAU；事件级、视频级描述与多异常视频由正文确认。"
         }
       ],
-      "verifiedAt": "2026-09-30",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "pistachio-data"
       ],
@@ -5954,6 +6029,16 @@
           "evidence": {
             "url": "https://arxiv.org/abs/2511.19474",
             "note": "通过可控场景、异常类型和时序叙事生成视频，构建检测与理解基准，包含事件级、视频级语义及多异常事件。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "逐帧 AUC 和 AP",
+            "事件级与视频级描述 F1"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2511.19474#page=11",
+            "note": "Pistachio · 表 2、表 5。逐帧 AUC 和 AP，事件级与视频级描述 F1。"
           }
         }
       },
@@ -6010,7 +6095,7 @@
           "note": "一手摘要核验题名、作者和研究内容；ACL Anthology 正式发表页及其 BibTeX 核验作者顺序、年份、页码和 DOI。"
         }
       ],
-      "verifiedAt": "2026-09-30",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "vane-bench-data"
       ],
@@ -6047,6 +6132,15 @@
           "evidence": {
             "url": "https://aclanthology.org/2025.findings-naacl.171/",
             "note": "以视频问答评测模型对异常的检测和定位，同时覆盖五类合成视频不一致性与真实世界异常。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "按视频来源分列问答准确率"
+          ],
+          "evidence": {
+            "url": "https://aclanthology.org/2025.findings-naacl.171.pdf#page=7",
+            "note": "VANE-Bench · `4。按视频来源分列问答准确率。"
           }
         }
       },
@@ -6777,7 +6871,7 @@
           "note": "出版社登记的 DOI 元数据：核验正式题名、有序作者、发表年份、卷期与页码。"
         }
       ],
-      "verifiedAt": "2026-10-01",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "ucfcrime-ar",
         "xdviolence-ar"
@@ -6828,6 +6922,16 @@
           "evidence": {
             "url": "https://arxiv.org/html/2307.12545v2",
             "note": "第 IV-C–IV-E 节说明短语建模辅助目标及对齐训练。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "双向 R@1、5、10",
+            "MdR 和 SumR"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2307.12545#page=7",
+            "note": "VAR · `V-A。双向 R@1、5、10，MdR 和 SumR。"
           }
         }
       },
@@ -8430,7 +8534,7 @@
           "note": "数据卡已公开测试参考答案及本地评估脚本。"
         }
       ],
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "tar-data"
       ],
@@ -8497,6 +8601,18 @@
         "evidence": {
           "url": "https://neurips.cc/virtual/2026/poster/139099",
           "note": "交通、驾驶或道路异常相关研究；图面仅用道路图标提示场景，优先于检测任务图标。"
+        }
+      },
+      "comparison": {
+        "evaluation": {
+          "values": [
+            "准确率、Scaled BERTScore F1 和时间 mIoU",
+            "十任务等权"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2608.10317#page=5",
+            "note": "TAR-Bench · `4.1。准确率、Scaled BERTScore F1 和时间 mIoU，十任务等权。"
+          }
         }
       }
     },
@@ -8816,7 +8932,7 @@
           "note": "作者预印本 Related Work 末尾明确说明扩展自 CUVA，并列出数据扩充、AnomShield 与 AnomEval；正式引文采用 IJCV 版本。"
         }
       ],
-      "verifiedAt": "2026-10-03",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "ecva"
       ],
@@ -8830,6 +8946,15 @@
           "evidence": {
             "url": "https://link.springer.com/article/10.1007/s11263-026-02983-0",
             "note": "IJCV 正式论文页核验发表信息、完整作者顺序，以及 ECVA、AnomShield 与 AnomEval 的共同贡献。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "AnomEval 评基本推理、一致性与幻觉"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2412.07183#page=8",
+            "note": "ECVA · 图 6、式 13–14。AnomEval 评基本推理、一致性与幻觉。"
           }
         }
       },
@@ -9739,7 +9864,7 @@
           "note": "作者正式 CVPR 引文标注 June 2023。"
         }
       },
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-31",
       "tasks": [
         "异常检测",
         "异常预判",
@@ -9822,6 +9947,25 @@
           "evidence": {
             "url": "https://openaccess.thecvf.com/content/CVPR2023/papers/Cao_A_New_Comprehensive_Benchmark_for_Semi-Supervised_Video_Anomaly_Detection_and_CVPR_2023_paper.pdf",
             "note": "半监督 VAD 设置使用正常训练视频。"
+          }
+        },
+        "evaluation": {
+          "values": [
+            "帧级 ROC-AUC",
+            "检测与不同长度的预判窗口分别报告"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2305.13611#page=7",
+            "note": "NWPU Campus · 表 3–5、预判窗口。帧级 ROC-AUC，检测与不同长度的预判窗口分别报告。"
+          }
+        },
+        "futureFrames": {
+          "values": [
+            "预判只看截至当前时刻的真实帧，未来帧由模型预测"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2305.13611#page=5",
+            "note": "预判定义与前后向预测模型明确区分观察帧及未观察的未来窗口。"
           }
         }
       },
@@ -11020,7 +11164,7 @@
           "note": "作者数据仓库核验 4,677 段驾驶视频、时间／空间／类别标注及数据下载入口。"
         }
       ],
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "dota"
       ],
@@ -11086,6 +11230,17 @@
       },
       "mapExclusion": {
         "note": "基础检测、预测或通用事件问答背景；转为补充阅读，不占用视频异常理解主图入口。"
+      },
+      "comparison": {
+        "evaluation": {
+          "values": [
+            "帧级 AUC 和时空定位 STAUC"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2004.03044#page=9",
+            "note": "DoTA · STAUC。帧级 AUC 和时空定位 STAUC。"
+          }
+        }
       }
     },
     {
@@ -11192,7 +11347,8 @@
       "takeaway": "把事故类别识别延伸到原因、预防与情景生成，是道路异常理解的重要早期节点。",
       "limitation": "与 TPAMI ADVersa 保留独立引用；未核实直接扩展声明前，不登记两篇之间的继承关系。",
       "links": {
-        "paper": "https://doi.org/10.1109/cvpr52733.2024.02080"
+        "paper": "https://doi.org/10.1109/cvpr52733.2024.02080",
+        "project": "https://github.com/aminKMT/MM-AU-Accident-Video"
       },
       "sources": [
         {
@@ -11202,9 +11358,13 @@
         {
           "url": "https://api.crossref.org/works/10.1109/cvpr52733.2024.02080",
           "note": "出版社登记的题名、作者顺序、DOI 与正式书目；不把 DOI 年份当作卷期年份。"
+        },
+        {
+          "url": "https://github.com/aminKMT/MM-AU-Accident-Video",
+          "note": "CVPR 2024 作者仓库及 MM-AU 数据分卷。"
         }
       ],
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-31",
       "datasetIds": [
         "mm-au"
       ],
@@ -11265,6 +11425,19 @@
         "evidence": {
           "url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Fang_Abductive_Ego-View_Accident_Video_Understanding_for_Safe_Driving_Perception_CVPR_2024_paper.pdf",
           "note": "交通、驾驶或道路异常相关研究；图面仅用道路图标提示场景，优先于检测任务图标。"
+        }
+      },
+      "comparison": {
+        "evaluation": {
+          "values": [
+            "目标检测 AP50 和 AR",
+            "原因问答准确率",
+            "生成视频 FVD 和 CLIP"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2403.00436#page=6",
+            "note": "AdVersa-SD · 任务评测。目标检测 AP50 和 AR，原因问答准确率，生成视频 FVD 和 CLIP。"
+          }
         }
       }
     },
@@ -11395,7 +11568,7 @@
           "note": "核对任务、方法、评测与配图来源。"
         }
       ],
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-31",
       "citation": {
         "key": "blackswan2025",
         "type": "inproceedings",
@@ -11448,6 +11621,17 @@
           "evidence": {
             "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf",
             "note": "原文方法或正式摘要核对该项设置。"
+          }
+        },
+        "futureFrames": {
+          "values": [
+            "Forecaster 只见事前",
+            "Detective 见事前与事后",
+            "Reporter 见全片"
+          ],
+          "evidence": {
+            "url": "https://arxiv.org/pdf/2412.05725#page=3",
+            "note": "第 3 节按三项任务指定可见的视频片段。"
           }
         }
       },
@@ -11860,7 +12044,8 @@
       ],
       "scope": "core",
       "links": {
-        "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37588"
+        "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37588",
+        "code": "https://github.com/Yanhui-Lee/IAD-R1"
       },
       "sources": [
         {
@@ -11870,9 +12055,13 @@
         {
           "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550",
           "note": "核对任务、方法、评测与配图来源。"
+        },
+        {
+          "url": "https://github.com/Yanhui-Lee/IAD-R1",
+          "note": "作者仓库提供训练脚本、模型和 Expert-AD 访问入口。"
         }
       ],
-      "verifiedAt": "2026-10-04",
+      "verifiedAt": "2026-12-31",
       "citation": {
         "key": "iadr12026",
         "type": "article",
@@ -15430,6 +15619,33 @@
           "note": "作者发布页中的数据与标注获取说明。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "帧级排序。异常帧的分数应高于正常帧。"
+          },
+          {
+            "metrics": [
+              "far"
+            ],
+            "note": "只在正常测试视频上统计误报，原文表 4 的阈值为 0.5。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/1801.04264#page=5",
+            "note": "UCF-Crime · 检测"
+          },
+          {
+            "url": "https://arxiv.org/pdf/1801.04264#page=8",
+            "note": "表 4 · 误报"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -15495,6 +15711,23 @@
           "note": "作者发布页中的数据与标注获取说明。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "ap"
+            ],
+            "note": "逐帧按暴力分数排序，越靠前的误报越影响精确率。正类为暴力帧。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2007.04687#page=11",
+            "note": "XD-Violence · `5.1"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -15536,6 +15769,10 @@
         {
           "url": "https://arxiv.org/html/2405.00181v3#S3.SS2",
           "note": "原论文 Dataset Collection 说明从 Bilibili、YouTube 收集并人工筛选、标注视频。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/fesvhtr/CUVA",
+          "note": "数据卡列出标注、测试集和原视频分包。"
         }
       ],
       "year": 2024,
@@ -15553,7 +15790,13 @@
           "url": "https://github.com/fesvhtr/CUVA",
           "note": "作者发布页中的数据与标注获取说明。"
         },
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/datasets/fesvhtr/CUVA"
+          }
+        ]
       },
       "composition": {
         "kind": "original",
@@ -15562,6 +15805,30 @@
           "url": "https://arxiv.org/html/2405.00181v3#S3.SS2",
           "note": "原论文 Dataset Collection 说明从 Bilibili、YouTube 收集并人工筛选、标注视频。"
         }
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "mmeval"
+            ],
+            "note": "结合视频，分评异常描述、原因和后果。"
+          },
+          {
+            "metrics": [
+              "bleu",
+              "rouge"
+            ],
+            "note": "对照参考文本的措辞，独立于因果判断。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2405.00181#page=6",
+            "note": "CUVA · `5.1"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -15630,6 +15897,33 @@
           "note": "HIVAU-70k/instruction 已公开训练与测试 JSONL，raw_annotations 提供标注；原视频需从 UCF-Crime 和 XD-Violence 另行获取。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "bleu",
+              "cider",
+              "meteor",
+              "rouge"
+            ],
+            "note": "分别比较片段、事件和整段视频的推理文本。"
+          },
+          {
+            "metrics": [
+              "auc",
+              "ap"
+            ],
+            "note": "Holmes-VAU 检测表按视频计分。UCF-Crime 报 AUC，XD-Violence 报 AP。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2412.06171#page=6",
+            "note": "Holmes-VAU · 表 1–2"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -15661,6 +15955,10 @@
         {
           "url": "https://github.com/jqtangust/hawk",
           "note": "作者数据发布页与使用说明。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/Jiaqi-hkust/hawk",
+          "note": "作者公开了视频、标注及训练和测试划分。"
         }
       ],
       "year": 2024,
@@ -15671,6 +15969,44 @@
         "sourceUrl": "https://raw.githubusercontent.com/jqtangust/hawk/main/figs/motivation1.png",
         "credit": "Jiaqi Tang et al. / Hawk",
         "caption": "开放场景异常问答示例。"
+      },
+      "availability": {
+        "status": "available",
+        "note": "作者公开了视频、标注及训练和测试划分。",
+        "evidence": {
+          "url": "https://github.com/jqtangust/hawk",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/datasets/Jiaqi-hkust/hawk"
+          }
+        ]
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "bleu"
+            ],
+            "note": "描述与问答分别统计 BLEU-1 至 BLEU-4。"
+          },
+          {
+            "metrics": [
+              "judge"
+            ],
+            "note": "GPT 分别评价合理性、细节和一致性，每项 0–1。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/fca83589e85cb061631b7ebc5db5d6bd-Paper-Conference.pdf#page=8",
+            "note": "HAWK · 表 1"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -15689,7 +16025,7 @@
         "参与实体",
         "位置"
       ],
-      "protocol": "使用 FVScore 检查关键视觉元素，结合人类一致性分析；不能只比较语言流畅度。原论文描述基于 UCA 的 1,544 段视频；当前公开文件另含 ECVA 来源记录，复现时须记录发布版本，不能将当前行数直接当作论文视频数。",
+      "protocol": "按事件、参与者、位置核对视觉事实，同时报告与人工评价的一致性。",
       "links": {
         "website": "https://finevau.github.io/",
         "paper": "https://ojs.aaai.org/index.php/AAAI/article/download/37790/41752"
@@ -15735,14 +16071,37 @@
       },
       "availability": {
         "status": "available",
-        "note": "作者项目页链接到此公开 Hugging Face 仓库，提供结构化文本 Parquet 测试标注；并非完整原视频打包下载。",
+        "note": "公开文本测试标注为 Parquet 文件，原视频按来源另取。",
         "evidence": {
           "url": "https://huggingface.co/datasets/joao-cardeira/FineW3",
           "note": "作者项目页链接到此公开 Hugging Face 仓库，提供结构化文本 Parquet 测试标注；并非完整原视频打包下载。"
         },
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face 标注",
+            "url": "https://huggingface.co/datasets/joao-cardeira/FineW3"
+          }
+        ]
       },
-      "usageNote": "论文基于 UCA 的 1,544 段视频，公开版本另含 ECVA 记录；复现时需固定数据版本。"
+      "usageNote": "论文基于 UCA 的 1,544 段视频，公开版本另含 ECVA 记录；复现时需固定数据版本。",
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "fvscore"
+            ],
+            "note": "逐项核对发生了什么、涉及谁、在哪里。事件可得半分。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37790/41752#page=4",
+            "note": "FineVAU · 式 2"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
+      }
     },
     {
       "id": "uca",
@@ -15807,6 +16166,42 @@
           "note": "作者仓库公开 UCF Annotation 中的文本与 JSON 标注及划分；原视频按 README 从 UCF-Crime 另行下载。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "rk-iou"
+            ],
+            "note": "语言定位看前 1 或 5 段能否命中，IoU 门槛为 0.3、0.5、0.7。"
+          },
+          {
+            "metrics": [
+              "bleu",
+              "meteor",
+              "rouge",
+              "cider"
+            ],
+            "note": "视频描述对照参考句，ROUGE 使用 L 版。"
+          },
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "多模态检测先拼接所有测试帧，再计算帧级 AUC。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2309.13925#page=5",
+            "note": "UCA · 定位与描述"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2309.13925#page=7",
+            "note": "多模态检测"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -15882,6 +16277,23 @@
           "note": "作者发布页中的数据与标注获取说明。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "anomeval"
+            ],
+            "note": "分评推理、一致性与幻觉。移除关键帧后回答仍高度一致会被扣分。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2412.07183#page=8",
+            "note": "ECVA · 图 6、式 13–14"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -15955,7 +16367,49 @@
           "url": "https://github.com/wbfwonderful/Vad-R1",
           "note": "作者发布页中的数据与标注获取说明。"
         },
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/datasets/wbfwonderful/Vad-R1"
+          }
+        ]
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "accuracy",
+              "precision",
+              "recall",
+              "f1"
+            ],
+            "note": "异常分类同时看正确率、误报和漏报。"
+          },
+          {
+            "metrics": [
+              "miou",
+              "r-iou"
+            ],
+            "note": "时间定位对比预测区间和标注区间，再看各阈值下的召回。"
+          },
+          {
+            "metrics": [
+              "bleu",
+              "meteor",
+              "rouge",
+              "judge"
+            ],
+            "note": "分别评价推理文本的词面重合与评委打分。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/abccc325c84dedf23dbe8de3f686c733-Paper-Conference.pdf#page=7",
+            "note": "Vad-R1 · 表 3"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16013,13 +16467,36 @@
           "url": "https://huggingface.co/datasets/CueBench/CueBench/tree/main",
           "note": "官方仓库公开 train、test、videos 目录，以及 train_cue_reason.json 和 test_cue_reason.json。"
         },
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-31"
       },
       "thumbnail": {
         "src": "assets/papers/cuebench.png",
         "alt": "CueBench 统一上下文异常评测框架及任务示例",
         "sourceUrl": "https://arxiv.org/html/2511.00613v1/evaluation_fig.png",
         "credit": "Yu, Yating et al. / CueBench"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "f1"
+            ],
+            "note": "检查结构化答案的字段是否齐全。内容另算语义及层级匹配分。"
+          },
+          {
+            "metrics": [
+              "tiou"
+            ],
+            "note": "时间定位和检测看预测时段与真值的重叠。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://ojs.aaai.org/index.php/AAAI/article/download/38209/42171#page=4",
+            "note": "CueBench · 式 2–4"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16042,7 +16519,7 @@
         "语义解释",
         "异常问答"
       ],
-      "protocol": "使用原版 VAGU 的问答与 JeAUG 联合评价，联合分数之外保留定位和理解单项结果；不混入扩展稿 VAGU-T。当前未核验数据下载状态。",
+      "protocol": "原版 VAGU 分报定位、问答和 JeAUG 联合分数，扩展版 VAGU-T 单列。",
       "links": {
         "website": "https://ojs.aaai.org/index.php/AAAI/article/view/42412",
         "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/42412"
@@ -16052,7 +16529,30 @@
           "url": "https://arxiv.org/abs/2507.21507",
           "note": "原稿摘要明确异常类别、解释、时间定位、视频问答与 JeAUG；正式发表身份见论文记录。"
         }
-      ]
+      ],
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "jeaug"
+            ],
+            "note": "用时间定位质量和视频长度对理解分加权。"
+          },
+          {
+            "metrics": [
+              "judge"
+            ],
+            "note": "分别评估主体、场景、经过和影响。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://ojs.aaai.org/index.php/AAAI/article/download/42412/46373#page=6",
+            "note": "VAGU · 式 8–9"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
+      }
     },
     {
       "id": "valu-data",
@@ -16091,6 +16591,10 @@
         {
           "url": "https://huggingface.co/datasets/NIRCVAD/VALU/tree/main",
           "note": "作者 README 指向 UCF-Crime 和 ECVA 掩码处理视频；未验证逐个文件及时间戳对应。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/NIRCVAD/VALU",
+          "note": "仅含 UCF 和 ECVA 两个来源的掩码处理视频，MSAD 需另行申请。"
         }
       ],
       "thumbnail": {
@@ -16101,12 +16605,48 @@
       },
       "availability": {
         "status": "partial",
-        "note": "标注表与两类源视频公开，MSAD 需申请；具体文件内容未逐个下载核验。",
+        "note": "标注表、UCF 和 ECVA 的掩码视频公开，MSAD 视频需另行申请。",
         "evidence": {
           "url": "https://github.com/Mr-xiu/VALU#data",
           "note": "作者 README 列出标注文件、字段与对应视频分发条件。"
         },
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face 视频",
+            "url": "https://huggingface.co/datasets/NIRCVAD/VALU"
+          }
+        ]
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "miou",
+              "r-iou"
+            ],
+            "note": "时序定位看平均重叠度与 0.3、0.5、0.7 三档召回。mR 取三档平均。"
+          },
+          {
+            "metrics": [
+              "judge"
+            ],
+            "note": "定位与描述任务另评细节覆盖度和一致性。"
+          },
+          {
+            "metrics": [
+              "accuracy"
+            ],
+            "note": "异常描述选择题按答对比例计分。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://aclanthology.org/2026.acl-long.56.pdf#page=5",
+            "note": "VALU · 表 2"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16114,7 +16654,7 @@
       "name": "A2Seek",
       "year": 2025,
       "venue": "NeurIPS Datasets and Benchmarks",
-      "description": "面向动态航拍视角，将异常类别、帧级时间戳和区域框与自然语言解释关联，支持时空证据定位与因果理解。",
+      "description": "航拍异常理解，含异常类别、帧级时间戳、区域框和自然语言解释。",
       "tasks": [
         "异常检测",
         "异常定位",
@@ -16130,7 +16670,7 @@
         "区域边界框",
         "自然语言解释"
       ],
-      "protocol": "区分异常判断、区域定位和解释；遵循作者场景与分布外设置，不与固定监控结果直接混排。当前未核验下载状态。",
+      "protocol": "验证集用于分布内评测（ID），测试集用于分布外评测（OOD）。分类和定位使用的划分不同。",
       "links": {
         "website": "https://2-mo.github.io/A2Seek/",
         "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html"
@@ -16138,7 +16678,23 @@
       "sources": [
         {
           "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/de02de513503962e1d21035ab50ce661-Abstract-Datasets_and_Benchmarks_Track.html",
-          "note": "一手论文确认数据集名称、标注和任务；未据论文存在推定资源已经开放下载。"
+          "note": "NeurIPS 论文给出航拍异常的类别、时空标注和语言描述。"
+        },
+        {
+          "url": "https://2-mo.github.io/A2Seek/",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/tiu2mo/A2Seek",
+          "note": "主库含逐帧标注、样本和数据划分。视频库另列 542 个 MP4 文件。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/tiu2mo/A2Seek-Videos",
+          "note": "独立视频库列出 MP4 文件、视频元数据和训练、验证、测试划分。"
+        },
+        {
+          "url": "https://github.com/2-mo/A2Seek",
+          "note": "作者 README 分别列出标注与图像主库、可选 H.264 视频库和 ID／OOD 划分。"
         }
       ],
       "thumbnail": {
@@ -16147,6 +16703,71 @@
         "sourceUrl": "https://2-mo.github.io/A2Seek/static/images/carousel1.png",
         "credit": "Mo, Mengjingcheng et al. / A2Seek / A2Seek-R1",
         "caption": "数据统计与方法综合概览。"
+      },
+      "availability": {
+        "status": "available",
+        "note": "主库含图像、逐帧标注和数据划分。视频库另列 542 个 MP4 文件。",
+        "evidence": {
+          "url": "https://github.com/2-mo/A2Seek",
+          "note": "作者 README 分列图像与标注库、视频库及 ID 和 OOD 数据划分。"
+        },
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/datasets/tiu2mo/A2Seek"
+          },
+          {
+            "label": "视频",
+            "url": "https://huggingface.co/datasets/tiu2mo/A2Seek-Videos"
+          }
+        ]
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "a2-apc"
+            ],
+            "note": "取首个预测类别的准确率，含正常类。合并 ID 与 OOD 后，10 个场景等权平均。"
+          },
+          {
+            "metrics": [
+              "miou"
+            ],
+            "note": "只用 ID。首个预测框与首个真值框算交并比，先在场景内平均，再按场景等权。"
+          },
+          {
+            "metrics": [
+              "a2-hit"
+            ],
+            "note": "只用 ID，按样本算首框 IoU 达标率。漏框计零，排除无有效真值框的样本。"
+          },
+          {
+            "metrics": [
+              "bleu",
+              "meteor",
+              "rouge",
+              "cider"
+            ],
+            "note": "生成描述与参考文本的相似度。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/de02de513503962e1d21035ab50ce661-Paper-Datasets_and_Benchmarks_Track.pdf#page=8",
+            "note": "A2Seek · 表 3"
+          },
+          {
+            "url": "https://github.com/2-mo/A2Seek/blob/17a6378ba323ffd1d02dc853ad9cb361be184429/src/a2seek/table3.py#L74-L105",
+            "note": "评测代码"
+          },
+          {
+            "url": "https://github.com/2-mo/A2Seek/blob/17a6378ba323ffd1d02dc853ad9cb361be184429/README.md#5-reproduce-table-3",
+            "note": "计分说明"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16170,7 +16791,7 @@
         "像素级掩码",
         "实例／事件／场景描述"
       ],
-      "protocol": "联合检查实例跟踪和细粒度语义，不能以描述流畅度替代轨迹正确性；本次未确认数据／模型有效下载入口。",
+      "protocol": "在同一异常实例上分别检查轨迹和语义，区分实例、事件与场景层级。",
       "links": {
         "website": "https://yarkupa.github.io/tau-bench.github.io/",
         "paper": "https://arxiv.org/abs/2608.05699"
@@ -16178,7 +16799,11 @@
       "sources": [
         {
           "url": "https://arxiv.org/abs/2608.05699",
-          "note": "一手论文确认数据集名称、标注和任务；未据论文存在推定资源已经开放下载。"
+          "note": "作者论文确认实例级轨迹、掩码与多层语义评估。"
+        },
+        {
+          "url": "https://yarkupa.github.io/tau-bench.github.io/",
+          "note": "作者项目页的 Dataset 按钮尚无下载链接。"
         }
       ],
       "thumbnail": {
@@ -16186,6 +16811,45 @@
         "alt": "TAU-Bench：图 1：关联异常实例轨迹与细粒度语义理解的基准概览。",
         "sourceUrl": "https://yarkupa.github.io/tau-bench.github.io/assets/overview.png",
         "credit": "Yang, Kepeng et al. / TAU-Bench"
+      },
+      "availability": {
+        "status": "unverified",
+        "note": "作者项目页的 Dataset 按钮尚无下载链接。",
+        "evidence": {
+          "url": "https://yarkupa.github.io/tau-bench.github.io/",
+          "note": "作者项目页的 Dataset 按钮尚无下载链接。"
+        },
+        "verifiedAt": "2026-12-31"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "recall",
+              "tiou"
+            ],
+            "note": "视频级异常检出看召回率，定位看时间段重叠。"
+          },
+          {
+            "metrics": [
+              "jf"
+            ],
+            "note": "在标注的异常时段内，平均掩码的区域和边界得分。"
+          },
+          {
+            "metrics": [
+              "tracescore"
+            ],
+            "note": "分别评价实例、事件与场景描述，矛盾的回答计零。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2608.05699#page=6",
+            "note": "TAU-Bench · Metric Design"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16209,7 +16873,7 @@
         "事件级描述",
         "视频级描述"
       ],
-      "protocol": "分别报告 VAD 与 VAU 协议；关注合成到真实的域差异及多事件子集。数据下载未在本次逐文件验证。",
+      "protocol": "分别报告 VAD 与 VAU 结果，区分合成、真实和多事件子集。",
       "links": {
         "website": "https://pistachio-video.github.io",
         "paper": "https://arxiv.org/abs/2511.19474"
@@ -16222,6 +16886,14 @@
         {
           "url": "https://arxiv.org/html/2511.19474v6",
           "note": "第 3 节区分 Pistachio-VAD 与 Pistachio-VAU；事件级、视频级描述与多异常视频由正文确认。"
+        },
+        {
+          "url": "https://pistachio-video.github.io",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/lizirulestheworld/Pistachio",
+          "note": "作者分包提供 VAD 视频、标注、特征及 VAU 数据。"
         }
       ],
       "thumbnail": {
@@ -16230,6 +16902,49 @@
         "sourceUrl": "https://arxiv.org/html/2511.19474v6/3.png",
         "credit": "Li, Jie et al. / Pistachio",
         "caption": "合成数据构建流程。"
+      },
+      "availability": {
+        "status": "available",
+        "note": "作者分包提供 VAD 视频、标注、特征及 VAU 数据。",
+        "evidence": {
+          "url": "https://pistachio-video.github.io",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/datasets/lizirulestheworld/Pistachio"
+          }
+        ]
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc",
+              "ap"
+            ],
+            "note": "VAD 按帧评价异常排序。"
+          },
+          {
+            "metrics": [
+              "f1"
+            ],
+            "note": "VAU 用语义相似度阈值判定描述命中，事件级和视频级分别统计。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2511.19474#page=11",
+            "note": "Pistachio · 表 2"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2511.19474#page=14",
+            "note": "表 5"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16252,7 +16967,7 @@
         "异常类别",
         "异常问答"
       ],
-      "protocol": "分别检查合成与真实视频子集；问答正确率不直接等价于逐帧检测 AUC。作者提供代码和数据入口，本次未逐文件验证下载。",
+      "protocol": "合成与真实视频子集分别统计。答题正确率与逐帧检测分数衡量不同任务。",
       "links": {
         "website": "https://github.com/rohit901/VANE-Bench",
         "paper": "https://aclanthology.org/2025.findings-naacl.171/"
@@ -16261,6 +16976,14 @@
         {
           "url": "https://aclanthology.org/2025.findings-naacl.171/",
           "note": "一手摘要核验题名、作者和研究内容；ACL Anthology 正式发表页及其 BibTeX 核验作者顺序、年份、页码和 DOI。"
+        },
+        {
+          "url": "https://github.com/rohit901/VANE-Bench",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/rohit901/VANE-Bench",
+          "note": "作者公开了 VQA_Data.zip 和两个 Parquet 分片。"
         }
       ],
       "thumbnail": {
@@ -16268,6 +16991,38 @@
         "alt": "VANE-Bench：VANE-Bench 的视频异常评测与问答构建流程。",
         "sourceUrl": "https://github.com/rohit901/VANE-Bench/raw/main/assets/Main_VANE-Bench%20Flow_v7.png?raw=true",
         "credit": "Gani, Hanan et al. / VANE-Bench"
+      },
+      "availability": {
+        "status": "available",
+        "note": "作者公开了 VQA_Data.zip 和两个 Parquet 分片。",
+        "evidence": {
+          "url": "https://github.com/rohit901/VANE-Bench",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/datasets/rohit901/VANE-Bench"
+          }
+        ]
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "accuracy"
+            ],
+            "note": "逐题计分，正确为 1，错误和幻觉回答为 0。按视频来源分列。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://aclanthology.org/2025.findings-naacl.171.pdf#page=7",
+            "note": "VANE-Bench · `4"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16329,6 +17084,30 @@
           "note": "作者发布页中的数据与标注获取说明。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "rk",
+              "mdr"
+            ],
+            "note": "文本和视频双向检索，分别看前 1、5、10 名的命中率和正确配对的中位名次。"
+          },
+          {
+            "metrics": [
+              "sumr"
+            ],
+            "note": "加总两个方向、三档 K 的六项召回率。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2307.12545#page=7",
+            "note": "VAR · `V-A"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16389,6 +17168,30 @@
           "note": "作者发布页中的数据与标注获取说明。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "rk",
+              "mdr"
+            ],
+            "note": "音频和视频双向检索，分别看前 1、5、10 名的命中率和正确配对的中位名次。"
+          },
+          {
+            "metrics": [
+              "sumr"
+            ],
+            "note": "加总两个方向、三档 K 的六项召回率。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2307.12545#page=7",
+            "note": "VAR · `V-A"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16413,9 +17216,9 @@
         "时序对齐描述",
         "原因与预防建议"
       ],
-      "protocol": "分别评估对象检测、事故原因回答、近事故场景恢复与预测等任务；按对应论文任务设置比较。此处提供论文入口，未核验数据下载可用性。",
+      "protocol": "按任务区分对象检测、事故原因问答、近事故场景恢复与预测。",
       "links": {
-        "website": "https://openaccess.thecvf.com/content/CVPR2024/html/Fang_Abductive_Ego-View_Accident_Video_Understanding_for_Safe_Driving_Perception_CVPR_2024_paper.html",
+        "website": "https://github.com/aminKMT/MM-AU-Accident-Video",
         "paper": "https://openaccess.thecvf.com/content/CVPR2024/html/Fang_Abductive_Ego-View_Accident_Video_Understanding_for_Safe_Driving_Perception_CVPR_2024_paper.html"
       },
       "sources": [
@@ -16426,8 +17229,60 @@
         {
           "url": "https://engagedscholarship.csuohio.edu/enece_facpub/533/",
           "note": "作者机构论文页核验 TPAMI 2026 身份、2026-02-11 发表日期，以及关系感知的视觉语言溯因推理和事故视频生成任务。"
+        },
+        {
+          "url": "https://github.com/aminKMT/MM-AU-Accident-Video",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/JeffreyChou/MM-AU",
+          "note": "作者提供 CAP、DADA 视频分卷、文本标注表和目标检测数据。"
         }
-      ]
+      ],
+      "availability": {
+        "status": "available",
+        "note": "作者提供 CAP、DADA 视频分卷、文本标注表和目标检测数据。",
+        "evidence": {
+          "url": "https://github.com/aminKMT/MM-AU-Accident-Video",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/datasets/JeffreyChou/MM-AU"
+          }
+        ]
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "accuracy"
+            ],
+            "note": "事故原因选择题按答对比例计分。"
+          },
+          {
+            "metrics": [
+              "ap"
+            ],
+            "note": "对象检测报告 AP50 和平均召回率 AR，评价目标框。"
+          },
+          {
+            "metrics": [
+              "fvd"
+            ],
+            "note": "生成视频比较特征分布，另用 CLIP 评价文本与画面的对齐。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2403.00436#page=6",
+            "note": "AdVersa-SD · 任务评测"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
+      }
     },
     {
       "id": "tar-data",
@@ -16489,7 +17344,7 @@
           "url": "https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning",
           "note": "数据卡与文件列表。"
         },
-        "verifiedAt": "2026-12-24"
+        "verifiedAt": "2026-12-31"
       },
       "usageNote": "测试参考答案及本地评估脚本已公开，原视频按来源另行获取。",
       "thumbnail": {
@@ -16497,6 +17352,35 @@
         "alt": "Figure 1: TAR 与 TAR-Bench 交通异常多任务标注示意（作者预印本）",
         "sourceUrl": "https://arxiv.org/html/2608.10317v3/TAR-teaser-2a-.png",
         "credit": "Han Zhang et al. / TAR / TAR-Bench"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "accuracy"
+            ],
+            "note": "判断题和选择题按答对比例计分。"
+          },
+          {
+            "metrics": [
+              "bertscore"
+            ],
+            "note": "七项开放回答采用重标定后的 BERTScore F1。"
+          },
+          {
+            "metrics": [
+              "miou"
+            ],
+            "note": "时间定位取区间平均交并比。十项任务先换成百分数，再等权平均。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2608.10317#page=5",
+            "note": "TAR-Bench · `4.1"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16561,7 +17445,39 @@
         },
         "verifiedAt": "2026-10-03"
       },
-      "usageNote": "作者仓库尚未发布数据文件或下载入口。"
+      "usageNote": "作者仓库尚未发布数据文件或下载入口。",
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "accuracy"
+            ],
+            "note": "多选项问答按答对比例计分。"
+          },
+          {
+            "metrics": [
+              "bleu",
+              "rouge",
+              "meteor"
+            ],
+            "note": "开放回答按参考文本评估词面重合。"
+          },
+          {
+            "metrics": [
+              "bertscore",
+              "judge"
+            ],
+            "note": "中间推理另看语义相似度与模型评分。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2601.10165#page=9",
+            "note": "Vad-R1-Plus · `4.1.2"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
+      }
     },
     {
       "id": "ucsd-ped1-ped2",
@@ -16613,7 +17529,35 @@
         },
         "verifiedAt": "2026-10-03"
       },
-      "usageNote": "Ped1 原始像素标注仅覆盖 10 个测试片段，Ped2 覆盖全部 12 个。"
+      "usageNote": "Ped1 原始像素标注仅覆盖 10 个测试片段，Ped2 覆盖全部 12 个。",
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "Ped2 的后续评测分别报告拼接全部帧的 Micro 和逐视频平均的 Macro。"
+          },
+          {
+            "metrics": [
+              "rbdc",
+              "tbdc"
+            ],
+            "note": "补充定位协议分别统计区域命中和轨迹覆盖，需对应的空间与轨迹标注。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2008.12328#page=12",
+            "note": "Georgescu 等 · Ped2"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2008.12328#page=8",
+            "note": "评测定义"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
+      }
     },
     {
       "id": "shanghaitech",
@@ -16664,6 +17608,34 @@
           "note": "作者页提供 Google Drive 与 OneDrive 下载入口。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "ShanghaiTech 的后续评测分别报告拼接全部帧的 Micro 和逐视频平均的 Macro。"
+          },
+          {
+            "metrics": [
+              "rbdc",
+              "tbdc"
+            ],
+            "note": "补充定位协议分别统计区域命中和轨迹覆盖，需对应的空间与轨迹标注。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2008.12328#page=10",
+            "note": "Georgescu 等 · ShanghaiTech"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2008.12328#page=8",
+            "note": "评测定义"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16715,7 +17687,24 @@
         },
         "verifiedAt": "2026-10-03"
       },
-      "usageNote": "官方 README 仅确认抽帧包已上传，划分与标注文件的发布状态仍待确认。"
+      "usageNote": "官方 README 仅确认抽帧包已上传，划分与标注文件的发布状态仍待确认。",
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "弱监督训练使用视频标签，测试按帧评价异常分数的排序。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2008.08944#page=6",
+            "note": "WSAL · Evaluation Metrics"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
+      }
     },
     {
       "id": "ubnormal",
@@ -16762,6 +17751,30 @@
           "note": "作者仓库提供 Google Drive 下载、划分脚本，并明确测试集 ground truth 已发布。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "帧级 Micro 与 Macro 分列。测试异常类别和训练类别不重合。"
+          },
+          {
+            "metrics": [
+              "rbdc",
+              "tbdc"
+            ],
+            "note": "区域命中和轨迹覆盖分别评价空间定位与持续检出。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2111.08644#page=6",
+            "note": "UBnormal · Evaluation measures"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16810,7 +17823,28 @@
         },
         "verifiedAt": "2026-10-03"
       },
-      "usageNote": "原视频需提交申请并经作者审核；I3D 与 Video-Swin 特征可直接下载。"
+      "usageNote": "原视频需提交申请并经作者审核；I3D 与 Video-Swin 特征可直接下载。",
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "仅正常训练的实验报告 Micro 和 Macro，弱监督实验用 Micro。两套划分单列。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://papers.neurips.cc/paper_files/paper/2024/file/a3c5af1f56fc73eef1ba0f442739f5ca-Paper-Datasets_and_Benchmarks_Track.pdf#page=7",
+            "note": "MSAD · 正常训练"
+          },
+          {
+            "url": "https://papers.neurips.cc/paper_files/paper/2024/file/a3c5af1f56fc73eef1ba0f442739f5ca-Paper-Datasets_and_Benchmarks_Track.pdf#page=9",
+            "note": "弱监督实验"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
+      }
     },
     {
       "id": "nwpu-campus",
@@ -16861,6 +17895,27 @@
           "note": "作者页提供百度网盘和 Google Drive 下载，标示完整视频约 76.6 GB。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "检测评当前帧。预判评未来窗口内是否出现异常，按预判时长分别报告。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2305.13611#page=7",
+            "note": "NWPU Campus · 表 3–5"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2305.13611#page=5",
+            "note": "预判窗口"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16907,6 +17962,34 @@
           "note": "作者页分别提供 Avenue Dataset 与 Ground truth 下载入口。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "Avenue 的后续评测分别报告拼接全部帧的 Micro 和逐视频平均的 Macro。"
+          },
+          {
+            "metrics": [
+              "rbdc",
+              "tbdc"
+            ],
+            "note": "补充定位协议分别统计区域命中和轨迹覆盖，需对应的空间与轨迹标注。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2008.12328#page=9",
+            "note": "Georgescu 等 · Avenue"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2008.12328#page=8",
+            "note": "评测定义"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -16955,12 +18038,12 @@
       },
       "availability": {
         "status": "available",
-        "note": "作者项目链接至 Hugging Face 数据发布入口，未逐包下载。",
+        "note": "作者在 Hugging Face 分包提供视频数据。",
         "evidence": {
           "url": "https://huggingface.co/datasets/guoliz/Phys-AD",
-          "note": "作者项目链接至 Hugging Face 数据发布入口，未逐包下载。"
+          "note": "作者数据仓库列出 Phys_AD_Data 压缩分包。"
         },
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-31"
       },
       "thumbnail": {
         "src": "assets/papers/phys-ad.png",
@@ -16969,7 +18052,32 @@
         "sourceUrl": "https://openaccess.thecvf.com/content/CVPR2025/papers/Li_Towards_Visual_Discrimination_and_Reasoning_of_Real-World_Physical_Dynamics_Physics-Grounded_CVPR_2025_paper.pdf#page=1",
         "credit": "Li, Wenqiao et al. / Phys-AD"
       },
-      "usageNote": "论文统计为 6,434 段，项目页列 6,359 段；复现请以实际下载版本及划分清单为准。"
+      "usageNote": "论文统计为 6,434 段，项目页列 6,359 段；复现请以实际下载版本及划分清单为准。",
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc",
+              "ap",
+              "accuracy"
+            ],
+            "note": "每段视频一次判断。分别看排序、正类检出和分类准确率。"
+          },
+          {
+            "metrics": [
+              "paeval"
+            ],
+            "note": "除分类外，分别评价对物理现象的描述和对异常原因的解释。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2503.03562#page=7",
+            "note": "Phys-AD · `4.3"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
+      }
     },
     {
       "id": "mmad-data",
@@ -17023,7 +18131,7 @@
           "url": "https://huggingface.co/datasets/jiang-cc/MMAD",
           "note": "作者仓库与 Hugging Face 提供数据、评测代码与领域知识文件。"
         },
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-31"
       },
       "thumbnail": {
         "src": "assets/papers/mmad.png",
@@ -17031,6 +18139,35 @@
         "caption": "MMAD 七项任务的图像与多项选择问答示例。原文 Figure 2。",
         "sourceUrl": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d91ffbe9c126765755ff52d36b715683-Paper-Conference.pdf#page=3",
         "credit": "Jiang, Xi et al. / MMAD"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "accuracy"
+            ],
+            "note": "七项任务分列。异常判断先算正常和异常两类的准确率，再等权平均。"
+          },
+          {
+            "metrics": [
+              "precision",
+              "recall",
+              "f1"
+            ],
+            "note": "附录对异常判断补充精确率、召回率和 F1。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d91ffbe9c126765755ff52d36b715683-Paper-Conference.pdf#page=7",
+            "note": "MMAD · 表 2"
+          },
+          {
+            "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d91ffbe9c126765755ff52d36b715683-Paper-Conference.pdf#page=18",
+            "note": "附录 A.7"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -17084,6 +18221,16 @@
           "note": "作者项目提供训练资源下载清单，仓库提供数据配置与训练脚本；未逐包下载。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "role": "指令微调数据。检测和推理的测试结果见 VisA-D&R 等评测集。",
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2502.07601#page=7",
+            "note": "Anomaly-OV · 训练设置"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -17138,6 +18285,34 @@
           "note": "作者项目提供 Benchmark 下载入口，仓库提供独立检测与推理评测脚本；未下载整包。"
         },
         "verifiedAt": "2026-10-03"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "accuracy",
+              "precision",
+              "recall",
+              "f1"
+            ],
+            "note": "单词回答用于判断是否存在异常。"
+          },
+          {
+            "metrics": [
+              "rouge",
+              "sbert",
+              "judge"
+            ],
+            "note": "缺陷描述看 ROUGE-L、SBERT 与 GPT-Score。复杂推理另报后两项。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2502.07601#page=8",
+            "note": "Anomaly-OV · 表 4"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -17187,13 +18362,39 @@
         }
       },
       "availability": {
-        "status": "available",
-        "note": "作者仓库链接 Hugging Face 数据集，并说明视频与训练／测试问答文件结构；未逐包下载。",
+        "status": "gated",
+        "note": "需签署学术使用协议，发送给作者并在 Hugging Face 申请访问。",
         "evidence": {
           "url": "https://huggingface.co/datasets/harryhsing/AV-TAU",
-          "note": "作者仓库链接 Hugging Face 数据集，并说明视频与训练／测试问答文件结构；未逐包下载。"
+          "note": "数据卡列出许可协议和申请步骤。文件清单含训练与测试问答及八个视频分包。"
         },
-        "verifiedAt": "2026-10-03"
+        "verifiedAt": "2026-12-31"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "bleu",
+              "rouge",
+              "moverscore",
+              "bertscore"
+            ],
+            "note": "五项任务分别比较生成回答和参考文本。"
+          },
+          {
+            "metrics": [
+              "judge"
+            ],
+            "note": "GPT-Eval 由 GPT-4o 对照问题与参考答案评分。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xing_EchoTraffic_Enhancing_Traffic_Anomaly_Understanding_with_Audio-Visual_Insights_CVPR_2025_paper.pdf#page=7",
+            "note": "EchoTraffic · 表 2"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -17255,6 +18456,29 @@
         "caption": "Figure 2：DoTA 数据样例及异常对象框，取自早期作者预印本，不代表 TPAMI 新增方法框架。",
         "sourceUrl": "https://arxiv.org/pdf/2004.03044#page=5",
         "credit": "Yu Yao et al. / DoTA author preprint (2020)"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "auc"
+            ],
+            "note": "按帧评价异常排序。"
+          },
+          {
+            "metrics": [
+              "stauc"
+            ],
+            "note": "命中帧按真实区域内的异常分数占比加权，同时考察时间和位置。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2004.03044#page=9",
+            "note": "DoTA · STAUC"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -17306,6 +18530,23 @@
           "note": "Data Access 申请说明。"
         },
         "verifiedAt": "2026-10-04"
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "accuracy"
+            ],
+            "note": "按题统计答对比例。二选一、四选一的随机基线分别为 50% 和 25%。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2103.15538#page=8",
+            "note": "SUTD-TrafficQA · 表 2"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -17339,6 +18580,26 @@
         {
           "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf",
           "note": "原文数据与实验章节。"
+        },
+        {
+          "url": "https://blackswan.cs.ubc.ca/",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        {
+          "url": "https://huggingface.co/collections/UBC-ViL/black-swan-abductive-and-defeasible-reasoning",
+          "note": "选择、判断和生成三种题型分库发布，需登录 Hugging Face 并接受访问条件。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/UBC-ViL/BlackSwanSuite-MCQ",
+          "note": "作者数据卡及 MCQ 验证和测试文件清单。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/UBC-ViL/BlackSwanSuite-YN",
+          "note": "作者数据卡及 YN 验证和测试文件清单。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/UBC-ViL/BlackSwanSuite-Gen",
+          "note": "作者数据卡及 Gen 验证和测试文件清单。"
         }
       ],
       "composition": {
@@ -17348,6 +18609,44 @@
           "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Chinchure_Black_Swan_Abductive_and_Defeasible_Video_Reasoning_in_Unpredictable_Events_CVPR_2025_paper.pdf",
           "note": "原文数据与实验章节。"
         }
+      },
+      "availability": {
+        "status": "gated",
+        "note": "选择、判断和生成三种题型分库发布，需登录 Hugging Face 并接受访问条件。",
+        "evidence": {
+          "url": "https://huggingface.co/datasets/UBC-ViL/BlackSwanSuite-MCQ",
+          "note": "作者发布的选择题数据卡列明访问条件。"
+        },
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/collections/UBC-ViL/black-swan-abductive-and-defeasible-reasoning"
+          }
+        ]
+      },
+      "evaluation": {
+        "rows": [
+          {
+            "metrics": [
+              "accuracy"
+            ],
+            "note": "选择题和判断题分别算准确率，区分三种可见时段。"
+          },
+          {
+            "metrics": [
+              "judge"
+            ],
+            "note": "生成题的 LLM-Match 平均各回答配对分。CLIP 则取最佳配对，另有人评。"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2412.05725#page=5",
+            "note": "BlackSwanSuite · `5.1"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -17369,7 +18668,7 @@
         "物体类别",
         "缺陷类型"
       ],
-      "protocol": "按论文的零样本和缺陷类型设置评测，不将类别与缺陷类型混为同一统计口径。",
+      "protocol": "区分物体类别和缺陷类型。比较零样本检测时核对训练来源与目标测试集。",
       "links": {
         "website": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.html",
         "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.html"
@@ -17387,6 +18686,20 @@
           "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.pdf",
           "note": "原文数据与实验章节。"
         }
+      },
+      "evaluation": {
+        "role": "缺陷类型特征用于聚类和生成提示。论文表 1 的图像级 AUROC 来自各目标测试集。",
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2508.03088#page=4",
+            "note": "ADSeeker · `4"
+          },
+          {
+            "url": "https://arxiv.org/pdf/2508.03088#page=6",
+            "note": "表 1"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -17425,6 +18738,16 @@
           "url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_ADSeeker_A_Knowledge-Grounded_Reasoning_Framework_for_Industry_Anomaly_Detection_and_CVPR_2026_paper.pdf",
           "note": "原文数据与实验章节。"
         }
+      },
+      "evaluation": {
+        "role": "检索知识库。须区分可检索的知识和用于测试的图像。",
+        "sources": [
+          {
+            "url": "https://arxiv.org/pdf/2508.03088#page=4",
+            "note": "ADSeeker · `3–4"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     },
     {
@@ -17451,13 +18774,21 @@
       ],
       "protocol": "作为 PA-SFT 训练数据；训练和跨数据集测试分别统计，不把结构化匹配奖励视作独立因果解释评分。",
       "links": {
-        "website": "https://ojs.aaai.org/index.php/AAAI/article/view/37588",
+        "website": "https://github.com/Yanhui-Lee/IAD-R1",
         "paper": "https://ojs.aaai.org/index.php/AAAI/article/view/37588"
       },
       "sources": [
         {
           "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550",
           "note": "原文数据与实验章节。"
+        },
+        {
+          "url": "https://github.com/Yanhui-Lee/IAD-R1",
+          "note": "作者发布页提供数据入口与访问说明。"
+        },
+        {
+          "url": "https://huggingface.co/datasets/yanhui01/Expert-AD",
+          "note": "Hugging Face 数据卡列明访问条件。"
         }
       ],
       "composition": {
@@ -17467,6 +18798,31 @@
           "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550",
           "note": "原文数据与实验章节。"
         }
+      },
+      "availability": {
+        "status": "gated",
+        "note": "需登录 Hugging Face 并申请访问。作者另有修订版描述，复现时核对版本。",
+        "evidence": {
+          "url": "https://huggingface.co/datasets/yanhui01/Expert-AD",
+          "note": "数据卡要求同意共享账号信息，访问由作者审核。"
+        },
+        "verifiedAt": "2026-12-31",
+        "resources": [
+          {
+            "label": "Hugging Face",
+            "url": "https://huggingface.co/datasets/yanhui01/Expert-AD"
+          }
+        ]
+      },
+      "evaluation": {
+        "role": "PA-SFT 的训练数据。跨数据集准确率和训练奖励分开记录。",
+        "sources": [
+          {
+            "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37588/41550#page=4",
+            "note": "IAD-R1 · PA-SFT"
+          }
+        ],
+        "verifiedAt": "2026-12-31"
       }
     }
   ],
@@ -18136,6 +19492,428 @@
           "note": "指标元评测：保持事件语义但改变措辞，评分是否稳定？类别引导是否引入额外偏差？"
         }
       ]
+    }
+  ],
+  "metrics": [
+    {
+      "id": "auc",
+      "name": "ROC-AUC",
+      "group": "检测与分类",
+      "direction": "higher",
+      "meaning": "随机取一对异常和正常样本，异常得分更高的概率。同分计半。",
+      "caveat": "帧级 Micro 拼接全部帧再算，Macro 逐视频算后等权平均。只有一类的视频无法单独算 AUC，须核对处理方式。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2008.12328#page=8",
+        "note": "Georgescu 等 · `4.2"
+      }
+    },
+    {
+      "id": "ap",
+      "name": "AP",
+      "group": "检测与分类",
+      "direction": "higher",
+      "meaning": "按异常分数从高到低排序，用召回率的增量加权每一步的精确率。",
+      "caveat": "这里采用非插值 AP。异常占比、插值和并列分数的处理都会影响结果，梯形积分的 PR-AUC 可能不同。",
+      "evidence": {
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html",
+        "note": "平均精度的非插值定义"
+      }
+    },
+    {
+      "id": "far",
+      "name": "FAR",
+      "group": "检测与分类",
+      "direction": "lower",
+      "meaning": "在指定阈值下，正常样本被误报为异常的比例。",
+      "caveat": "核对阈值与分母。按正常帧算的比例和每小时误报次数单位不同。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/1801.04264#page=8",
+        "note": "UCF-Crime · 表 4"
+      }
+    },
+    {
+      "id": "accuracy",
+      "name": "Accuracy",
+      "group": "检测与分类",
+      "direction": "higher",
+      "meaning": "预测正确的样本数占全部样本的比例。",
+      "caveat": "逐题、逐视频和各类别等权平均会给出不同结果。正常样本多时还要看异常召回率。",
+      "evidence": {
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.accuracy_score.html",
+        "note": "分类准确率"
+      }
+    },
+    {
+      "id": "precision",
+      "name": "Precision",
+      "group": "检测与分类",
+      "direction": "higher",
+      "meaning": "发出的警报里，有多少确实是异常。",
+      "caveat": "先确认正类和报警阈值。少报也可能得到很高的精确率。",
+      "evidence": {
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html",
+        "note": "精确率"
+      }
+    },
+    {
+      "id": "recall",
+      "name": "Recall",
+      "group": "检测与分类",
+      "direction": "higher",
+      "meaning": "真实异常里，有多少被找到了。",
+      "caveat": "帧、事件和整段视频的分母不同。一起看误报或精确率。",
+      "evidence": {
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html",
+        "note": "召回率"
+      }
+    },
+    {
+      "id": "f1",
+      "name": "F1",
+      "group": "检测与分类",
+      "direction": "higher",
+      "meaning": "精确率和召回率的调和平均值，任一项偏低都会拉低分数。",
+      "caveat": "固定判定阈值和平均方式。事件匹配还须固定时间重叠或语义相似度门槛。",
+      "evidence": {
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.precision_recall_fscore_support.html",
+        "note": "F1 的定义与平均方式"
+      }
+    },
+    {
+      "id": "a2-apc",
+      "name": "APc",
+      "group": "检测与分类",
+      "direction": "higher",
+      "meaning": "A2Seek 表 3 的分类列。首个预测类别完全匹配才算对，含 Normal。先算场景准确率，再等权平均。",
+      "caveat": "作者复现脚本合并 ID 和 OOD 后平均 10 个场景。这里不对置信度排序，不能按常规 AP 解读。",
+      "evidence": {
+        "url": "https://github.com/2-mo/A2Seek/blob/17a6378ba323ffd1d02dc853ad9cb361be184429/README.md#5-reproduce-table-3",
+        "note": "A2Seek · 表 3 复现说明"
+      }
+    },
+    {
+      "id": "miou",
+      "name": "mIoU",
+      "group": "定位与跟踪",
+      "direction": "higher",
+      "meaning": "预测和真值的交集除以并集，再对指定样本取平均。",
+      "caveat": "先看比较的是时间段、框还是掩码，再查缺失预测、无目标样本和平均方式。",
+      "evidence": {
+        "url": "https://aclanthology.org/2026.acl-long.56.pdf#page=5",
+        "note": "VALU · 表 2 和 `3.3"
+      }
+    },
+    {
+      "id": "tiou",
+      "name": "tIoU",
+      "group": "定位与跟踪",
+      "direction": "higher",
+      "meaning": "预测时间段与真实时间段的重叠时长，除以两段的并集时长。",
+      "caveat": "多事件要先确定如何配对。边界偏差相同时，短事件的分数下降更多。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2608.05699#page=6",
+        "note": "TAU-Bench · Metric Design"
+      }
+    },
+    {
+      "id": "r-iou",
+      "name": "R@τ",
+      "group": "定位与跟踪",
+      "direction": "higher",
+      "meaning": "时间重叠 tIoU 达到阈值 τ 的目标或查询所占比例。",
+      "caveat": "R@0.5 中的 0.5 指重叠阈值。核对候选数和多事件匹配规则。",
+      "evidence": {
+        "url": "https://aclanthology.org/2026.acl-long.56.pdf#page=5",
+        "note": "VALU · 表 2"
+      }
+    },
+    {
+      "id": "rk-iou",
+      "name": "R@K, IoU≥τ",
+      "group": "定位与跟踪",
+      "direction": "higher",
+      "meaning": "每条查询的前 K 个时间段中，至少有一个与真值重叠达标的查询比例。",
+      "caveat": "K 是候选数，τ 是时间重叠阈值。固定二者再比较。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2309.13925#page=5",
+        "note": "UCA · 时序定位"
+      }
+    },
+    {
+      "id": "a2-hit",
+      "name": "AP@τ",
+      "group": "定位与跟踪",
+      "direction": "higher",
+      "meaning": "A2Seek 表 3 的定位列。首个预测框与首个真值框的 IoU 达到阈值的样本占比。",
+      "caveat": "仅用 ID。缺预测计零，无有效真值框的样本排除。表头 0.00 对应阈值 0.0001。",
+      "evidence": {
+        "url": "https://github.com/2-mo/A2Seek/blob/17a6378ba323ffd1d02dc853ad9cb361be184429/README.md#5-reproduce-table-3",
+        "note": "A2Seek · 表 3 复现说明"
+      }
+    },
+    {
+      "id": "jf",
+      "name": "J&F",
+      "group": "定位与跟踪",
+      "direction": "higher",
+      "meaning": "掩码区域交并比 J 与轮廓 F 分数的平均，兼顾覆盖和边界。",
+      "caveat": "核对跟踪区间和缺失掩码的计分。给定真值时间段会排除找错时段的影响。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2608.05699#page=6",
+        "note": "TAU-Bench · Metric Design"
+      }
+    },
+    {
+      "id": "rbdc",
+      "name": "RBDC",
+      "group": "定位与跟踪",
+      "direction": "higher",
+      "meaning": "按区域计分。每帧的真实异常区域与预测区域重叠达标才算检出。",
+      "caveat": "比较检出率随每帧误报数的变化，核对 IoU 门槛与曲线积分范围。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/1902.05872#page=5",
+        "note": "Street Scene · 区域检测准则"
+      }
+    },
+    {
+      "id": "tbdc",
+      "name": "TBDC",
+      "group": "定位与跟踪",
+      "direction": "higher",
+      "meaning": "按轨迹计分。真实轨迹中被检出的区域比例达到门槛，才算找到整条轨迹。",
+      "caveat": "要同时核对区域重叠门槛、轨迹覆盖比例和每帧误报的积分范围。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/1902.05872#page=5",
+        "note": "Street Scene · 轨迹检测准则"
+      }
+    },
+    {
+      "id": "stauc",
+      "name": "STAUC",
+      "group": "定位与跟踪",
+      "direction": "higher",
+      "meaning": "将命中帧中落在真实异常区域内的异常分数占比计入真阳性率，再对时空 ROC 曲线积分。",
+      "caveat": "同样能找对时间的模型，若分数集中在背景，时空得分会更低。核对分数图和区域定义。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2004.03044#page=9",
+        "note": "DoTA · 时空 ROC"
+      }
+    },
+    {
+      "id": "bleu",
+      "name": "BLEU",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "统计生成文本中与参考答案吻合的连续词组，过短的回答会被扣分。",
+      "caveat": "BLEU-1 到 BLEU-4 的词组长度不同。还要核对分词、平滑与语料级汇总。",
+      "evidence": {
+        "url": "https://aclanthology.org/P02-1040/",
+        "note": "Papineni 等 · BLEU"
+      }
+    },
+    {
+      "id": "meteor",
+      "name": "METEOR",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "对齐候选与参考文本中的词，综合精确率、召回率和词序碎片化惩罚。",
+      "caveat": "词干和同义词匹配取决于语言资源和版本。",
+      "evidence": {
+        "url": "https://aclanthology.org/W05-0909/",
+        "note": "Banerjee 与 Lavie · METEOR"
+      }
+    },
+    {
+      "id": "rouge",
+      "name": "ROUGE",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "衡量生成文本与参考文本的重合。ROUGE-N 看连续词组，ROUGE-L 看最长公共子序列。",
+      "caveat": "核对具体变体、召回率或 F 分数。相似措辞仍可能把因果方向说反。",
+      "evidence": {
+        "url": "https://aclanthology.org/W04-1013/",
+        "note": "Lin · ROUGE"
+      }
+    },
+    {
+      "id": "cider",
+      "name": "CIDEr",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "按词组在语料中的稀有程度加权，衡量描述与参考描述的一致性。",
+      "caveat": "参考描述数量、统计词频所用的语料和 CIDEr-D 版本都会影响分数。",
+      "evidence": {
+        "url": "https://arxiv.org/abs/1411.5726",
+        "note": "Vedantam 等 · CIDEr"
+      }
+    },
+    {
+      "id": "bertscore",
+      "name": "BERTScore",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "用上下文向量匹配候选与参考中的词元，可报告精确率、召回率和 F1。",
+      "caveat": "固定编码器、层、权重与重标定方式。语义相近的描述也可能含有事实错误。",
+      "evidence": {
+        "url": "https://arxiv.org/abs/1904.09675",
+        "note": "Zhang 等 · BERTScore"
+      }
+    },
+    {
+      "id": "sbert",
+      "name": "SBERT",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "把两句文本分别编码为向量，再比较句子相似度。",
+      "caveat": "核对模型和相似度函数。句子相似度无法单独验证视频中的证据。",
+      "evidence": {
+        "url": "https://aclanthology.org/D19-1410/",
+        "note": "Reimers 与 Gurevych · Sentence-BERT"
+      }
+    },
+    {
+      "id": "moverscore",
+      "name": "MoverScore",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "衡量把生成文本的上下文表示对齐到参考文本所需的移动成本，转成相似度分数。",
+      "caveat": "固定词组长度、编码器和词频权重。",
+      "evidence": {
+        "url": "https://aclanthology.org/D19-1053/",
+        "note": "Zhao 等 · MoverScore"
+      }
+    },
+    {
+      "id": "judge",
+      "name": "模型评分",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "由指定模型按评分标准核对生成结果，可分别评价事实、细节或推理。",
+      "caveat": "比较前固定评委版本、提示词、可见视频与参考答案、评分尺度。只看文本的评委无法核实画面。",
+      "evidence": {
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/fca83589e85cb061631b7ebc5db5d6bd-Paper-Conference.pdf#page=8",
+        "note": "HAWK · GPT-Guided 评分示例"
+      }
+    },
+    {
+      "id": "mmeval",
+      "name": "MMEval",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "CUVA 用多模态评委结合视频和参考答案，对描述、原因和后果分别评分。",
+      "caveat": "核对题型提示词、评委与关键片段采样。各项分数应分别阅读。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2405.00181#page=6",
+        "note": "CUVA · `5.1"
+      }
+    },
+    {
+      "id": "anomeval",
+      "name": "AnomEval",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "ECVA 评估基本推理、回答一致性和幻觉，移除关键帧后还会检查回答变化。",
+      "caveat": "分别看各分项与干预方式。不能把它和 CUVA 的 MMEval 按同一量表排名。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2412.07183#page=8",
+        "note": "ECVA · 图 6"
+      }
+    },
+    {
+      "id": "fvscore",
+      "name": "FV-Score",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "FineW3 逐项检查事件、参与者与位置，再按三个维度的权重汇总。",
+      "caveat": "事件允许部分得分，人物与位置按二值匹配。核对权重和评委。",
+      "evidence": {
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/37790/41752#page=4",
+        "note": "FineVAU · 式 2"
+      }
+    },
+    {
+      "id": "jeaug",
+      "name": "JeAUG",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "VAGU 将理解分乘以定位系数，系数由时间 IoU 和视频长度决定，上限为 1。",
+      "caveat": "相同联合分可能来自不同的定位与描述表现，需并看两项。",
+      "evidence": {
+        "url": "https://ojs.aaai.org/index.php/AAAI/article/download/42412/46373#page=6",
+        "note": "VAGU · 式 8–9"
+      }
+    },
+    {
+      "id": "tracescore",
+      "name": "TraceScore",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "TAU-Bench 用语义评委打分。词面支持不足会扣分，与参考矛盾则置零。",
+      "caveat": "分别看实例、事件和场景语义。轨迹掩码另看 J&F。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2608.05699#page=6",
+        "note": "TAU-Bench · Metric Design"
+      }
+    },
+    {
+      "id": "paeval",
+      "name": "PAEval",
+      "group": "文本与推理",
+      "direction": "higher",
+      "meaning": "Phys-AD 分别评估异常判断、现象描述和物理原因解释。",
+      "caveat": "描述对了现象仍可能解释错物理规律，需保留分项。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2503.03562#page=7",
+        "note": "Phys-AD · `4.3"
+      }
+    },
+    {
+      "id": "rk",
+      "name": "R@K",
+      "group": "检索与生成",
+      "direction": "higher",
+      "meaning": "有多少查询能在前 K 个候选中找到正确配对。",
+      "caveat": "固定检索方向、候选库与正例定义。这里的 K 是名次，和时序定位的 IoU 阈值含义不同。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2307.12545#page=7",
+        "note": "VAR · 检索协议"
+      }
+    },
+    {
+      "id": "mdr",
+      "name": "MdR",
+      "group": "检索与生成",
+      "direction": "lower",
+      "meaning": "正确配对在候选列表中的名次中位数。",
+      "caveat": "先核对候选库大小、排序方向和多正例规则。中位数会掩盖排在末尾的失败样例。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2307.12545#page=7",
+        "note": "VAR · 检索协议"
+      }
+    },
+    {
+      "id": "sumr",
+      "name": "SumR",
+      "group": "检索与生成",
+      "direction": "higher",
+      "meaning": "把协议指定的多组召回率相加。",
+      "caveat": "核对 K 的集合、检索方向与百分比单位。总和可以超过 100%。",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2307.12545#page=7",
+        "note": "VAR · 检索协议"
+      }
+    },
+    {
+      "id": "fvd",
+      "name": "FVD",
+      "group": "检索与生成",
+      "direction": "lower",
+      "meaning": "用视频特征分布之间的距离衡量生成视频与真实视频的总体差异。",
+      "caveat": "固定特征网络、采样帧数和样本量。分布相近也可能没有按给定原因生成。",
+      "evidence": {
+        "url": "https://arxiv.org/abs/1812.01717",
+        "note": "Unterthiner 等 · FVD"
+      }
     }
   ]
 }

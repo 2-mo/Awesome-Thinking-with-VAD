@@ -7,6 +7,10 @@ declare module "virtual:vad-notes" {
   export default data;
 }
 declare module "virtual:vad-datasets" {
-  const data: import("./types").Dataset[];
+  const data: ReturnType<typeof import("./build-atlas").buildDatasets>;
+  export default data;
+}
+declare module "virtual:vad-metrics" {
+  const data: import("./types").Metric[];
   export default data;
 }
