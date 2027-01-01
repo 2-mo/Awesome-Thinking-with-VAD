@@ -30,7 +30,7 @@ const displayName = (field: keyof Filters, value: string | boolean) => {
 
 export function activeFilters(reader: Reader) {
   return (Object.keys(clearFilters) as (keyof Filters)[]).filter(key =>
-    reader.state[key] && !(key === "cluster" && reader.state.view === "map") && !(key === "q" && reader.state.view !== "map"));
+    reader.state[key] && key !== "cluster" && !(key === "q" && reader.state.view !== "map"));
 }
 
 export function FilterTags({ reader }: { reader: Reader }) {
@@ -48,7 +48,7 @@ function Options({ reader, source, count, close }: Props & { close: () => void }
   return <>
     <div className="pop-heading">筛选论文<button type="button" className="icon-button" aria-label="关闭筛选" onClick={close}>
       <Icon name="close" /></button></div>
-    {(Object.keys(fields) as Field[]).filter(key => !map || key !== "cluster").map(key => {
+    {(Object.keys(fields) as Field[]).filter(key => key !== "cluster").map(key => {
       const values = available(key).flatMap(p => optionsOf(p, key));
       const options = [...new Set(state[key] ? [state[key], ...values] : values)];
       options.sort((a, b) => key === "year" ? +b - +a :
@@ -64,7 +64,7 @@ function Options({ reader, source, count, close }: Props & { close: () => void }
     <label className="check"><input type="checkbox" checked={state.code} onChange={e => update({ code: e.target.checked })}
       disabled={!codes && !state.code} />有代码链接（{codes}）</label>
     <div className="pop-actions">
-      <button className="text-action" onClick={() => update({ ...clearFilters, q: map ? "" : state.q })}>重置</button>
+      <button className="text-action" onClick={() => update({ ...clearFilters, cluster: state.cluster, q: map ? "" : state.q })}>重置</button>
       <button className="primary" onClick={close}>查看 {count} 篇</button>
     </div>
   </>;

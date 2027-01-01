@@ -1,4 +1,5 @@
 import { lazy, Suspense, ViewTransition, useEffect, useMemo, useState } from "react";
+import { DOCKED, useMedia } from "./useMedia";
 import { atlas, mapPapers, paperById, REPO, searchIndex, stationById } from "./atlas";
 import type { PaperIndex } from "./atlas";
 import { home, routeSearch } from "./location";
@@ -10,6 +11,8 @@ import { Icon } from "./components/Icons";
 import type { IconName } from "./components/Icons";
 import { Popover } from "./components/controls";
 import { FilterButton, FilterTags } from "./components/Filters";
+import Directions from "./components/Directions";
+import QuickFind from "./components/QuickFind";
 import GuideStrip, { MatchStrip } from "./components/GuideStrip";
 import { useEvolution } from "./components/Evolution";
 import ResearchMap from "./components/ResearchMap";
@@ -19,11 +22,6 @@ import LoadBoundary from "./components/LoadBoundary";
 const MapExport = lazy(() => import("./components/MapExport"));
 const Datasets = lazy(() => import("./components/Datasets"));
 const PaperReader = lazy(() => import("./components/PaperReader"));
-
-const shortName: Record<string, string> = {
-  alignment: "表征对齐", synthesis: "异常构造", understanding: "时序记忆", evidence: "主动观察",
-  evaluation: "任务评测", reasoning: "结构推理", explanation: "异常判据",
-};
 
 function Header({ reader, store }: { reader: Reader; store: Saved }) {
   const item = (view: View, icon: IconName, label: string, count?: number) =>
@@ -52,16 +50,10 @@ function Header({ reader, store }: { reader: Reader; store: Saved }) {
   </header>;
 }
 
-function MapPage({ reader, results }: { reader: Reader; results: PaperIndex[] }) {
+function MapPage({ reader, results, docked }: { reader: Reader; results: PaperIndex[]; docked: boolean }) {
   const { state, update, navigate, openPaper } = reader;
   const [expanded, setExpanded] = useState(false);
-  const [compact, setCompact] = useState(() => matchMedia("(max-width: 1023px)").matches);
-  useEffect(() => {
-    const viewport = matchMedia("(max-width: 1023px)");
-    const change = () => setCompact(viewport.matches);
-    viewport.addEventListener("change", change);
-    return () => viewport.removeEventListener("change", change);
-  }, []);
+  const compact = useMedia("(max-width: 1023px)");
   const guide = atlas.guides.find(g => g.id === state.guide);
   const stations = useMemo(() => guide
     ? guide.steps.map(s => paperById.get(s.paperId)!).filter(p => p.mapped)
@@ -72,7 +64,14 @@ function MapPage({ reader, results }: { reader: Reader; results: PaperIndex[] })
   const focus = matches && !matches.some(p => p.id === state.focus) ? matches[0].id : state.focus;
   const timeline = useEvolution(stations.length === mapPapers.length && !state.focus && !guide, !!state.paper);
   const band = timeline.band;
+  const reading = docked && stations.some(p => p.id === state.paper) ? state.paper : "";
   const select = (id: string) => openPaper(id, state.cluster, !!matches);
+  // A search result may sit outside the current route, filter or guide.
+  const find = (id: string) => {
+    const paper = paperById.get(id)!;
+    if (paper.mapped && !stations.includes(paper)) navigate({ ...home, paper: id });
+    else openPaper(id, paper.methods.includes(state.cluster) ? state.cluster : "");
+  };
   const count = band ? stations.filter(p => p.mapYear <= band.year).length : stations.length;
   useEffect(() => {
     if (!expanded || state.paper) return;
@@ -86,8 +85,10 @@ function MapPage({ reader, results }: { reader: Reader; results: PaperIndex[] })
     <div className="map-heading">
       <h1>视觉异常理解研究线路图</h1>
       <span className="map-count" aria-live="polite">{count} 个站点</span>
+      <span className="map-hint">一站一篇论文，颜色表示研究方向，从左到右按年份排列</span>
       <div className="current-tags"><FilterTags reader={reader} /></div>
       <div className="tools">
+        <QuickFind onSelect={find} onBrowse={q => navigate({ ...home, view: "papers", q })} />
         {!guide && <FilterButton reader={reader} source={mapPapers} count={stations.length} />}
         {!band && <Popover label="导出" name="export" disabled={!stations.length}>{close =>
           <LoadBoundary dismiss={close}><Suspense fallback={<span>准备中…</span>}>
@@ -101,29 +102,22 @@ function MapPage({ reader, results }: { reader: Reader; results: PaperIndex[] })
       </div>
     </div>
     <div className="map-frame">
-      <div className="directions" role="group" aria-label="按线路浏览">
-        <button type="button" aria-pressed={!state.cluster && !guide} onClick={() => { timeline.stop(); reset(); }}>全部</button>
-        {atlas.clusters.map(c => <button key={c.id} title={c.name} aria-label={c.name} aria-pressed={state.cluster === c.id}
-          onClick={() => update({ guide: "", cluster: state.cluster === c.id ? "" : c.id })}>
-          <svg width="23" height="12" viewBox="0 0 23 12" aria-hidden="true">
-            <path d={c.branchOf ? "M1 10h6l8-8h7" : "M1 6h21"} strokeLinecap="round" fill="none" stroke={c.color} strokeWidth="2.7" />
-            {!c.branchOf && <circle cx="11.5" cy="6" r="3.6" fill="white" stroke={c.color} strokeWidth="2.4" />}
-          </svg><span>{c.name}</span><span className="short-name">{shortName[c.id] ?? c.name}</span>
-        </button>)}
-      </div>
-      <ResearchMap timeline={timeline} papers={stations} onSelect={select}
+      <Directions value={state.cluster} all={!state.cluster && !guide} onSelect={cluster => update({ guide: "", cluster })}
+        onAll={() => { timeline.stop(); navigate({ ...home, paper: docked ? state.paper : "" }, false); }} />
+      <ResearchMap timeline={timeline} papers={stations} onSelect={select} reading={reading}
         guide={!!guide} cluster={state.cluster} focus={focus}
         onBrowse={browse} otherCount={results.length - stations.length} onReset={reset} />
     </div>
-    {!expanded && (matches
+    {!expanded && <div className="guide-dock">{matches
       ? <MatchStrip reader={reader} matches={matches} focus={focus} total={results.length} browse={browse} />
-      : <GuideStrip reader={reader} guide={guide} />)}
+      : <GuideStrip reader={reader} guide={guide} />}</div>}
   </section>;
 }
 
 export default function App() {
   const reader = useReader();
   const store = useSaved();
+  const docked = useMedia(DOCKED);
   const { state } = reader;
   const { q, venue, year, cluster, task, dataset, code, sort, view } = state;
   const savedOnly = view === "saved" ? store.saved : null;
@@ -138,12 +132,27 @@ export default function App() {
     document.title = `${title} · Thinking with VAD`;
   }, [view, selected, state.metric]);
 
-  return <div className={`app view-${view}`}>
+  // "/" reaches the search field of the current page.
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (e.key !== "/" || e.metaKey || e.ctrlKey || e.altKey || e.isComposing) return;
+      if (e.target instanceof Element && e.target.closest("input, textarea, select, [contenteditable]")) return;
+      const field = document.querySelector<HTMLInputElement>('main input[type="search"]');
+      if (!field || document.querySelector("dialog:modal")) return;
+      e.preventDefault();
+      field.focus();
+      field.select();
+    }
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
+
+  return <div className={`app view-${view}${docked && selected ? " reading" : ""}`}>
     <a className="skip-link" href="#main">跳到主要内容</a>
     <Header reader={reader} store={store} />
     <ViewTransition name="reading-view">
     <main id="main" tabIndex={-1} key={view}>
-      {view === "map" ? <MapPage reader={reader} results={results} /> :
+      {view === "map" ? <MapPage reader={reader} results={results} docked={docked} /> :
         view === "datasets" ? <LoadBoundary><Suspense fallback={<p className="loading">正在打开数据集…</p>}>
           <Datasets reader={reader} />
         </Suspense></LoadBoundary> :
@@ -152,7 +161,7 @@ export default function App() {
     </ViewTransition>
     {selected && <LoadBoundary dismiss={reader.closePaper}>
       <Suspense fallback={<div role="status" className="loading">正在打开论文…</div>}>
-        <PaperReader reader={reader} paper={selected} store={store} />
+        <PaperReader reader={reader} paper={selected} store={store} docked={docked} />
       </Suspense>
     </LoadBoundary>}
   </div>;

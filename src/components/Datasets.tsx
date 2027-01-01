@@ -50,7 +50,9 @@ function DatasetList({ reader }: { reader: Reader }) {
     </div>
     <div className="dataset-groups">
       {["", ...groups].map(g => <button type="button" key={g} aria-pressed={state.task === g}
-        onClick={() => update({ task: g, resource: "" })}>{g || "全部"}</button>)}
+        onClick={() => update({ task: g, resource: "" })}>{g || "全部"}<small>{
+          datasets.filter(d => (!g || groupFor(d) === g) &&
+            (!state.availability || (d.availability?.status ?? "unverified") === state.availability)).length}</small></button>)}
       <DatasetLink className="metrics-entry" reader={reader} metric="all"><Icon name="book" size={16} />评估指标</DatasetLink>
     </div>
     <div className="scroll-list" ref={list}>

@@ -1,33 +1,42 @@
 .map-page { height: 100%; display: flex; flex-direction: column; padding: 0 var(--edge) 18px; }
 .map-page.expanded { position: fixed; inset: 0; z-index: 8; background: var(--soft); padding: 0 10px 10px; }
-.map-heading { display: flex; align-items: center; gap: 13px; padding: 19px 0 16px; }
+.reading .map-page.expanded { right: var(--dock); }
+.map-heading { position: relative; display: flex; align-items: center; gap: 13px; padding: 19px 0 16px; }
+.map-hint { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--muted); font-size: 13px; }
+.map-hint:has(+ .current-tags:not(:empty)) { display: none; }
+.map-heading .finder { width: clamp(180px, 19vw, 280px); }
+.map-heading .tools > .icon-button { border: 1px solid #d3dddf; background: white; }
 .map-heading h1 { flex-shrink: 0; }
 .map-heading .map-count { border-left: 1px solid #ccd7d8; padding-left: 13px; }
 .current-tags { display: flex; gap: 6px; flex-wrap: wrap; min-width: 0; }
 .current-tags:empty { display: none; }
 .current-tags .filter-tag { white-space: normal; overflow-wrap: anywhere; }
 .map-frame { position: relative; display: flex; flex-direction: column; background: var(--paper); flex: 1; min-height: 280px;
-  border: 1px solid #d6e0e1; border-radius: 14px; overflow: hidden; box-shadow: 0 3px 8px #18333904; }
-.directions { display: flex; align-items: center; justify-content: space-between; gap: 6px; overflow-x: auto; padding: 12px 17px;
-  border-bottom: 1px solid #e8eeee; scrollbar-width: thin; scrollbar-color: #cddada transparent; flex: none; }
+  border: 1px solid #d6e0e1; border-radius: 14px; overflow: hidden; container: map / inline-size; }
+.directions { display: flex; align-items: center; justify-content: space-between; gap: 6px; overflow-x: auto;
+  scrollbar-width: none; flex: none; }
+.map-frame .directions { padding: 12px 17px; border-bottom: 1px solid #e8eeee; }
+.reading .collection .directions { gap: 1px; }
+.reading .collection .directions button { gap: 5px; padding-inline: 6px; }
+.collection .directions .full-name { display: none; }
+.collection .directions .short-name { display: inline; }
 .directions button { display: flex; justify-content: center; align-items: center; gap: 7px; padding: 7px 10px; border-radius: 7px;
   color: #40545c; font-size: 13px; font-weight: 550; transition: background .15s; white-space: nowrap; }
 .directions .short-name { display: none; }
 .directions button:focus-visible { outline-offset: -2px; }
-.directions button[aria-pressed=true] { background: var(--tint); color: var(--accent); font-weight: 660; }
+.directions button[aria-pressed=true] { background: color-mix(in srgb, var(--route, #7d9299) 17%, white); color: var(--ink); font-weight: 660; }
 .directions button:first-child { padding-inline: 14px; }
 .map-stage { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .map-years { position: relative; height: 42px; flex: none; pointer-events: none; z-index: 1; }
 .year-band { position: absolute; inset-block: 0; text-align: center; font-size: 13px; font-weight: 650;
   color: #5b6e74; font-variant-numeric: tabular-nums; }
 .year-band span { position: absolute; top: 20px; left: 50%; transform: translate(-50%,-50%); }
-.year-band i { position: absolute; top: 14px; left: 0; width: 1px; z-index: -1;
-  background: repeating-linear-gradient(#ccd9db 0 3px,transparent 3px 8px); opacity: .55; }
-.map-viewport { position: relative; flex: 1; min-height: 0; background-image: radial-gradient(#e6eded 0.7px, transparent .85px);
-  background-size: 18px 18px; }
+.year-columns { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.year-columns i { position: absolute; inset-block: 0; left: 0; }
+.year-columns i:nth-child(odd) { background: linear-gradient(transparent, #f3f7f7 40px calc(100% - 40px), transparent); }
+.map-viewport { position: relative; flex: 1; min-height: 0; }
 .map-viewport::after { content: ""; pointer-events: none; position: absolute; inset: 0;
-  background: linear-gradient(to right, #fffe, transparent 9px, transparent calc(100% - 9px), #fffe),
-    linear-gradient(to bottom, #fffd, transparent 7px, transparent calc(100% - 7px), #fffd); }
+  background: linear-gradient(white, transparent 14px calc(100% - 14px), white); }
 .research-map-canvas { position: absolute; inset: 0; user-select: none; -webkit-user-select: none;
   cursor: grab; touch-action: none; font-family: Arial, "PingFang SC", sans-serif; }
 .map-stop { cursor: pointer; outline: none; transition: opacity .14s ease; }
@@ -66,12 +75,15 @@
   background: white; padding: 20px; border-radius: 12px; border: 1px solid var(--line); box-shadow: 0 4px 20px #113f4612; }
 .map-empty strong { font-size: 15px; display: block; margin-bottom: 12px; }
 .map-empty button { margin-inline: 5px; }
-.questions { display: flex; align-items: center; gap: 3px; flex-shrink: 0; padding: 12px 6px 0; }
-.questions > span, .questions button { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 550; }
-.questions > span { flex: none; color: var(--sub); padding-right: 23px; margin-right: 4px; border-right: 1px solid #cedbdc; }
-.questions button { flex: 1; justify-content: center; padding: 14px 4px; border-radius: 9px; }
-.questions button i { height: 7px; width: 7px; border-radius: 50%; }
-.questions button svg { color: var(--muted); transition: transform .15s; }
+.guide-dock { flex: none; container: guide / inline-size; }
+.questions { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; padding-top: 12px; }
+.questions button { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-width: 0; text-align: left;
+  padding: 12px 16px; background: white; border: 1px solid #d6e0e1; border-radius: 12px; transition: border-color .15s; }
+.question-text { display: grid; gap: 3px; min-width: 0; }
+.question-text strong { font-size: 15px; font-weight: 650; }
+.question-text small { font-size: 12px; color: var(--sub); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mini-route { display: grid; justify-items: end; gap: 6px; flex: none; }
+.mini-route small { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .guide-strip { flex-shrink: 0; margin-top: 12px; border: 1px solid var(--line); background: white; padding: 12px 18px; border-radius: 12px;
   display: flex; align-items: center; gap: 18px; position: relative; }
 .guide-intro { display: flex; flex-direction: column; gap: 5px; flex: none; font-size: 15px; }
@@ -85,39 +97,57 @@
 .guide-stops button, .guide-current { flex: 1; padding: 10px 8px; border-radius: 8px; font-size: 13px; text-align: left; }
 .guide-stops strong, .guide-current strong { display: flex; align-items: center; gap: 6px; font-size: 14px; white-space: nowrap; }
 .guide-stops i { border: 2px solid; width: 10px; height: 10px; border-radius: 50%; }
-.guide-stops button[aria-current] { background: var(--tint); color: var(--accent); }
+.guide-stops button[aria-current] { background: var(--select); }
 .guide-stops span, .guide-current span { display: block; margin-top: 4px; color: var(--sub); line-height: 1.45; }
 .guide-current { display: none; }
 @media (hover: hover) {
-  .directions button:hover, .guide-stops button:hover, .questions button:hover {
-    color: var(--accent); background: #e5f0ef; }
-  .questions button:hover svg { transform: translateX(4px); color: var(--accent); }
+  .directions button:not([aria-pressed=true]):enabled:hover, .guide-stops button:not([aria-current]):hover { background: #eef2f3; }
+  .questions button:hover { border-color: #8fa4a9; }
 }
-@media (max-width: 1280px) {
+@container map (max-width: 1190px) {
   .directions button { font-size: 12px; padding: 7px 5px; gap: 4px; }
-  .directions { padding-inline: 10px; gap: 3px; }
+  .map-frame .directions { padding-inline: 10px; gap: 3px; }
   .directions button svg { width: 20px; }
-  .questions button { font-size: 12px; gap: 4px; }
-  .questions > span { padding-right: 15px; }
 }
-@media (max-width: 1100px) {
-  .directions button span:first-of-type { display: none; }
+@container map (max-width: 1040px) {
+  .directions .full-name { display: none; }
   .directions .short-name { display: inline; }
-  .questions button svg { display: none; }
+}
+@container map (max-width: 780px) {
+  .station-key { display: none; }
+}
+@container guide (max-width: 1120px) {
+  .mini-route small, .question-text small { display: none; }
+}
+@container guide (max-width: 1040px) {
+  .questions { gap: 8px; }
+  .questions button { flex-direction: column; align-items: flex-start; gap: 8px; padding: 11px 13px; }
+  .question-text strong { font-size: 14px; }
+  .mini-route { justify-items: start; }
   .guide-stops { display: none; }
   .guide-current { display: block; }
-  .guide-current strong { color: var(--accent); }
   .guide-now { text-align: center; }
   .guide-current { padding: 0; text-align: center; }
   .guide-current strong { justify-content: center; }
 }
+@container guide (max-width: 620px) {
+  .questions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .questions button { gap: 5px; padding: 7px 12px 8px; }
+}
+@media (max-width: 1340px) { .map-hint { display: none; } }
+.reading .map-hint, .reading .map-heading .tool span { display: none; }
 @media (max-width: 870px) {
   .map-heading { padding: 12px 0; gap: 6px; flex-wrap: wrap; }
   .map-heading h1 { font-size: 19px; }
   .current-tags { order: 3; width: 100%; }
-  .questions { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 5px; padding: 10px 0 0; }
-  .questions > span { display: none; }
-  .questions button { background: white; border: 1px solid var(--line); padding: 12px 8px; }
+  .questions { padding-top: 8px; gap: 6px; }
+  /* A search icon that opens across the heading while typing. */
+  .map-heading .finder { position: static; width: 36px; }
+  .map-heading .finder label { padding: 0 9px; overflow: hidden; }
+  .map-heading .finder kbd { display: none; }
+  .map-heading .finder:not(:focus-within) input { opacity: 0; cursor: pointer; }
+  .map-heading .finder:focus-within label { position: absolute; inset: 50% 0 auto; translate: 0 -50%; z-index: 4; height: 42px; }
+  .map-heading .finder-results { top: calc(50% + 27px); width: 100%; }
   .map-page { padding-bottom: 12px; }
 }
 @media (max-width: 720px) {
@@ -127,10 +157,10 @@
   .map-heading .tools button[aria-expanded] span { display: none; }
   .map-heading .tools .icon-button { width: 34px; }
   .map-frame { border-radius: 10px; }
-  .directions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px 2px; padding: 4px; }
-  .directions button { padding: 8px 0; min-height: 35px; }
-  .directions button svg { width: 17px; }
-  .directions button:first-child { padding-inline: 0; }
+  .map-frame .directions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px 2px; padding: 4px; }
+  .map-frame .directions button { padding: 8px 0; min-height: 35px; }
+  .map-frame .directions button svg { width: 17px; }
+  .map-frame .directions button:first-child { padding-inline: 0; }
   .year-band { font-size: 12px; }
   .map-years { height: 30px; }
   .year-band span { top: 15px; }
@@ -145,27 +175,27 @@
   .guide-intro { flex-direction: row; gap: 10px; border-bottom: 1px solid var(--line); padding-bottom: 8px; align-items: center; }
   .guide-intro .icon-button { top: 2px; right: 4px; }
   .guide-now { margin: 10px 0 0; }
-  .questions button { gap: 6px; font-size: 13px; }
-  .questions button i { flex-shrink: 0; }
   .map-page { padding-bottom: max(12px, env(safe-area-inset-bottom)); }
 }
 @media (max-width: 460px) {
   .map-heading .map-count { display: none; }
-  .directions button svg { width: 14px; }
-  .directions button { gap: 3px; }
+  .map-frame .directions button svg { width: 14px; }
+  .map-frame .directions button { gap: 3px; }
 }
 @media (max-width: 380px) {
   .map-heading h1 { font-size: 15px; }
-  .directions button svg { width: 12px; }
-  .map-heading .tools button[aria-expanded], .map-heading .tools .icon-button { width: 32px; }
-  .questions button { min-height: 42px; font-size: 12px; padding: 6px 5px; }
+  .map-frame .directions button svg { width: 12px; }
+  .map-heading .tools button[aria-expanded], .map-heading .tools .icon-button, .map-heading .finder { width: 32px; }
+  .map-heading .finder label { padding: 0 7px; }
+  .question-text strong { font-size: 13px; }
 }
 @media (max-height: 650px) {
   .map-heading { padding-block: 5px; }
-  .directions { padding-block: 4px; }
+  .map-frame .directions { padding-block: 4px; }
   .map-page { padding-bottom: 5px; }
   .questions { padding-top: 6px; }
-  .questions button { padding-block: 8px; }
+  .questions button { padding-block: 7px; }
+  .question-text small { display: none; }
   .map-years { height: 30px; }
   .year-band span { top: 15px; }
   .map-foot { padding-block: 4px; }
@@ -232,30 +262,33 @@
 .mobile-figure .figure-preview { width: 100%; height: 100%; }
 @media (min-width: 1024px) and (max-height: 760px) {
   .map-heading { padding-block: 8px; }
-  .directions { padding-block: 6px; }
+  .map-frame .directions { padding-block: 6px; }
   .map-page { padding-bottom: 8px; }
   .map-years { height: 30px; }
   .year-band span { top: 15px; }
   .map-foot { min-height: 47px; padding-block: 4px 7px; }
-  .questions { padding-top: 6px; }
-  .questions button { padding-block: 10px; }
+  .questions { padding-top: 8px; }
+  .questions button { padding-block: 8px; }
+  .question-text small { display: none; }
+  .mini-route small { display: none; }
   .guide-strip { margin-top: 6px; padding-block: 6px; }
 }
 @media (max-height: 500px) and (min-width: 520px) {
   .map-page { padding-bottom: 4px; }
   .map-heading { padding-block: 1px; }
   .map-heading h1 { font-size: 15px; }
-  .directions { display: flex; padding: 2px 4px; }
-  .directions button { min-height: 30px; font-size: 11px; padding: 4px 2px; }
-  .directions button svg { width: 12px; }
+  .map-frame .directions { display: flex; padding: 2px 4px; }
+  .map-frame .directions button { min-height: 30px; font-size: 11px; padding: 4px 2px; }
+  .map-frame .directions button svg { width: 12px; }
   .map-frame { min-height: 156px; }
   .guide-strip.matches .guide-intro span { display: none; }
   .map-foot { min-height: 42px; padding-block: 1px; }
   .map-years { height: 22px; }
   .year-band span { top: 11px; }
   .map-locator { width: 96px; height: 34px; }
-  .questions { display: flex; gap: 2px; padding-top: 3px; }
-  .questions button { padding: 7px 1px; font-size: 12px; }
+  .questions { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding-top: 3px; }
+  .questions button { padding: 6px 8px; }
+  .questions .mini-route { display: none; }
   .guide-strip { display: flex; padding: 2px 9px; margin-top: 2px; }
   .guide-intro { font-size: 13px; border: 0; padding: 0; }
   .guide-intro .icon-button { top: calc(50% - 18px); }

@@ -18,6 +18,7 @@ interface Props {
   papers: PaperIndex[];
   cluster: string;
   focus: string;
+  reading: string;
   guide: boolean;
   onSelect: (id: string) => void;
   onReset: () => void;
@@ -29,7 +30,7 @@ const direction = (id: string) => clusterById.get(id)!;
 const allStops = [...atlas.stations].sort((a, b) => a.x - b.x || a.y - b.y);
 type MapControl = ReturnType<typeof useMapCamera>;
 
-function YearRuler({ offset, k, width, height, yearLimit }: { offset: number; k: number; width: number; height: number; yearLimit?: number }) {
+function YearRuler({ offset, k, width, yearLimit }: { offset: number; k: number; width: number; yearLimit?: number }) {
   return <div className="map-years" aria-hidden="true">
     {atlas.years.map(year => {
       const x = year.x * k + offset;
@@ -38,7 +39,6 @@ function YearRuler({ offset, k, width, height, yearLimit }: { offset: number; k:
       if (size <= 0) return null;
       return <div key={year.year} className="year-band" style={{ left, width: size, fontSize: size < 33 ? 10 : undefined, opacity: yearLimit && year.year > yearLimit ? .3 : 1 }}>
         {size >= 22 && <span>{year.year}</span>}
-        {x > 0 && <i style={{ height }} />}
       </div>;
     })}
   </div>;
@@ -77,13 +77,14 @@ function MapTools({ controls, timeline }: { controls: MapControl; timeline: Evol
   </div>;
 }
 
-export default function ResearchMap({ timeline, papers, cluster, focus, guide, onSelect, onReset, onBrowse, otherCount }: Props) {
+export default function ResearchMap({ timeline, papers, cluster, focus: resting, reading, guide, onSelect, onReset, onBrowse, otherCount }: Props) {
+  const focus = reading || resting;
   const [hover, setHover] = useState("");
   const [keyboard, setKeyboard] = useState("");
   const canvas = useRef<SVGSVGElement>(null);
   const visible = useMemo(() => new Map(papers.map(p => [p.id, p])), [papers]);
   const stations = useMemo(() => allStops.filter(s => visible.has(s.paperId)), [visible]);
-  const controls = useMapCamera(stations, focus, guide, timeline.band);
+  const controls = useMapCamera(stations, resting, guide, timeline.band, reading);
   const { camera, size, view, dragging } = controls;
   const { k } = camera, offset = view.offset(camera);
   const level = levelFor(atlas, k);
@@ -109,15 +110,18 @@ export default function ResearchMap({ timeline, papers, cluster, focus, guide, o
   useLayoutEffect(() => {
     const el = layer.current;
     if (!el) return;
+    // Opening a paper also narrows the map. Travel from the last painted position,
+    // not from an intermediate layout of the same update.
     const before = last.current;
-    last.current = { ...offset, k };
-    if (!before || controls.gesture.current || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    if (Math.abs(before.x - offset.x) + Math.abs(before.y - offset.y) < 2 && before.k === k) return;
+    const painted = requestAnimationFrame(() => { last.current = { ...offset, k }; });
+    const settle = () => cancelAnimationFrame(painted);
+    if (!before || controls.gesture.current || matchMedia("(prefers-reduced-motion: reduce)").matches) return settle;
+    if (Math.abs(before.x - offset.x) + Math.abs(before.y - offset.y) < 2 && before.k === k) return settle;
     const animation = el.animate?.([
       { transform: `translate(${before.x}px, ${before.y}px) scale(${before.k / level})` },
       { transform: `translate(${offset.x}px, ${offset.y}px) scale(${k / level})` },
     ], { duration: 390, easing: "cubic-bezier(.2,.72,.22,1)" });
-    return () => animation?.cancel();
+    return () => { settle(); animation?.cancel(); };
   }, [offset.x, offset.y, level, k, controls.gesture]);
 
   const paperAt = (target: EventTarget | null) => target instanceof Element
@@ -148,8 +152,10 @@ export default function ResearchMap({ timeline, papers, cluster, focus, guide, o
   };
 
   return <div className="map-stage">
-    <YearRuler yearLimit={timeline.band?.year} offset={offset.x} k={k} width={size.width} height={size.height + 8} />
+    <YearRuler yearLimit={timeline.band?.year} offset={offset.x} k={k} width={size.width} />
     <div className="map-viewport" ref={controls.panel}>
+      <div className="year-columns" aria-hidden="true">{atlas.years.map(year =>
+        <i key={year.year} style={{ width: year.width * k, transform: `translateX(${year.x * k + offset.x}px)` }} />)}</div>
       {size.width > 0 && <svg className={`research-map-canvas${dragging ? " dragging" : ""}`}
         ref={canvas} width="100%" height="100%" aria-label="研究线路图，方向键切换论文，回车查看，按加减键缩放"
         {...controls.handlers} onKeyDown={handleKey}

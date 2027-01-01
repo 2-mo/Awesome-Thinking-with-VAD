@@ -8,7 +8,9 @@ const previews = import.meta.glob<string>("../../assets/previews/*.webp", {
   eager: true, query: "?url&no-inline", import: "default",
 });
 
-export default function Preview({ paper, hover = false, children }: { paper: PaperIndex; hover?: boolean; children?: ReactNode }) {
+export default function Preview({ paper, hover = false, eager = false, children }: {
+  paper: PaperIndex; hover?: boolean; eager?: boolean; children?: ReactNode;
+}) {
   const [ready, setReady] = useState(!hover);
   const [failed, fail] = useState(false);
   const src = previews[`../../assets/previews/${paper.id}.webp`];
@@ -18,5 +20,5 @@ export default function Preview({ paper, hover = false, children }: { paper: Pap
     return () => window.clearTimeout(timer);
   }, [hover, src]);
   if (!src || !paper.illustrated || failed || !ready) return children ?? null;
-  return <img className="figure-preview" src={src} alt="" decoding="async" loading="lazy" onError={() => fail(true)} />;
+  return <img className="figure-preview" src={src} alt="" decoding="async" loading={eager ? "eager" : "lazy"} onError={() => fail(true)} />;
 }

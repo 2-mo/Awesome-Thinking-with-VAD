@@ -54,8 +54,13 @@ export function useReader() {
         metricOrigin: next.metric ? origin : null,
       }, "", url);
     } else {
+      // The docked reader leaves filters and routes in reach. After such a change,
+      // closing the paper must keep it instead of going back to the earlier entry.
+      const changed = (Object.keys(home) as (keyof PageState)[]).some(key =>
+        !["paper", "line", "focus"].includes(key) && next[key] !== state[key]);
       const commit = () => {
-        history.replaceState(next.paper ? history.state : { scrollTop: 0 }, "", url);
+        history.replaceState(!next.paper ? { scrollTop: 0 } : changed
+          ? { ...history.state, openedPaper: false } : history.state, "", url);
         pending.current = null;
         lastWrite.current = performance.now();
       };

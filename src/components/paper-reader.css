@@ -2,12 +2,16 @@
   max-height: min(960px, 100dvh - 60px); color: var(--ink); background: white; overflow: auto; overscroll-behavior: contain;
   box-shadow: 0 18px 70px #0e282f35; }
 .paper-dialog::backdrop { background: rgb(20 42 48 / 37%); }
+/* Beside the map or list on wide screens. */
+.paper-dialog.docked { position: fixed; inset: var(--head) 0 0 auto; margin: 0; z-index: 9; width: var(--dock); height: auto; max-height: none;
+  border-left: 1px solid var(--line); border-radius: 0; box-shadow: -10px 0 30px #15323612; }
+.app:has(.map-page.expanded) .paper-dialog.docked { top: 0; }
 .reader-bar { position: sticky; z-index: 2; top: 0; display: flex; gap: 4px; align-items: center;
   background: white; border-bottom: 1px solid var(--line); padding: 9px 18px 9px 28px; }
 .reader-bar > span { font-size: 13px; font-weight: 590; color: var(--sub); margin-right: auto; }
 .reader-bar .manual-copy { position: absolute; inset: 100% 0 auto; padding: 12px 22px; background: white; border: 1px solid var(--line); }
 .reader-text { padding: 24px 28px 20px; overflow-wrap: anywhere; }
-.reader-text h2 { font-size: 29px; letter-spacing: -.7px; line-height: 1.25; outline: none; }
+.reader-text h2 { font-size: 29px; letter-spacing: -.5px; line-height: 1.25; outline: none; }
 .reader-text p, .reader-text li, .reader-text dd { font-size: 14px; line-height: 1.8; margin: 8px 0; }
 .reader-text .full-title { font-size: 15px; line-height: 1.5; color: var(--sub); margin-top: 6px; }
 .paper-links { margin-top: 16px; flex-wrap: wrap; }
@@ -20,7 +24,7 @@
 .paper-navigation { margin: 20px 0; background: var(--soft); border-radius: 10px; padding: 14px 15px 15px; }
 .reading-heading, .reading-steps { display: flex; gap: 12px; }
 .reading-heading { align-items: center; margin: 0 0 10px; font-size: 13px; }
-.reading-heading select { padding: 5px 8px; max-width: 100%; }
+.reading-heading select { height: 32px; min-width: 0; max-width: 100%; }
 .reading-heading > span { flex: none; color: var(--sub); }
 .reading-steps > div { flex: 1; min-width: 0; }
 .reading-steps > div > span { color: var(--sub); font-size: 12px; }
@@ -74,6 +78,8 @@
 @media (prefers-reduced-motion: no-preference) {
   .paper-dialog[open] { animation: reader-in .2s ease-out; }
   .paper-dialog[open]::backdrop { animation: fade .2s ease-out; }
+  .paper-dialog.docked[open] { animation-name: dock-in; }
+  @keyframes dock-in { from { opacity: 0; transform: translateX(24px); } }
   .reader-text { animation: reader-in .18s ease-out; }
   @keyframes reader-in { from { opacity: .35; transform: translateY(8px); } }
   @keyframes fade { from { opacity: 0; } }

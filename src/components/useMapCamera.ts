@@ -11,7 +11,7 @@ const position = (element: Element, event: MouseEvent | ReactPointerEvent) => {
 };
 const midpoint = (a: Point, b: Point) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 });
 
-export function useMapCamera(stations: Station[], focus: string, guide: boolean, band?: Pick<Box, "x" | "width">) {
+export function useMapCamera(stations: Station[], focus: string, guide: boolean, band?: Pick<Box, "x" | "width">, reading = "") {
   const panel = useRef<HTMLDivElement>(null);
   const [size, resize] = useState({ width: 0, height: 0 });
   useLayoutEffect(() => {
@@ -24,17 +24,22 @@ export function useMapCamera(stations: Station[], focus: string, guide: boolean,
     const observer = new ResizeObserver(measure);
     observer.observe(el);
     return () => observer.disconnect();
-  }, [!!focus, guide]);
+  }, [!!focus, guide, !!reading]);
   const view = useMemo(() => projection(atlas, size), [size]);
   const target = stationById.get(focus);
   const frame = useMemo(() => {
     if (!size.width || !size.height) return view.overview;
+    if (reading) return view.frame(atlas.stations, stationById.get(reading));
     if (band) return view.followYear(band);
     if (guide && size.width >= 850 && stations.length > 1) return view.frame(stations);
     return view.frame(stations, target);
-  }, [view, stations, target, guide, band, size]);
+  }, [view, stations, target, guide, band, size, reading]);
 
-  const [manual, setManual] = useState<Camera | null>(null);
+  // A paper open beside the map has its own camera. Closing it restores the reader's view.
+  const [held, setHeld] = useState<Camera | null>(null);
+  const [visit, setVisit] = useState<{ id: string; camera: Camera | null }>({ id: "", camera: null });
+  const manual = !reading ? held : visit.id === reading ? visit.camera : null;
+  const setManual = (camera: Camera | null) => reading ? setVisit({ id: reading, camera }) : setHeld(camera);
   const camera = manual ? view.limit(manual) : frame;
   const gesture = useRef(false);
   const queue = useRef<Camera | null>(null);
@@ -46,9 +51,10 @@ export function useMapCamera(stations: Station[], focus: string, guide: boolean,
     gesture.current = false;
   };
   useLayoutEffect(() => {
-    setManual(null);
+    setHeld(null);
     return interrupt;
   }, [focus, stations, guide, band]);
+  useLayoutEffect(() => interrupt, [reading]);
   const go = (value: Camera | null) => { interrupt(); setManual(value); };
   const points = useRef(new Map<number, Point>());
   const [dragging, setDragging] = useState(false);

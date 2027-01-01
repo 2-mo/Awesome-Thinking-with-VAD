@@ -1,5 +1,5 @@
 .metrics-entry { display: inline-flex; align-items: center; gap: 7px; margin-left: auto; padding: 8px 12px;
-  font-size: 13px; font-weight: 600; color: var(--accent); background: var(--tint); border-radius: 7px; text-decoration: none; }
+  font-size: 13px; font-weight: 600; color: var(--ink); background: white; border: 1px solid #d3dddf; border-radius: 8px; text-decoration: none; }
 .metrics-entry:hover, .metric-used a:hover { text-decoration: underline; }
 .metric-guide { --pad: clamp(14px, 2vw, 26px); }
 .metric-groups button { border: 1px solid var(--line); background: white; color: var(--ink); }

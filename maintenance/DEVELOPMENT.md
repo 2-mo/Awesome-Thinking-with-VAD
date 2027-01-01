@@ -6,6 +6,10 @@ The site opens on 97 stations from the 145-paper catalog. Vite computes the comp
 
 The four reading guides follow `catalog.guides`. Route navigation follows `paperRoutes` and only sourced `extends` records are labeled as extensions. The paper reader, evaluation resources and citation exports load on demand. Shared URLs preserve the page, filters and paper. Bookmarks stay in the current browser.
 
+At 1200 pixels and wider, the reader is docked beside the map or list (`DOCKED` in `src/useMedia.ts`) as a non-modal dialog. The map centers on the open paper with a separate camera, and closing the paper restores the previous view. Filters and routes changed while a paper is open are kept after closing. Narrower screens use the modal dialog and leave the map in place.
+
+`QuickFind` searches the full catalog from the map, and `/` focuses the search field of the current page. `Directions` and `StationMark` repeat the route colors and station shapes in the library. Color is reserved for research routes and links; primary buttons and selected states stay neutral. Components beside the docked reader respond to their container width, so use container queries for the map frame, guides and lists.
+
 Run `npm run check` and `npm run build`. Verify map gestures, keyboard navigation, guide steps, browser Back, figure previews, exports and dataset links against the production build under the GitHub Pages subpath.
 
 ## Historical selection and topology · 2026-10-04

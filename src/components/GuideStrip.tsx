@@ -40,20 +40,30 @@ export function MatchStrip({ reader, matches, focus, total, browse }: {
   </section>;
 }
 
+// Each dot is one paper of the guide in the color of its route.
+function MiniRoute({ guide }: { guide: Guide }) {
+  const colors = guide.steps.map(s => clusterById.get(paperById.get(s.paperId)!.cluster)!.color);
+  const width = (colors.length - 1) * 17 + 12;
+  return <span className="mini-route"><svg width={width} height="12" viewBox={`0 0 ${width} 12`} aria-hidden="true">
+    {colors.slice(1).map((color, i) => <path key={i} d={`M${6 + i * 17} 6h17`} stroke={color} strokeWidth="2.4" />)}
+    {colors.map((color, i) => <circle key={i} cx={6 + i * 17} cy="6" r="3.8" fill="white" stroke={color} strokeWidth="2.2" />)}
+  </svg><small>{colors.length} 篇</small></span>;
+}
+
 export default function GuideStrip({ reader, guide }: { reader: Reader; guide?: Guide }) {
   const { navigate, state, openPaper } = reader;
   if (!guide) return <nav aria-label="按问题阅读" className="questions">
-    <span><Icon name="book" />主题导读</span>
     {atlas.guides.map(g => <button type="button" key={g.id} onClick={() =>
       navigate({ ...home, guide: g.id, focus: g.steps[0].paperId })}>
-      <i style={{ background: clusterById.get(paperById.get(g.steps.at(-1)!.paperId)!.cluster)?.color }} />
-      {guideTitle(g)}<Icon size={15} name="arrow" />
+      <span className="question-text"><strong>{guideTitle(g)}</strong><small>{g.title}</small></span>
+      <MiniRoute guide={g} />
     </button>)}
   </nav>;
 
   const index = Math.max(0, guide.steps.findIndex(s => s.paperId === state.focus));
   const paper = paperById.get(guide.steps[index].paperId)!;
-  const jump = (i: number) => navigate({ ...state, focus: guide.steps[i].paperId }, false);
+  const jump = (i: number) => state.paper ? openPaper(guide.steps[i].paperId)
+    : navigate({ ...state, focus: guide.steps[i].paperId }, false);
   return <section className="guide-strip" aria-label={guideTitle(guide)}>
     <div className="guide-intro">
       <strong>{guideTitle(guide)}</strong>

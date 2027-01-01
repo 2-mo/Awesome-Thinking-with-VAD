@@ -1,5 +1,5 @@
 import "./paper-reader.css";
-import { useLayoutEffect, useRef } from "react";
+import { useEffect, useEffectEvent, useLayoutEffect, useRef } from "react";
 import { clusterById, paperById, REPO } from "../atlas";
 import type { PaperIndex } from "../atlas";
 import notes from "virtual:vad-notes";
@@ -51,8 +51,11 @@ function Evidence({ paper, reader }: { paper: (typeof notes.papers)[number]; rea
   </>;
 }
 
-export default function PaperReader({ reader, store, paper }: { reader: Reader; store: Saved; paper: PaperIndex }) {
+export default function PaperReader({ reader, store, paper, docked }: {
+  reader: Reader; store: Saved; paper: PaperIndex; docked: boolean;
+}) {
   const dialog = useRef<HTMLDialogElement>(null);
+  const position = useRef(0);
   const { closePaper, openPaper, locate } = reader;
   const content = notes.papers.find(p => p.id === paper.id)!;
   const { links, citation } = content;
@@ -61,8 +64,19 @@ export default function PaperReader({ reader, store, paper }: { reader: Reader; 
   const extensions = notes.extensions.filter(r => r.target === paper.id || r.source === paper.id);
   useLayoutEffect(() => {
     const el = dialog.current!;
-    el.showModal();
-    return () => el.close();
+    if (docked) el.show();
+    else el.showModal();
+    el.scrollTop = position.current;
+    return () => { position.current = el.scrollTop; el.close(); };
+  }, [docked]);
+  // Modal dialogs handle Escape natively.
+  const dismiss = useEffectEvent((e: KeyboardEvent) => {
+    if (docked && e.key === "Escape" && !e.defaultPrevented) closePaper();
+  });
+  useEffect(() => {
+    const handle = (e: KeyboardEvent) => dismiss(e);
+    document.addEventListener("keydown", handle);
+    return () => document.removeEventListener("keydown", handle);
   }, []);
   useLayoutEffect(() => {
     const el = dialog.current!;
@@ -79,7 +93,7 @@ export default function PaperReader({ reader, store, paper }: { reader: Reader; 
     el.scrollTop = 0;
     el.querySelector("h2")?.focus({ preventScroll: true });
   }, [paper]);
-  return <dialog className="paper-dialog" ref={dialog} aria-labelledby="paper-title"
+  return <dialog className={`paper-dialog${docked ? " docked" : ""}`} ref={dialog} aria-labelledby="paper-title"
     onCancel={e => { e.preventDefault(); closePaper(); }}
     onClick={e => { if (e.target === e.currentTarget) closePaper(); }}>
     <div className="reader-inner">
